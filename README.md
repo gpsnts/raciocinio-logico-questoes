@@ -22,8 +22,8 @@ dados/aula1.js    questões da Aula 1
 ## Como acrescentar uma aula
 
 1. Copie `dados/aula1.js` para `dados/aula2.js`. Troque o `id`, o `titulo`, os `blocos` e as `questoes`.
-2. Em `index.html`, logo abaixo de `<script src="dados/aula1.js"></script>`, acrescente esta linha:
-   `<script src="dados/aula2.js"></script>`
+2. Em `index.html`, logo abaixo de `<script src="dados/aula1.js?v=…"></script>`, acrescente esta linha:
+   `<script src="dados/aula2.js?v=1"></script>`
 3. Faça o commit. Com mais de uma aula, aparece um seletor de aula no topo da página.
 
 Campos de cada questão:
