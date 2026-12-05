@@ -30,19 +30,19 @@ window.AULAS.push({
   },
   {
    "sec": "Proposições",
-   "cmd": "Assinale a alternativa que contém uma proposição.",
+   "nivel": "Fácil",
+   "cmd": "Assinale a alternativa que apresenta uma proposição.",
    "stem": [],
    "alts": [
-    "Que acervo bem organizado!",
-    "Devolva o livro até sexta-feira.",
-    "O acervo da biblioteca possui mais de 5.000 títulos.",
-    "Quantos livros foram emprestados hoje?",
-    "Ele devolveu o livro no prazo."
+    "Como se chama o novo bibliotecário?",
+    "Organize os livros por assunto.",
+    "A biblioteca municipal tem duas salas de leitura.",
+    "Que silêncio agradável!",
+    "Ele trabalha no turno da noite."
    ],
    "ans": "C",
-   "comment": "Só a alternativa C é uma frase declarativa que pode ser julgada como V ou F. A é exclamação, B é ordem, D é pergunta e E é sentença aberta: não sabemos quem é \"ele\".",
-   "trap": "A alternativa E parece proposição, mas tem um sujeito indefinido.",
-   "nivel": "Fácil",
+   "comment": "Só C é declarativa e pode ser julgada como V ou F. A é pergunta, B é ordem, D é exclamação e E é sentença aberta: não sabemos quem é \"ele\".",
+   "trap": "E parece proposição, mas o sujeito \"ele\" é indefinido.",
    "n": 2
   },
   {
@@ -83,19 +83,19 @@ window.AULAS.push({
   },
   {
    "sec": "Proposições",
+   "nivel": "Médio",
    "cmd": "Assinale a alternativa que apresenta uma sentença aberta.",
    "stem": [],
    "alts": [
-    "7 + 3 = 11",
-    "Existem livros raros no acervo.",
-    "Ninguém devolveu o livro no prazo.",
-    "x + 2 = 9",
-    "0 · x = 4"
+    "10 − 4 = 6",
+    "Algum leitor pediu o livro de volta.",
+    "y − 3 = 12",
+    "Nenhum livro está rasgado.",
+    "x + 1 = x + 2"
    ],
-   "ans": "D",
-   "comment": "Em D, o valor lógico depende de x. A e E são proposições falsas (E vira 0 = 4). B e C são proposições: \"existem\" e \"ninguém\" são quantificadores.",
-   "trap": "A alternativa E tem x, mas qualquer valor de x dá 0 = 4: é uma proposição falsa.",
-   "nivel": "Médio",
+   "ans": "C",
+   "comment": "Em C, o valor lógico depende de y. A é proposição verdadeira e E é proposição falsa (vira 1 = 2 para qualquer x). B e D são proposições: \"algum\" e \"nenhum\" são quantificadores.",
+   "trap": "E tem x, mas o resultado não muda com x: é sempre falsa, então é proposição.",
    "n": 5
   },
   {
@@ -123,43 +123,43 @@ window.AULAS.push({
   },
   {
    "sec": "Proposições",
-   "cmd": "Quais frases são proposições simples?",
+   "nivel": "Médio",
+   "cmd": "Quais frases são proposições compostas?",
    "stem": [
-    "I. A biblioteca abre aos sábados.",
-    "II. O livro está na estante e está catalogado.",
-    "III. Se chover, a feira do livro será adiada.",
-    "IV. Porto Alegre é a capital do Rio Grande do Sul."
+    "I. O acervo foi digitalizado.",
+    "II. Se o sistema cair, os empréstimos são suspensos.",
+    "III. A sala de estudos é ampla e bem iluminada.",
+    "IV. O livro mais antigo do acervo é de 1890."
    ],
    "alts": [
     "Apenas I.",
-    "Apenas I e IV.",
+    "Apenas II.",
     "Apenas II e III.",
-    "Apenas I, II e IV.",
-    "I, II, III e IV."
+    "Apenas I e IV.",
+    "II, III e IV."
    ],
-   "ans": "B",
-   "comment": "I e IV têm uma ideia só. II liga duas ideias com \"e\" (conjunção) e III liga duas ideias com \"se… então\" (condicional), então são compostas.",
-   "trap": "Frase longa não é composta. O que define é o conectivo ligando duas ideias.",
-   "nivel": "Médio",
+   "ans": "C",
+   "comment": "II liga duas ideias com \"se… então\" e III liga duas ideias com \"e\" (a sala é ampla; a sala é bem iluminada). I e IV têm uma ideia só.",
+   "trap": "IV tem data e detalhe, mas é uma ideia só. O que define composta é o conectivo ligando ideias.",
    "n": 7
   },
   {
    "sec": "Proposições",
+   "nivel": "Médio",
    "cmd": "Assinale a negação da proposição.",
    "stem": [
-    "\"A temperatura do acervo está acima de 20 °C.\""
+    "\"O empréstimo dura mais de 7 dias.\""
    ],
    "alts": [
-    "A temperatura do acervo está abaixo de 20 °C.",
-    "A temperatura do acervo não está acima de 20 °C.",
-    "A temperatura do acervo é igual a 20 °C.",
-    "A temperatura do acervo está acima de 25 °C.",
-    "A temperatura do acervo não está abaixo de 20 °C."
+    "O empréstimo dura menos de 7 dias.",
+    "O empréstimo dura exatamente 7 dias.",
+    "O empréstimo não dura mais de 7 dias.",
+    "O empréstimo dura mais de 14 dias.",
+    "O empréstimo dura menos de 7 dias ou mais de 14 dias."
    ],
-   "ans": "B",
-   "comment": "A negação só precisa tornar falso o que foi afirmado: \"não está acima de 20 °C\". Isso inclui estar abaixo e também estar exatamente em 20 °C.",
-   "trap": "A alternativa A usa o \"antônimo\" e esquece o caso de ser exatamente 20 °C.",
-   "nivel": "Médio",
+   "ans": "C",
+   "comment": "A negação precisa cobrir todos os casos em que a frase original é falsa: 7 dias ou menos. \"Não dura mais de 7 dias\" faz exatamente isso.",
+   "trap": "A esquece o caso \"exatamente 7 dias\". Negar com o oposto (menos) quase sempre está errado.",
    "n": 8
   },
   {
@@ -181,21 +181,21 @@ window.AULAS.push({
   },
   {
    "sec": "Proposições",
+   "nivel": "Difícil",
    "cmd": "Assinale a negação da proposição.",
    "stem": [
-    "\"A bibliotecária afirmou que o livro foi devolvido.\""
+    "\"O diretor garantiu que a obra foi restaurada.\""
    ],
    "alts": [
-    "A bibliotecária afirmou que o livro não foi devolvido.",
-    "A bibliotecária não afirmou que o livro foi devolvido.",
-    "A bibliotecária negou que o livro foi devolvido.",
-    "O livro não foi devolvido.",
-    "A bibliotecária não afirmou que o livro não foi devolvido."
+    "O diretor garantiu que a obra não foi restaurada.",
+    "O diretor não garantiu que a obra foi restaurada.",
+    "O diretor negou que a obra foi restaurada.",
+    "A obra não foi restaurada.",
+    "O diretor não garantiu que a obra não foi restaurada."
    ],
    "ans": "B",
-   "comment": "Em frase com \"que\", nega-se o verbo principal (\"afirmou\"). Ela pode simplesmente não ter dito nada: por isso \"não afirmou\" é a negação.",
-   "trap": "A alternativa A nega o verbo errado (o da oração com \"que\"). C troca por um antônimo.",
-   "nivel": "Difícil",
+   "comment": "A frase afirma o que o diretor garantiu. Para negar, nega-se o verbo principal (\"garantiu\"), mantendo o resto igual.",
+   "trap": "A nega só a parte de dentro. C troca por um verbo com outro sentido (negar não é o mesmo que \"não garantir\").",
    "n": 10
   },
   {
@@ -268,22 +268,22 @@ window.AULAS.push({
   },
   {
    "sec": "Conectivos",
-   "cmd": "Qual é o valor lógico de p ∧ q, ¬p ∧ q e p ∧ ¬q, nessa ordem?",
+   "nivel": "Fácil",
+   "cmd": "Qual é o valor lógico de <span class=\"m\">p ∧ q</span>, <span class=\"m\">¬p ∧ q</span> e <span class=\"m\">p ∧ ¬q</span>, nessa ordem?",
    "stem": [
-    "p: \"o livro está na estante\" é <b>verdadeira</b>.",
-    "q: \"o livro está catalogado\" é <b>falsa</b>."
+    "p: \"a sala de leitura está aberta\" é <b>falsa</b>.",
+    "q: \"o ar-condicionado está ligado\" é <b>verdadeira</b>."
    ],
    "alts": [
     "V, F, F",
-    "F, F, V",
     "F, V, F",
+    "F, F, V",
     "V, V, F",
     "F, F, F"
    ],
    "ans": "B",
-   "comment": "<span class=\"m\">p ∧ q</span> é F, porque q é falsa. <span class=\"m\">¬p ∧ q</span> é F, porque ¬p e q são falsas. <span class=\"m\">p ∧ ¬q</span> é V, porque p e ¬q são verdadeiras.",
-   "trap": "Negue cada letra antes de aplicar o \"e\": ¬q é verdadeira.",
-   "nivel": "Fácil",
+   "comment": "<span class=\"m\">p ∧ q</span> é F, porque p é falsa. <span class=\"m\">¬p ∧ q</span> é V, porque ¬p e q são verdadeiras. <span class=\"m\">p ∧ ¬q</span> é F, porque as duas partes são falsas.",
+   "trap": "Negue cada letra antes de aplicar o \"e\": ¬p é verdadeira.",
    "n": 15
   },
   {
@@ -307,41 +307,40 @@ window.AULAS.push({
   },
   {
    "sec": "Conectivos",
-   "cmd": "Nessa situação, a proposição é:",
+   "nivel": "Médio",
+   "cmd": "A palestra foi presencial e não foi on-line. Nessa situação, a proposição é:",
    "stem": [
-    "\"Ou o usuário renova o empréstimo, ou devolve o livro.\"",
-    "O usuário renovou o empréstimo e também devolveu o livro."
+    "\"Ou a palestra é presencial, ou é on-line.\""
    ],
    "alts": [
-    "verdadeira, pois ao menos uma das partes é verdadeira.",
     "falsa, pois as duas partes são verdadeiras.",
+    "verdadeira, pois exatamente uma das partes é verdadeira.",
+    "falsa, pois uma das partes é falsa.",
     "verdadeira, pois as duas partes são verdadeiras.",
-    "falsa, pois as duas partes são falsas.",
     "impossível de avaliar."
    ],
    "ans": "B",
-   "comment": "\"Ou… ou\" é disjunção exclusiva: só é verdadeira quando exatamente uma parte é verdadeira. Como o usuário renovou e devolveu, as duas partes são verdadeiras, então a proposição é falsa.",
-   "trap": "A alternativa A seria a resposta para o \"ou\" simples (inclusivo).",
-   "nivel": "Médio",
+   "comment": "\"Ou… ou\" é disjunção exclusiva: é verdadeira quando exatamente uma parte é verdadeira. \"Presencial\" é V e \"on-line\" é F.",
+   "trap": "C seria o raciocínio do \"e\": no \"ou… ou\", uma parte falsa é justamente o que se espera.",
    "n": 17
   },
   {
    "sec": "Conectivos",
+   "nivel": "Médio",
    "cmd": "Essa proposição é FALSA quando:",
    "stem": [
-    "\"Se o livro é raro, então ele não pode ser emprestado.\""
+    "\"Se o livro está danificado, então não volta para a estante.\""
    ],
    "alts": [
-    "o livro não é raro e pode ser emprestado.",
-    "o livro não é raro e não pode ser emprestado.",
-    "o livro é raro e não pode ser emprestado.",
-    "o livro é raro e pode ser emprestado.",
+    "o livro não está danificado e volta para a estante.",
+    "o livro não está danificado e não volta para a estante.",
+    "o livro está danificado e volta para a estante.",
+    "o livro está danificado e não volta para a estante.",
     "em nenhum caso."
    ],
-   "ans": "D",
-   "comment": "O condicional só é falso quando a primeira parte é verdadeira e a segunda é falsa. Primeira parte V: o livro é raro. Segunda parte F: ele pode ser emprestado.",
-   "trap": "As alternativas A e B têm o antecedente falso: nesse caso o condicional é sempre verdadeiro.",
-   "nivel": "Médio",
+   "ans": "C",
+   "comment": "O condicional só é falso quando a primeira parte é V e a segunda é F. Primeira parte V: o livro está danificado. Segunda parte F: ele volta para a estante.",
+   "trap": "A e B têm a primeira parte falsa: nesse caso o condicional é sempre verdadeiro.",
    "tabela": {
     "vars": [
      "p",
@@ -351,7 +350,7 @@ window.AULAS.push({
      "¬q",
      "p → ¬q"
     ],
-    "legenda": "p: o livro é raro.   q: o livro pode ser emprestado.   A frase é p → ¬q."
+    "legenda": "p: o livro está danificado.   q: o livro volta para a estante.   A frase é p → ¬q."
    },
    "n": 18
   },
@@ -395,40 +394,40 @@ window.AULAS.push({
   },
   {
    "sec": "Conectivos",
+   "nivel": "Médio",
    "cmd": "Assinale a proposição verdadeira.",
    "stem": [
-    "p é <b>verdadeira</b> e q é <b>falsa</b>."
+    "p é <b>falsa</b> e q é <b>verdadeira</b>."
    ],
    "alts": [
-    "<span class=\"m\">p → q</span>",
-    "<span class=\"m\">p ↔ q</span>",
     "<span class=\"m\">p ∧ q</span>",
+    "<span class=\"m\">p ↔ q</span>",
     "<span class=\"m\">q → p</span>",
-    "<span class=\"m\">¬p ∨ q</span>"
+    "<span class=\"m\">p → q</span>",
+    "<span class=\"m\">¬q ∨ p</span>"
    ],
    "ans": "D",
-   "comment": "<span class=\"m\">q → p</span> tem antecedente falso (q é F), então é verdadeira. As outras dão F: <span class=\"m\">p → q</span> é V → F; <span class=\"m\">p ↔ q</span> tem valores diferentes; <span class=\"m\">p ∧ q</span> tem uma parte F; <span class=\"m\">¬p ∨ q</span> é F ∨ F.",
+   "comment": "<span class=\"m\">p → q</span> tem a primeira parte falsa (p é F), então é verdadeira. As outras dão F: <span class=\"m\">p ∧ q</span> tem uma parte F; <span class=\"m\">p ↔ q</span> tem valores diferentes; <span class=\"m\">q → p</span> é V → F; <span class=\"m\">¬q ∨ p</span> é F ∨ F.",
    "trap": "p → q e q → p não são a mesma coisa: a ordem muda o resultado.",
-   "nivel": "Médio",
    "n": 21
   },
   {
    "sec": "Conectivos",
+   "nivel": "Difícil",
    "cmd": "Sabendo que a proposição é FALSA, é correto afirmar que:",
    "stem": [
-    "\"Se o usuário pagou a multa, então não está bloqueado.\""
+    "\"Se a aluna entregou o trabalho, então não perdeu ponto.\""
    ],
    "alts": [
-    "O usuário não pagou a multa.",
-    "O usuário não está bloqueado.",
-    "O usuário pagou a multa e está bloqueado.",
-    "O usuário não pagou a multa e está bloqueado.",
-    "O usuário não pagou a multa e não está bloqueado."
+    "A aluna não entregou o trabalho.",
+    "A aluna não perdeu ponto.",
+    "A aluna não entregou o trabalho e perdeu ponto.",
+    "A aluna entregou o trabalho e perdeu ponto.",
+    "A aluna não entregou o trabalho e não perdeu ponto."
    ],
-   "ans": "C",
-   "comment": "Condicional falso só tem um caso: primeira parte V e segunda parte F. Então \"pagou a multa\" é V e \"não está bloqueado\" é F, ou seja, o usuário está bloqueado.",
-   "trap": "Negar a segunda parte: \"não está bloqueado\" falso significa \"está bloqueado\".",
-   "nivel": "Difícil",
+   "ans": "D",
+   "comment": "Condicional falso só tem um caso: primeira parte V e segunda parte F. Então \"entregou o trabalho\" é V e \"não perdeu ponto\" é F, ou seja, ela perdeu ponto.",
+   "trap": "Negar a segunda parte: \"não perdeu ponto\" falso significa \"perdeu ponto\".",
    "n": 22
   },
   {
@@ -524,22 +523,22 @@ window.AULAS.push({
   },
   {
    "sec": "Tradução",
-   "cmd": "A proposição ¬p ∧ ¬q corresponde a:",
+   "nivel": "Fácil",
+   "cmd": "A proposição <span class=\"m\">p ∧ ¬q</span> corresponde a:",
    "stem": [
-    "p: O usuário devolveu o livro.",
-    "q: O usuário pagou a multa."
+    "p: O leitor reservou a sala.",
+    "q: O leitor compareceu."
    ],
    "alts": [
-    "O usuário não devolveu o livro ou não pagou a multa.",
-    "O usuário não devolveu o livro e não pagou a multa.",
-    "Não é verdade que o usuário devolveu o livro e pagou a multa.",
-    "Se o usuário não devolveu o livro, então não pagou a multa.",
-    "O usuário devolveu o livro ou pagou a multa."
+    "O leitor reservou a sala e compareceu.",
+    "O leitor reservou a sala e não compareceu.",
+    "O leitor não reservou a sala e compareceu.",
+    "Se o leitor reservou a sala, então não compareceu.",
+    "O leitor reservou a sala ou não compareceu."
    ],
    "ans": "B",
-   "comment": "<span class=\"m\">¬p</span> = \"não devolveu o livro\", <span class=\"m\">¬q</span> = \"não pagou a multa\", e <span class=\"m\">∧</span> = \"e\". A alternativa C é <span class=\"m\">¬(p ∧ q)</span>, que é outra proposição.",
-   "trap": "Negar cada parte (B) é diferente de negar a frase inteira (C).",
-   "nivel": "Fácil",
+   "comment": "<span class=\"m\">∧</span> é o \"e\" e a negação vale só para q: \"reservou\" e \"não compareceu\".",
+   "trap": "",
    "n": 27
   },
   {
@@ -624,100 +623,100 @@ window.AULAS.push({
   },
   {
    "sec": "Tradução",
+   "nivel": "Médio",
    "cmd": "A frase equivale a:",
    "stem": [
-    "\"Ter carteirinha é condição necessária para o usuário retirar livros.\""
+    "\"Ser maior de idade é condição necessária para o usuário fazer o cadastro.\""
    ],
    "alts": [
-    "Se o usuário tem carteirinha, então retira livros.",
-    "Se o usuário retira livros, então tem carteirinha.",
-    "O usuário retira livros se, e somente se, tem carteirinha.",
-    "O usuário tem carteirinha e retira livros.",
-    "Se o usuário não retira livros, então não tem carteirinha."
+    "Se o usuário é maior de idade, então faz o cadastro.",
+    "Se o usuário faz o cadastro, então é maior de idade.",
+    "O usuário faz o cadastro se, e somente se, é maior de idade.",
+    "O usuário é maior de idade e faz o cadastro.",
+    "Se o usuário não faz o cadastro, então não é maior de idade."
    ],
    "ans": "B",
-   "comment": "A condição necessária fica depois da seta. Ter carteirinha é necessário, então: retira livros → tem carteirinha.",
-   "trap": "A alternativa A inverte a seta: ela trata a carteirinha como condição suficiente.",
-   "nivel": "Médio",
+   "comment": "\"q é condição necessária para p\" é p → q. Quem faz o cadastro com certeza é maior de idade; ser maior de idade, sozinho, não garante o cadastro.",
+   "trap": "A inverte a ordem: trata a condição necessária como se fosse suficiente.",
    "n": 32
   },
   {
    "sec": "Tradução",
+   "nivel": "Médio",
    "cmd": "A frase é representada por:",
    "stem": [
-    "p: A biblioteca empresta o livro.",
-    "q: O usuário apresenta a carteirinha.",
-    "\"A biblioteca empresta o livro somente se o usuário apresenta a carteirinha.\""
+    "p: O usuário renova o empréstimo.",
+    "q: O usuário está em dia com a biblioteca.",
+    "\"O usuário renova o empréstimo somente se está em dia com a biblioteca.\""
    ],
    "alts": [
-    "<span class=\"m\">p ∧ q</span>",
-    "<span class=\"m\">q → p</span>",
     "<span class=\"m\">p → q</span>",
+    "<span class=\"m\">q → p</span>",
     "<span class=\"m\">p ↔ q</span>",
+    "<span class=\"m\">p ∧ q</span>",
     "<span class=\"m\">p ∨ q</span>"
    ],
-   "ans": "C",
-   "comment": "\"p somente se q\" é condicional: se a biblioteca empresta, então o usuário apresentou a carteirinha. A ordem é p → q.",
-   "trap": "A alternativa D usa ↔, mas a frase não tem \"se, e somente se\".",
-   "nivel": "Médio",
+   "ans": "A",
+   "comment": "\"p somente se q\" é p → q. A condição que vem depois do \"somente se\" é a necessária e fica à direita da seta.",
+   "trap": "\"Somente se\" não é \"se e somente se\": falta a volta, então não é bicondicional.",
    "n": 33
   },
   {
    "sec": "Tradução",
+   "nivel": "Médio",
    "cmd": "Assinale a representação correta da frase.",
    "stem": [
-    "p: Hoje é feriado.",
-    "q: A biblioteca abre.",
-    "\"A biblioteca não abre se, e somente se, hoje é feriado.\""
+    "p: A biblioteca recebe doações.",
+    "q: O espaço está cheio.",
+    "\"A biblioteca recebe doações se, e somente se, o espaço não está cheio.\""
    ],
    "alts": [
-    "<span class=\"m\">¬q → p</span>",
+    "<span class=\"m\">¬p ↔ q</span>",
     "<span class=\"m\">p ↔ ¬q</span>",
     "<span class=\"m\">p → ¬q</span>",
-    "<span class=\"m\">¬q ∧ p</span>",
-    "<span class=\"m\">q ↔ p</span>"
+    "<span class=\"m\">¬q → p</span>",
+    "<span class=\"m\">p ∧ ¬q</span>"
    ],
    "ans": "B",
-   "comment": "\"A biblioteca não abre\" é <span class=\"m\">¬q</span> e \"se, e somente se\" é <span class=\"m\">↔</span>. A frase é <span class=\"m\">¬q ↔ p</span>, que é o mesmo que <span class=\"m\">p ↔ ¬q</span>: no bicondicional, a ordem não muda o valor.",
-   "trap": "A e C usam →, mas a frase pede ↔. E esquece a negação.",
-   "nivel": "Médio",
+   "comment": "\"Se, e somente se\" é o bicondicional. A negação está em q (\"não está cheio\"), então fica p ↔ ¬q.",
+   "trap": "Veja em qual parte da frase está o \"não\": ele vai para a letra certa.",
    "n": 34
   },
   {
    "sec": "Tradução",
-   "cmd": "Sem parênteses, a proposição p ∧ q → r deve ser lida como:",
+   "nivel": "Médio",
+   "cmd": "Sem parênteses, a proposição <span class=\"m\">¬p → q ∧ r</span> deve ser lida como:",
    "stem": [],
    "alts": [
-    "<span class=\"m\">p ∧ (q → r)</span>",
-    "<span class=\"m\">(p ∧ q) → r</span>",
-    "<span class=\"m\">p → (q ∧ r)</span>",
-    "<span class=\"m\">¬(p ∧ q) → r</span>",
-    "<span class=\"m\">(p → r) ∧ q</span>"
+    "<span class=\"m\">(¬p → q) ∧ r</span>",
+    "<span class=\"m\">¬(p → q ∧ r)</span>",
+    "<span class=\"m\">¬p → (q ∧ r)</span>",
+    "<span class=\"m\">¬(p → q) ∧ r</span>",
+    "<span class=\"m\">(¬p ∧ q) → r</span>"
    ],
-   "ans": "B",
-   "comment": "O \"e\" tem prioridade sobre o \"se… então\". Por isso <span class=\"m\">p ∧ q</span> se forma primeiro, e o resultado é o antecedente do condicional.",
-   "trap": "A alternativa A aplica a seta primeiro, contrariando a ordem.",
-   "nivel": "Médio",
+   "ans": "C",
+   "comment": "Pela ordem de precedência: primeiro o ¬ (só sobre p), depois o ∧ (q ∧ r) e por último o →.",
+   "trap": "O ¬ sem parênteses alcança só a letra que vem logo depois.",
    "n": 35
   },
   {
    "sec": "Tradução",
+   "nivel": "Difícil",
    "cmd": "A frase é representada por:",
    "stem": [
-    "p: Chove.   q: A feira é adiada.   r: O museu fecha.",
-    "\"Se chove, então a feira é adiada, e o museu fecha.\""
+    "p: O leitor estuda.   q: A biblioteca fecha.   r: O leitor volta para casa.",
+    "\"O leitor estuda, ou, se a biblioteca fecha, ele volta para casa.\""
    ],
    "alts": [
-    "<span class=\"m\">p → (q ∧ r)</span>",
-    "<span class=\"m\">(p → q) ∧ r</span>",
-    "<span class=\"m\">p ∧ (q → r)</span>",
-    "<span class=\"m\">(p ∧ q) → r</span>",
-    "<span class=\"m\">p → (q ∨ r)</span>"
+    "<span class=\"m\">(p ∨ q) → r</span>",
+    "<span class=\"m\">p ∨ (q → r)</span>",
+    "<span class=\"m\">p → (q ∨ r)</span>",
+    "<span class=\"m\">(p → q) ∨ r</span>",
+    "<span class=\"m\">p ∧ (q → r)</span>"
    ],
    "ans": "B",
-   "comment": "A vírgula antes de \"e o museu fecha\" fecha o bloco do condicional. Primeiro se monta p → q; depois ele se liga a r pelo \"e\".",
-   "trap": "Sem a vírgula, a ordem de precedência daria p → (q ∧ r), a alternativa A.",
-   "nivel": "Difícil",
+   "comment": "A vírgula separa os blocos: de um lado \"o leitor estuda\"; do outro, \"se a biblioteca fecha, ele volta para casa\". O \"ou\" liga os dois blocos.",
+   "trap": "Sem as vírgulas, a precedência faria o \"ou\" ser resolvido antes da seta, o que daria A.",
    "n": 36
   },
   {
@@ -821,29 +820,29 @@ window.AULAS.push({
   },
   {
    "sec": "Tabela-verdade",
+   "nivel": "Médio",
    "cmd": "A sequência da última coluna, de cima para baixo, é:",
    "stem": [
-    "Monte a tabela-verdade de <span class=\"m\">p → ¬q</span>, com as linhas na ordem VV, VF, FV, FF."
+    "Monte a tabela-verdade de <span class=\"m\">¬p → q</span>, com as linhas na ordem VV, VF, FV, FF."
    ],
    "alts": [
     "V – V – V – F",
     "F – V – V – V",
     "V – F – V – V",
-    "F – F – V – V",
-    "V – F – F – V"
+    "V – V – F – V",
+    "F – F – V – V"
    ],
-   "ans": "B",
-   "comment": "<span class=\"m\">¬q</span> vale F, V, F, V. O condicional só é falso com antecedente V e consequente F: isso só acontece na 1ª linha (p = V, <span class=\"m\">¬q</span> = F). As outras dão V.",
-   "trap": "",
-   "nivel": "Médio",
+   "ans": "A",
+   "comment": "¬p é F, F, V, V. O condicional só é F quando a primeira parte (¬p) é V e a segunda (q) é F: a linha FF.",
+   "trap": "Nas duas primeiras linhas ¬p é F, então o condicional é V sem precisar olhar q.",
    "tabela": {
     "vars": [
      "p",
      "q"
     ],
     "cols": [
-     "¬q",
-     "p → ¬q"
+     "¬p",
+     "¬p → q"
     ]
    },
    "n": 42
@@ -879,21 +878,21 @@ window.AULAS.push({
   },
   {
    "sec": "Tabela-verdade",
+   "nivel": "Médio",
    "cmd": "Quantas linhas tem a tabela-verdade dessa proposição?",
    "stem": [
-    "<span class=\"m\">[(p ∧ q) → r] ∨ (p → ¬q)</span>"
+    "<span class=\"m\">(p ↔ ¬r) ∨ [q ∧ (s → p)]</span>"
    ],
    "alts": [
     "4",
-    "6",
     "8",
+    "12",
     "16",
     "32"
    ],
-   "ans": "C",
-   "comment": "As letras diferentes são p, q e r: n = 3. Então são 2³ = 8 linhas. Não importa que p e q apareçam mais de uma vez.",
-   "trap": "Contar 5 ocorrências de letras levaria a 32 linhas.",
-   "nivel": "Médio",
+   "ans": "D",
+   "comment": "Há 4 letras diferentes (p, q, r, s): 2⁴ = 16 linhas.",
+   "trap": "p aparece duas vezes, mas conta uma só. Negação, colchetes e parênteses não mudam o número de linhas.",
    "n": 44
   },
   {
@@ -924,19 +923,19 @@ window.AULAS.push({
   },
   {
    "sec": "Tabela-verdade",
+   "nivel": "Médio",
    "cmd": "Assinale a proposição que é uma tautologia.",
    "stem": [],
    "alts": [
-    "<span class=\"m\">p ∧ ¬p</span>",
-    "<span class=\"m\">p → q</span>",
-    "<span class=\"m\">p ∨ ¬p</span>",
+    "<span class=\"m\">p → ¬p</span>",
+    "<span class=\"m\">q ∧ ¬q</span>",
     "<span class=\"m\">p ↔ ¬p</span>",
-    "<span class=\"m\">p ∧ q</span>"
+    "<span class=\"m\">q → q</span>",
+    "<span class=\"m\">p ∨ q</span>"
    ],
-   "ans": "C",
-   "comment": "<span class=\"m\">p ∨ ¬p</span> é sempre V: ou p é verdadeira, ou ¬p é. A e D são contradições (sempre F). B e E são contingências.",
-   "trap": "A e D também têm resultado fixo, mas sempre F: são contradições.",
-   "nivel": "Médio",
+   "ans": "D",
+   "comment": "Em q → q as duas partes têm sempre o mesmo valor, então nunca acontece V → F: é V em todas as linhas.",
+   "trap": "B e C são contradições. A e E são contingências.",
    "n": 46
   },
   {
