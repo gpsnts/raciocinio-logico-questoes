@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raciocínio Lógico · Questões</title>
+<meta name="description" content="Questões comentadas de Raciocínio Lógico para concursos.">
+<style>
+  :root {
+    --navy: #0B2942; --cream: #FFFDF8; --paper: #F7F2E8; --gray: #5F6B7A;
+    --teal: #167A9A; --gold: #D2A33A; --green: #1A7F5A; --red: #C0392B; --line: #E3E8EE;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--navy);
+    font-family: Calibri, "Segoe UI", Carlito, "Helvetica Neue", Arial, sans-serif; font-size: 18px; line-height: 1.45; }
+  .topbar { height: 8px; background: var(--gold); }
+  header { max-width: 860px; margin: 0 auto; padding: 28px 20px 8px; }
+  .eyebrow { font-size: 13px; letter-spacing: .18em; text-transform: uppercase; color: var(--teal); font-weight: 700; }
+  h1 { font-size: 30px; margin: 4px 0 6px; line-height: 1.2; }
+  .sub { color: var(--gray); margin: 0; }
+  main { max-width: 860px; margin: 0 auto; padding: 8px 20px 60px; }
+  .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 18px 0 8px; }
+  .controls select, .controls button { font: inherit; font-size: 15px; padding: 7px 12px; border-radius: 8px;
+    border: 1px solid var(--line); background: var(--cream); color: var(--navy); cursor: pointer; }
+  .chip { border-radius: 999px !important; }
+  .chip[aria-pressed="true"] { background: var(--navy); color: #fff; border-color: var(--navy); }
+  .score { margin-left: auto; font-size: 15px; color: var(--gray); }
+  .score b { color: var(--navy); }
+  .q { background: var(--cream); border: 1px solid var(--line); border-radius: 14px; padding: 20px 22px; margin: 16px 0;
+    box-shadow: 0 1px 2px rgba(11,41,66,.05); }
+  .q .tag { font-size: 12px; letter-spacing: .16em; text-transform: uppercase; color: var(--teal); font-weight: 700; }
+  .q h2 { font-size: 21px; margin: 4px 0 12px; }
+  .stem { background: var(--line); border-radius: 10px; padding: 10px 14px; margin-bottom: 12px; }
+  .stem p { margin: 3px 0; }
+  .alts { list-style: none; margin: 0; padding: 0; }
+  .alts button { width: 100%; text-align: left; display: flex; gap: 12px; align-items: center; font: inherit;
+    background: #fff; color: var(--navy); border: 1px solid var(--line); border-radius: 10px; padding: 9px 12px; margin: 7px 0; cursor: pointer; }
+  .alts button:hover:not(:disabled) { border-color: var(--teal); }
+  .alts button:disabled { cursor: default; }
+  .letter { flex: none; width: 28px; height: 28px; border-radius: 50%; background: var(--navy); color: #fff;
+    display: grid; place-items: center; font-weight: 700; font-size: 15px; }
+  .alts .right { border-color: var(--green); background: #E9F5EF; }
+  .alts .right .letter { background: var(--green); }
+  .alts .wrong { border-color: var(--red); background: #FBECEA; }
+  .alts .wrong .letter { background: var(--red); }
+  .feedback { margin-top: 12px; border-left: 5px solid var(--green); background: #fff; border-radius: 8px; padding: 10px 14px; }
+  .feedback.bad { border-left-color: var(--red); }
+  .feedback .verdict { font-weight: 700; }
+  .feedback p { margin: 6px 0; }
+  .trap { border-left: 5px solid var(--gold); background: #FBF4E2; border-radius: 8px; padding: 8px 14px; margin-top: 8px; }
+  .trap b { color: #8A6512; }
+  .m { font-family: "Cambria Math", Cambria, "STIX Two Math", "Times New Roman", serif; white-space: nowrap; }
+  .empty { color: var(--gray); text-align: center; padding: 30px; }
+  footer { background: var(--navy); color: #fff; font-size: 13px; letter-spacing: .08em; text-transform: uppercase;
+    padding: 12px 20px; text-align: center; }
+  @media (max-width: 560px) { body { font-size: 17px; } h1 { font-size: 25px; } .score { margin-left: 0; width: 100%; } }
+</style>
+</head>
+<body>
+<div class="topbar"></div>
+<header>
+  <div class="eyebrow">Raciocínio Lógico · Questões comentadas</div>
+  <h1 id="titulo">Questões</h1>
+  <p class="sub">Escolha uma alternativa para ver o gabarito, o comentário e a pegadinha.</p>
+</header>
+<main>
+  <div class="controls">
+    <select id="aula" aria-label="Aula"></select>
+    <span id="blocos"></span>
+    <button id="embaralhar" type="button">Embaralhar</button>
+    <button id="reiniciar" type="button">Recomeçar</button>
+    <span class="score" id="placar"></span>
+  </div>
+  <div id="lista"></div>
+</main>
+<footer>Raciocínio Lógico | Foco em concursos</footer>
+
+<!-- Cada aula é um arquivo em dados/. Para acrescentar uma aula, inclua outra linha aqui. -->
+<script src="dados/aula1.js"></script>
+<script>
+(function () {
+  const AULAS = window.AULAS || [];
+  const $ = id => document.getElementById(id);
+  const LETRAS = ['A', 'B', 'C', 'D', 'E'];
+  let aula = AULAS[0], bloco = 'Todos', ordem = null, respostas = {};
+
+  const chave = () => 'rl-respostas-' + aula.id;
+  function carregar() { try { respostas = JSON.parse(localStorage.getItem(chave())) || {}; } catch (e) { respostas = {}; } }
+  function salvar() { try { localStorage.setItem(chave(), JSON.stringify(respostas)); } catch (e) {} }
+
+  function montarFiltros() {
+    $('aula').innerHTML = AULAS.map((a, i) => `<option value="${i}">${a.titulo}</option>`).join('');
+    $('aula').style.display = AULAS.length > 1 ? '' : 'none';
+    $('blocos').innerHTML = ['Todos', ...aula.blocos].map(b =>
+      `<button type="button" class="chip" aria-pressed="${b === bloco}" data-b="${b}">${b}</button>`).join(' ');
+    $('blocos').querySelectorAll('button').forEach(btn => btn.onclick = () => { bloco = btn.dataset.b; montarFiltros(); render(); });
+  }
+
+  function placar() {
+    const feitas = Object.keys(respostas).length;
+    const certas = aula.questoes.filter(q => respostas[q.n] === q.ans).length;
+    $('placar').innerHTML = `Respondidas: <b>${feitas}/${aula.questoes.length}</b> · Acertos: <b>${certas}</b>`;
+  }
+
+  function cartao(q) {
+    const r = respostas[q.n];
+    const alts = q.alts.map((a, i) => {
+      const L = LETRAS[i];
+      let cls = '';
+      if (r) { if (L === q.ans) cls = 'right'; else if (L === r) cls = 'wrong'; }
+      return `<li><button type="button" data-l="${L}" class="${cls}" ${r ? 'disabled' : ''}><span class="letter">${L}</span><span>${a}</span></button></li>`;
+    }).join('');
+    const stem = q.stem.length ? `<div class="stem">${q.stem.map(s => `<p>${s}</p>`).join('')}</div>` : '';
+    let fb = '';
+    if (r) {
+      const ok = r === q.ans;
+      fb = `<div class="feedback ${ok ? '' : 'bad'}" role="status"><span class="verdict">${ok ? 'Acertou!' : 'Não foi dessa vez.'} Resposta: ${q.ans}</span><p>${q.comment}</p></div>` +
+           (q.trap ? `<div class="trap"><b>Pegadinha:</b> ${q.trap}</div>` : '');
+    }
+    return `<article class="q" id="q${q.n}"><div class="tag">Questão ${q.n} · ${q.sec}</div><h2>${q.cmd}</h2>${stem}<ul class="alts">${alts}</ul>${fb}</article>`;
+  }
+
+  function render() {
+    $('titulo').textContent = aula.titulo;
+    let qs = aula.questoes.filter(q => bloco === 'Todos' || q.sec === bloco);
+    if (ordem) qs = ordem.map(n => qs.find(q => q.n === n)).filter(Boolean);
+    $('lista').innerHTML = qs.length ? qs.map(cartao).join('') : '<p class="empty">Nenhuma questão neste bloco.</p>';
+    $('lista').querySelectorAll('.alts button').forEach(btn => btn.onclick = () => {
+      const n = +btn.closest('.q').id.slice(1);
+      respostas[n] = btn.dataset.l; salvar(); render();
+    });
+    placar();
+  }
+
+  $('aula').onchange = e => { aula = AULAS[+e.target.value]; bloco = 'Todos'; ordem = null; carregar(); montarFiltros(); render(); };
+  $('embaralhar').onclick = () => {
+    const ns = aula.questoes.map(q => q.n);
+    for (let i = ns.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [ns[i], ns[j]] = [ns[j], ns[i]]; }
+    ordem = ns; render();
+  };
+  $('reiniciar').onclick = () => { respostas = {}; ordem = null; salvar(); render(); window.scrollTo(0, 0); };
+
+  if (!aula) { $('lista').innerHTML = '<p class="empty">Nenhuma aula cadastrada.</p>'; return; }
+  carregar(); montarFiltros(); render();
+})();
+</script>
+</body>
+</html>
