@@ -103,7 +103,7 @@
 
 <script src="logica.js?v=2"></script>
 <!-- Cada aula é um arquivo em dados/. Para acrescentar uma aula, inclua outra linha aqui. -->
-<script src="dados/aula1.js?v=3"></script>
+<script src="dados/aula1.js?v=4"></script>
 <script>
 (function () {
   const AULAS = window.AULAS || [];
@@ -112,7 +112,7 @@
   const VF = b => (b ? 'V' : 'F');
   let aula = AULAS[0], bloco = 'Todos', nivel = 'Todos', ordem = null, respostas = {}, tabelas = {};
 
-  const chave = s => 'rl-' + s + '-' + aula.id + '-v3';
+  const chave = s => 'rl-' + s + '-' + aula.id + '-v4';
   function ler(k) { try { return JSON.parse(localStorage.getItem(chave(k))) || {}; } catch (e) { return {}; } }
   function gravar(k, v) { try { localStorage.setItem(chave(k), JSON.stringify(v)); } catch (e) {} }
   function carregar() { respostas = ler('respostas'); tabelas = ler('tabelas'); }

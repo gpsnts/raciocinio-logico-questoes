@@ -4,7 +4,7 @@ Site com questões comentadas de Raciocínio Lógico para concursos, no estilo d
 
 ## Conteúdo
 
-- **Aula 1:** proposições, conectivos e tabela-verdade. São 50 questões em 4 blocos (Proposições 12, Conectivos 12, Tradução 13, Tabela-verdade 13). Em cada bloco, a dificuldade vai de fácil a difícil.
+- **Aula 1:** proposições, conectivos e tabela-verdade. São 75 questões em 4 blocos (Proposições 18, Conectivos 18, Tradução 20, Tabela-verdade 19). Em cada bloco, a dificuldade vai de fácil a difícil.
 
 Em cada questão, o aluno escolhe uma alternativa e vê o gabarito, o comentário e a pegadinha. Dá para filtrar por bloco e por nível e embaralhar a ordem. O site guarda o progresso no próprio navegador do aluno.
 
