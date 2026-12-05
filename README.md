@@ -4,14 +4,17 @@ Site com questões comentadas de Raciocínio Lógico para concursos, no estilo d
 
 ## Conteúdo
 
-- **Aula 1:** proposições, conectivos e tabela-verdade. São 19 questões divididas em 4 blocos: Proposições, Conectivos, Tradução e Tabela-verdade.
+- **Aula 1:** proposições, conectivos e tabela-verdade. São 50 questões em 4 blocos (Proposições 12, Conectivos 12, Tradução 13, Tabela-verdade 13). Em cada bloco, a dificuldade vai de fácil a difícil.
 
-Em cada questão, o aluno escolhe uma alternativa e vê o gabarito, o comentário e a pegadinha. O site guarda o progresso no próprio navegador do aluno. Dá para filtrar por bloco e embaralhar a ordem.
+Em cada questão, o aluno escolhe uma alternativa e vê o gabarito, o comentário e a pegadinha. Dá para filtrar por bloco e por nível e embaralhar a ordem. O site guarda o progresso no próprio navegador do aluno.
+
+As questões que envolvem tabela-verdade têm um rascunho digitável. O aluno digita V ou F em cada célula, clica em "Conferir tabela" e vê as células certas e erradas. Também pode mostrar a tabela completa.
 
 ## Estrutura
 
 ```
-index.html        página do site (HTML, CSS e JavaScript num arquivo só)
+index.html        página do site
+logica.js         calcula as tabelas-verdade a partir das fórmulas (¬ ~ ∧ ∨ ⊻ → ↔ e parênteses)
 dados/aula1.js    questões da Aula 1
 .nojekyll         faz o GitHub Pages servir os arquivos como estão
 ```
@@ -33,6 +36,8 @@ Campos de cada questão:
 - `ans`: letra correta.
 - `comment`: comentário.
 - `trap`: pegadinha.
+- `nivel`: Fácil, Médio ou Difícil.
+- `tabela` (opcional): por exemplo, `{"vars": ["p", "q"], "cols": ["¬q", "p → ¬q"]}`. Cria a tabela digitável. O gabarito de cada célula é calculado pela própria fórmula da coluna.
 
 Fórmulas vão dentro de `<span class="m">…</span>`. Negrito vai em `<b>…</b>`.
 
