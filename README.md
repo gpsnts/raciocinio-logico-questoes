@@ -6,7 +6,7 @@ Site com questões comentadas de Raciocínio Lógico para concursos, no estilo d
 
 - **Aula 1:** proposições, conectivos e tabela-verdade. São 75 questões em 4 blocos (Proposições 18, Conectivos 18, Tradução 20, Tabela-verdade 19). Em cada bloco, a dificuldade vai de fácil a difícil.
 
-- **Aula 2:** negações, equivalências e valores lógicos. São 48 questões em 4 blocos (Negação, Condicional, Equivalência e Valores lógicos), 12 em cada, também de fácil a difícil.
+- **Aula 2:** negações, equivalências e valores lógicos. São 90 questões nos mesmos 5 blocos da apresentação (Equivalência, Negação, Condicional, Propriedades e Valores lógicos): 18 em cada, com 6 fáceis, 7 médias e 5 difíceis.
 
 Em cada questão, o aluno escolhe uma alternativa e vê o gabarito, o comentário e a pegadinha. Dá para filtrar por bloco e por nível e embaralhar a ordem. O site guarda o progresso no próprio navegador do aluno.
 

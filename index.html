@@ -23,6 +23,8 @@
   .controls select, .controls button { font: inherit; font-size: 15px; padding: 7px 12px; border-radius: 8px;
     border: 1px solid var(--line); background: var(--cream); color: var(--navy); cursor: pointer; }
   .chip { border-radius: 999px !important; }
+  .chips { display: inline-flex; flex-wrap: wrap; gap: 8px; }
+  .lbl { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; font-weight: 700; color: var(--gray); min-width: 46px; }
   .chip[aria-pressed="true"] { background: var(--navy); color: #fff; border-color: var(--navy); }
   .score { font-size: 15px; color: var(--gray); margin: 6px 0 0; text-align: right; }
   .score b { color: var(--navy); }
@@ -86,8 +88,10 @@
 </header>
 <main>
   <div class="controls">
-    <select id="aula" aria-label="Aula"></select>
-    <span id="blocos"></span>
+    <span class="lbl">Aula</span><span id="aulas" class="chips"></span>
+  </div>
+  <div class="controls">
+    <span class="lbl">Tema</span><span id="blocos" class="chips"></span>
   </div>
   <div class="controls">
     <select id="nivel" aria-label="Nível">
@@ -104,7 +108,7 @@
 <script src="logica.js?v=2"></script>
 <!-- Cada aula é um arquivo em dados/. Para acrescentar uma aula, inclua outra linha aqui. -->
 <script src="dados/aula1.js?v=4"></script>
-<script src="dados/aula2.js?v=1"></script>
+<script src="dados/aula2.js?v=2"></script>
 <script>
 (function () {
   const AULAS = window.AULAS || [];
@@ -113,14 +117,15 @@
   const VF = b => (b ? 'V' : 'F');
   let aula = AULAS[0], bloco = 'Todos', nivel = 'Todos', ordem = null, respostas = {}, tabelas = {};
 
-  const chave = s => 'rl-' + s + '-' + aula.id + '-v4';
+  const chave = s => 'rl-' + s + '-' + aula.id + '-v5';
   function ler(k) { try { return JSON.parse(localStorage.getItem(chave(k))) || {}; } catch (e) { return {}; } }
   function gravar(k, v) { try { localStorage.setItem(chave(k), JSON.stringify(v)); } catch (e) {} }
   function carregar() { respostas = ler('respostas'); tabelas = ler('tabelas'); }
 
   function montarFiltros() {
-    $('aula').innerHTML = AULAS.map((a, i) => `<option value="${i}">${a.titulo}</option>`).join('');
-    $('aula').style.display = AULAS.length > 1 ? '' : 'none';
+    $('aulas').innerHTML = AULAS.map((a, i) =>
+      `<button type="button" class="chip" aria-pressed="${a === aula}" data-i="${i}" title="${a.titulo}">${a.titulo.split(' · ')[0]}</button>`).join('');
+    $('aulas').querySelectorAll('button').forEach(btn => btn.onclick = () => trocarAula(+btn.dataset.i));
     $('blocos').innerHTML = ['Todos', ...aula.blocos].map(b =>
       `<button type="button" class="chip" aria-pressed="${b === bloco}" data-b="${b}">${b}</button>`).join(' ');
     $('blocos').querySelectorAll('button').forEach(btn => btn.onclick = () => { bloco = btn.dataset.b; montarFiltros(); render(); });
@@ -241,7 +246,11 @@
     placar();
   }
 
-  $('aula').onchange = e => { aula = AULAS[+e.target.value]; bloco = 'Todos'; nivel = 'Todos'; $('nivel').value = 'Todos'; ordem = null; carregar(); montarFiltros(); render(); };
+  function trocarAula(i) {
+    aula = AULAS[i]; bloco = 'Todos'; nivel = 'Todos'; $('nivel').value = 'Todos'; ordem = null;
+    try { history.replaceState(null, '', '#' + aula.id); } catch (e) {}
+    carregar(); montarFiltros(); render(); window.scrollTo(0, 0);
+  }
   $('nivel').onchange = e => { nivel = e.target.value; render(); };
   $('embaralhar').onclick = () => {
     const ns = aula.questoes.map(q => q.n);
@@ -254,6 +263,8 @@
   };
 
   if (!aula) { $('lista').innerHTML = '<p class="empty">Nenhuma aula cadastrada.</p>'; return; }
+  const inicial = AULAS.findIndex(a => '#' + a.id === location.hash);
+  if (inicial > 0) aula = AULAS[inicial];
   carregar(); montarFiltros(); render();
 })();
 </script>
