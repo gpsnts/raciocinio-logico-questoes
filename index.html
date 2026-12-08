@@ -37,6 +37,9 @@
   .q h2 { font-size: 21px; margin: 6px 0 12px; }
   .stem { background: var(--line); border-radius: 10px; padding: 10px 14px; margin-bottom: 12px; }
   .stem p { margin: 3px 0; white-space: pre-wrap; }
+  .texto { margin: 8px 0 6px; font-size: 18px; }
+  .texto p { margin: 4px 0; white-space: pre-wrap; }
+  .comando { font-weight: 700; font-size: 19px; margin: 10px 0 6px; }
   .alts { list-style: none; margin: 0; padding: 0; }
   .alts button { width: 100%; text-align: left; display: flex; gap: 12px; align-items: center; font: inherit;
     background: #fff; color: var(--navy); border: 1px solid var(--line); border-radius: 10px; padding: 9px 12px; margin: 7px 0; cursor: pointer; }
@@ -108,7 +111,7 @@
 
 <script src="logica.js?v=6"></script>
 <!-- Cada aula é um arquivo em dados/. Para acrescentar uma aula, inclua outra linha aqui. -->
-<script src="dados/aula1.js?v=4"></script>
+<script src="dados/aula1.js?v=5"></script>
 <script src="dados/aula2.js?v=2"></script>
 <script src="dados/aula3.js?v=1"></script>
 <script>
@@ -119,7 +122,7 @@
   const VF = b => (b ? 'V' : 'F');
   let aula = AULAS[0], bloco = 'Todos', nivel = 'Todos', ordem = null, respostas = {}, tabelas = {};
 
-  const chave = s => 'rl-' + s + '-' + aula.id + '-v5';
+  const chave = s => 'rl-' + s + '-' + aula.id + '-v6';
   function ler(k) { try { return JSON.parse(localStorage.getItem(chave(k))) || {}; } catch (e) { return {}; } }
   function gravar(k, v) { try { localStorage.setItem(chave(k), JSON.stringify(v)); } catch (e) {} }
   function carregar() { respostas = ler('respostas'); tabelas = ler('tabelas'); }
@@ -228,7 +231,11 @@
            (q.trap ? `<div class="trap"><b>Pegadinha:</b> ${q.trap}</div>` : '');
     }
     return `<article class="q" id="q${q.n}"><div class="tag"><span>Questão ${q.n} · ${q.sec}</span><span class="nivel ${q.nivel}">${q.nivel}</span></div>` +
-      `<h2>${q.cmd}</h2>${stem}${q.tabela ? htmlTabela(q) : ''}<ul class="alts">${alts}</ul>${fb}</article>`;
+      (aula.formato === 'banca'
+        // Formato da banca: texto-base primeiro, comando logo antes das alternativas.
+        ? `${q.stem.length ? `<div class="texto">${q.stem.map(s => `<p>${s}</p>`).join('')}</div>` : ''}<p class="comando">${q.cmd}</p>`
+        : `<h2>${q.cmd}</h2>${stem}`) +
+      `${q.tabela ? htmlTabela(q) : ''}<ul class="alts">${alts}</ul>${fb}</article>`;
   }
   function ligar(card, q) {
     card.querySelectorAll('.alts button').forEach(btn => btn.onclick = () => {
