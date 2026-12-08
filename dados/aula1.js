@@ -171,10 +171,10 @@ window.AULAS.push({
     "IV. O livro mais antigo do acervo é de 1890."
    ],
    "alts": [
-    "Apenas I.",
-    "Apenas II.",
-    "Apenas II e III.",
-    "Apenas I e IV.",
+    "Apenas em I.",
+    "Apenas em II.",
+    "Apenas em II e III.",
+    "Apenas em I e IV.",
     "II, III e IV."
    ],
    "ans": "C",

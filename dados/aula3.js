@@ -1,8 +1,9 @@
-// Questões da Aula 3, nos mesmos blocos da apresentação.
+// Questões da Aula 3 no formato da Fundação La Salle (texto-base primeiro, comando por último), nos mesmos blocos da apresentação.
 window.AULAS = window.AULAS || [];
 window.AULAS.push({
  "id": "aula3",
  "titulo": "Aula 3 · Quantificadores e diagramas lógicos",
+ "formato": "banca",
  "blocos": [
   "Quantificadores",
   "Categóricas",
@@ -13,7 +14,7 @@ window.AULAS.push({
   {
    "sec": "Quantificadores",
    "nivel": "Fácil",
-   "cmd": "Assinale a alternativa que apresenta um quantificador universal.",
+   "cmd": "Assinale a alternativa que apresenta um quantificador universal:",
    "stem": [],
    "alts": [
     "Algum aluno faltou à aula.",
@@ -30,7 +31,7 @@ window.AULAS.push({
   {
    "sec": "Quantificadores",
    "nivel": "Fácil",
-   "cmd": "Assinale a alternativa que apresenta um quantificador existencial.",
+   "cmd": "Assinale a alternativa que apresenta um quantificador existencial:",
    "stem": [],
    "alts": [
     "Há salas sem projetor.",
@@ -47,7 +48,7 @@ window.AULAS.push({
   {
    "sec": "Quantificadores",
    "nivel": "Fácil",
-   "cmd": "Assinale a sentença aberta.",
+   "cmd": "Assinale a alternativa que apresenta uma sentença aberta:",
    "stem": [],
    "alts": [
     "Todo número par é inteiro.",
@@ -65,7 +66,9 @@ window.AULAS.push({
    "sec": "Quantificadores",
    "nivel": "Fácil",
    "cmd": "O quantificador \"nenhum\" é classificado como:",
-   "stem": [],
+   "stem": [
+    "Na lógica, os quantificadores são classificados em universais e existenciais."
+   ],
    "alts": [
     "existencial.",
     "particular afirmativo.",
@@ -81,8 +84,10 @@ window.AULAS.push({
   {
    "sec": "Quantificadores",
    "nivel": "Fácil",
-   "cmd": "O símbolo <span class=\"m\">∃</span> significa:",
-   "stem": [],
+   "cmd": "Esse símbolo significa:",
+   "stem": [
+    "Na linguagem simbólica da lógica, usa-se o símbolo <span class=\"m\">∃</span>."
+   ],
    "alts": [
     "para todo.",
     "existe.",
@@ -98,7 +103,7 @@ window.AULAS.push({
   {
    "sec": "Quantificadores",
    "nivel": "Fácil",
-   "cmd": "Assinale a frase que NÃO é proposição.",
+   "cmd": "Assinale a alternativa que apresenta uma frase que NÃO é proposição:",
    "stem": [],
    "alts": [
     "Algum livro é raro.",
@@ -115,8 +120,10 @@ window.AULAS.push({
   {
    "sec": "Quantificadores",
    "nivel": "Médio",
-   "cmd": "Considerando apenas os números naturais (0, 1, 2, …), assinale a proposição VERDADEIRA.",
-   "stem": [],
+   "cmd": "Assinale a alternativa que apresenta uma proposição verdadeira nesse conjunto:",
+   "stem": [
+    "Considere o conjunto dos números naturais (0, 1, 2, 3, …)."
+   ],
    "alts": [
     "Para todo x, x · 1 = x.",
     "Para todo x, x > 5.",
@@ -132,8 +139,9 @@ window.AULAS.push({
   {
    "sec": "Quantificadores",
    "nivel": "Médio",
-   "cmd": "Quantas das frases abaixo são proposições?",
+   "cmd": "O número de frases que são proposições é:",
    "stem": [
+    "Analise as frases a seguir:",
     "I. Existe x tal que x > 3.",
     "II. x > 3",
     "III. Algum leitor devolveu o livro.",
@@ -155,7 +163,7 @@ window.AULAS.push({
   {
    "sec": "Quantificadores",
    "nivel": "Médio",
-   "cmd": "Assinale a sentença aberta.",
+   "cmd": "Assinale a alternativa que apresenta uma sentença aberta:",
    "stem": [],
    "alts": [
     "2x − x − x = 4",
@@ -172,9 +180,10 @@ window.AULAS.push({
   {
    "sec": "Quantificadores",
    "nivel": "Médio",
-   "cmd": "Sabe-se que é verdadeira a frase abaixo. Então, com certeza:",
+   "cmd": "Com base nessa informação, é correto afirmar, com certeza, que:",
    "stem": [
-    "\"Algum leitor devolveu o livro.\""
+    "Considere a afirmação: \"Algum leitor devolveu o livro.\"",
+    "Sabe-se que essa afirmação é verdadeira."
    ],
    "alts": [
     "todos os leitores devolveram o livro.",
@@ -191,9 +200,9 @@ window.AULAS.push({
   {
    "sec": "Quantificadores",
    "nivel": "Médio",
-   "cmd": "A afirmação é:",
+   "cmd": "Sobre essa afirmação, é correto dizer que ela é:",
    "stem": [
-    "\"Todo número primo é ímpar.\""
+    "Considere a afirmação: \"Todo número primo é ímpar.\""
    ],
    "alts": [
     "verdadeira, pois 3, 5 e 7 são primos ímpares.",
@@ -210,8 +219,10 @@ window.AULAS.push({
   {
    "sec": "Quantificadores",
    "nivel": "Médio",
-   "cmd": "A expressão <span class=\"m\">∀x, x² ≥ 0</span> (x real) lê-se:",
-   "stem": [],
+   "cmd": "Essa expressão pode ser lida corretamente como:",
+   "stem": [
+    "Considere a expressão <span class=\"m\">∀x, x² ≥ 0</span>, em que x é um número real."
+   ],
    "alts": [
     "Para todo x, x² ≥ 0.",
     "Existe x tal que x² ≥ 0.",
@@ -227,9 +238,9 @@ window.AULAS.push({
   {
    "sec": "Quantificadores",
    "nivel": "Médio",
-   "cmd": "Na frase abaixo, o quantificador e a qualidade são:",
+   "cmd": "Nessa afirmação, o quantificador e a qualidade são, respectivamente:",
    "stem": [
-    "\"Existe pelo menos uma sala de leitura aberta à noite.\""
+    "Considere a afirmação: \"Existe pelo menos uma sala de leitura aberta à noite.\""
    ],
    "alts": [
     "universal e afirmativa.",
@@ -245,9 +256,33 @@ window.AULAS.push({
   },
   {
    "sec": "Quantificadores",
+   "nivel": "Médio",
+   "stem": [
+    "Analise os itens a seguir:",
+    "I. \"Todo\", \"nenhum\" e \"qualquer\" são quantificadores universais.",
+    "II. \"x é maior que 5\" é uma proposição.",
+    "III. \"Existe um número natural maior que 5\" é uma proposição verdadeira."
+   ],
+   "cmd": "Está correto o que se afirma:",
+   "alts": [
+    "Apenas em I.",
+    "Apenas em II.",
+    "Apenas em III.",
+    "Apenas em I e III.",
+    "I, II e III."
+   ],
+   "ans": "D",
+   "comment": "O item I está certo: os três falam de todos os elementos. O item II está errado: sem saber quem é x, a frase é uma sentença aberta. O item III está certo: basta um número, como 6.",
+   "trap": "Com o quantificador, a sentença aberta vira proposição.",
+   "n": 14
+  },
+  {
+   "sec": "Quantificadores",
    "nivel": "Difícil",
-   "cmd": "Considerando os números inteiros, assinale a proposição VERDADEIRA.",
-   "stem": [],
+   "cmd": "Assinale a alternativa que apresenta uma proposição verdadeira nesse conjunto:",
+   "stem": [
+    "Considere o conjunto dos números inteiros."
+   ],
    "alts": [
     "<span class=\"m\">∀x</span>, x² > 0",
     "<span class=\"m\">∀x</span>, x + 0 = x",
@@ -258,14 +293,14 @@ window.AULAS.push({
    "ans": "B",
    "comment": "Somar zero não muda nenhum número. As outras falham: x² > 0 em x = 0; x² = 2 e x + 1 = x não têm solução inteira; 2x > x falha para negativos (2 · (−1) < −1).",
    "trap": "Para \"todo\", teste 0 e números negativos.",
-   "n": 14
+   "n": 15
   },
   {
    "sec": "Quantificadores",
    "nivel": "Difícil",
-   "cmd": "Sobre a afirmação abaixo, é correto dizer que ela:",
+   "cmd": "Sobre essa afirmação, é correto dizer que ela:",
    "stem": [
-    "\"Algum aluno da turma tirou nota máxima.\""
+    "Considere a afirmação: \"Algum aluno da turma tirou nota máxima.\""
    ],
    "alts": [
     "garante que algum aluno não tirou nota máxima.",
@@ -277,13 +312,15 @@ window.AULAS.push({
    "ans": "E",
    "comment": "\"Algum\" é \"pelo menos um\": se todos tiraram nota máxima, \"algum tirou\" continua verdadeira.",
    "trap": "Na linguagem do dia a dia \"algum\" sugere \"nem todos\"; na lógica, não.",
-   "n": 15
+   "n": 16
   },
   {
    "sec": "Quantificadores",
    "nivel": "Difícil",
-   "cmd": "A proposição <span class=\"m\">∃!x</span> natural tal que x + 3 = 5 é:",
-   "stem": [],
+   "cmd": "Sobre essa proposição, é correto afirmar que ela é:",
+   "stem": [
+    "Considere a proposição \"<span class=\"m\">∃!x</span> natural tal que x + 3 = 5\"."
+   ],
    "alts": [
     "falsa, pois existem vários valores.",
     "falsa, pois nenhum valor serve.",
@@ -294,13 +331,14 @@ window.AULAS.push({
    "ans": "C",
    "comment": "<span class=\"m\">∃!</span> é \"existe um único\". A equação tem exatamente uma solução natural: x = 2.",
    "trap": "",
-   "n": 16
+   "n": 17
   },
   {
    "sec": "Quantificadores",
    "nivel": "Difícil",
-   "cmd": "Considerando os números naturais, quantas das proposições abaixo são verdadeiras?",
+   "cmd": "O número de proposições verdadeiras é:",
    "stem": [
+    "Considere o conjunto dos números naturais e analise as proposições a seguir:",
     "I. <span class=\"m\">∃x</span>: x + 2 = 2",
     "II. <span class=\"m\">∀x</span>, x + 2 > x",
     "III. <span class=\"m\">∃x</span>: 2x = 7",
@@ -316,13 +354,14 @@ window.AULAS.push({
    "ans": "C",
    "comment": "I é V (x = 0). II é V (somar 2 aumenta). III é F (2x é sempre par, nunca 7). IV é V (0 ≥ 0, 1 ≥ 1 e, a partir de 2, x² > x). São três.",
    "trap": "",
-   "n": 17
+   "n": 18
   },
   {
    "sec": "Quantificadores",
    "nivel": "Difícil",
-   "cmd": "A proposição abaixo (x real) é:",
+   "cmd": "Sobre essa proposição, é correto afirmar que ela é:",
    "stem": [
+    "Considere a proposição a seguir, em que x é um número real:",
     "<span class=\"m\">∀x</span>, se x > 2, então x² > 4."
    ],
    "alts": [
@@ -335,14 +374,14 @@ window.AULAS.push({
    "ans": "A",
    "comment": "Todo número maior que 2 tem quadrado maior que 4. Os casos com x ≤ 2 tornam a primeira parte falsa, e condicional com primeira parte falsa é verdadeiro.",
    "trap": "Para derrubar um \"se… então\", é preciso x > 2 com x² ≤ 4. Isso não existe.",
-   "n": 18
+   "n": 19
   },
   {
    "sec": "Categóricas",
    "nivel": "Fácil",
-   "cmd": "A afirmação abaixo é do tipo:",
+   "cmd": "De acordo com a classificação das proposições categóricas, essa afirmação é do tipo:",
    "stem": [
-    "\"Algum leitor não é sócio.\""
+    "Considere a afirmação: \"Algum leitor não é sócio.\""
    ],
    "alts": [
     "A (universal afirmativa).",
@@ -354,13 +393,15 @@ window.AULAS.push({
    "ans": "C",
    "comment": "\"Algum… não…\" é particular (algum) e negativa (não): tipo O.",
    "trap": "",
-   "n": 19
+   "n": 20
   },
   {
    "sec": "Categóricas",
    "nivel": "Fácil",
-   "cmd": "Assinale a afirmação do tipo E (universal negativa).",
-   "stem": [],
+   "cmd": "Assinale a alternativa que apresenta uma afirmação do tipo E (universal negativa):",
+   "stem": [
+    "As proposições categóricas são classificadas nos tipos A, E, I e O."
+   ],
    "alts": [
     "Nenhum leitor é sócio.",
     "Todo leitor é sócio.",
@@ -371,14 +412,14 @@ window.AULAS.push({
    "ans": "A",
    "comment": "\"Nenhum\" é universal e negativo.",
    "trap": "",
-   "n": 20
+   "n": 21
   },
   {
    "sec": "Categóricas",
    "nivel": "Fácil",
-   "cmd": "A afirmação equivale a:",
+   "cmd": "Assinale a alternativa que apresenta uma afirmação logicamente equivalente a essa:",
    "stem": [
-    "\"Toda sala não tem projetor.\""
+    "Considere a afirmação: \"Toda sala não tem projetor.\""
    ],
    "alts": [
     "Alguma sala não tem projetor.",
@@ -390,14 +431,14 @@ window.AULAS.push({
    "ans": "E",
    "comment": "\"Toda… não\" é o mesmo que \"nenhuma\".",
    "trap": "\"Alguma sala não tem projetor\" e \"nem toda sala tem projetor\" dizem bem menos.",
-   "n": 21
+   "n": 22
   },
   {
    "sec": "Categóricas",
    "nivel": "Fácil",
-   "cmd": "A afirmação equivale a:",
+   "cmd": "Assinale a alternativa que apresenta uma afirmação logicamente equivalente a essa:",
    "stem": [
-    "\"Algum servidor é bibliotecário.\""
+    "Considere a afirmação: \"Algum servidor é bibliotecário.\""
    ],
    "alts": [
     "Todo servidor é bibliotecário.",
@@ -409,13 +450,15 @@ window.AULAS.push({
    "ans": "D",
    "comment": "Se há alguém que é servidor e bibliotecário, esse alguém também é um bibliotecário que é servidor.",
    "trap": "",
-   "n": 22
+   "n": 23
   },
   {
    "sec": "Categóricas",
    "nivel": "Fácil",
-   "cmd": "As afirmações dos tipos A (\"Todo A é B\") e E (\"Nenhum A é B\") são:",
-   "stem": [],
+   "cmd": "Quanto à quantidade e à qualidade, essas afirmações são:",
+   "stem": [
+    "Considere as afirmações dos tipos A (\"Todo A é B\") e E (\"Nenhum A é B\")."
+   ],
    "alts": [
     "ambas particulares.",
     "ambas universais.",
@@ -426,14 +469,14 @@ window.AULAS.push({
    "ans": "B",
    "comment": "\"Todo\" e \"nenhum\" falam de todos os elementos: são universais. Diferem na qualidade (A afirma, E nega).",
    "trap": "",
-   "n": 23
+   "n": 24
   },
   {
    "sec": "Categóricas",
    "nivel": "Fácil",
-   "cmd": "A afirmação equivale a:",
+   "cmd": "Assinale a alternativa que apresenta uma afirmação logicamente equivalente a essa:",
    "stem": [
-    "\"Todo arquivista é leitor.\""
+    "Considere a afirmação: \"Todo arquivista é leitor.\""
    ],
    "alts": [
     "Se alguém é leitor, então é arquivista.",
@@ -445,14 +488,14 @@ window.AULAS.push({
    "ans": "D",
    "comment": "\"Todo A é B\" = \"Se é A, então é B\".",
    "trap": "\"Se é leitor, é arquivista\" e \"todo leitor é arquivista\" invertem a ordem.",
-   "n": 24
+   "n": 25
   },
   {
    "sec": "Categóricas",
    "nivel": "Médio",
-   "cmd": "A afirmação equivale a:",
+   "cmd": "Assinale a alternativa que apresenta uma afirmação logicamente equivalente a essa:",
    "stem": [
-    "\"Todo servidor efetivo tem estabilidade.\""
+    "Considere a afirmação: \"Todo servidor efetivo tem estabilidade.\""
    ],
    "alts": [
     "Quem não tem estabilidade não é servidor efetivo.",
@@ -464,14 +507,14 @@ window.AULAS.push({
    "ans": "A",
    "comment": "\"Todo A é B\" = \"Se é A, é B\", e a contrapositiva é \"Se não é B, não é A\".",
    "trap": "\"Quem tem estabilidade é efetivo\" é a recíproca; \"quem não é efetivo não tem estabilidade\" é a inversa.",
-   "n": 25
+   "n": 26
   },
   {
    "sec": "Categóricas",
    "nivel": "Médio",
-   "cmd": "A afirmação equivale a:",
+   "cmd": "Assinale a alternativa que apresenta uma afirmação logicamente equivalente a essa:",
    "stem": [
-    "\"Nenhum estagiário assina o livro de ponto.\""
+    "Considere a afirmação: \"Nenhum estagiário assina o livro de ponto.\""
    ],
    "alts": [
     "Todo estagiário assina o livro de ponto.",
@@ -483,13 +526,14 @@ window.AULAS.push({
    "ans": "C",
    "comment": "\"Nenhum\" aceita trocar a ordem: se nenhum estagiário assina, ninguém que assina é estagiário.",
    "trap": "",
-   "n": 26
+   "n": 27
   },
   {
    "sec": "Categóricas",
    "nivel": "Médio",
-   "cmd": "As afirmações abaixo são:",
+   "cmd": "Essas afirmações são classificadas como:",
    "stem": [
+    "Considere as afirmações:",
     "\"Todo livro está catalogado.\"",
     "\"Nenhum livro está catalogado.\""
    ],
@@ -503,13 +547,14 @@ window.AULAS.push({
    "ans": "E",
    "comment": "\"Todo\" (A) e \"nenhum\" (E) são contrárias: as duas não podem ser verdadeiras, mas podem ser as duas falsas (se só parte dos livros estiver catalogada).",
    "trap": "Contraditórias seriam \"todo\" e \"algum… não\".",
-   "n": 27
+   "n": 28
   },
   {
    "sec": "Categóricas",
    "nivel": "Médio",
-   "cmd": "Se a primeira afirmação é FALSA, a segunda é:",
+   "cmd": "Sabendo que a 1ª afirmação é falsa, a 2ª é:",
    "stem": [
+    "Considere as afirmações:",
     "1ª: \"Todo livro está catalogado.\"",
     "2ª: \"Algum livro não está catalogado.\""
    ],
@@ -523,13 +568,14 @@ window.AULAS.push({
    "ans": "B",
    "comment": "São contraditórias: uma é a negação da outra. Se a primeira é falsa, a segunda é verdadeira.",
    "trap": "",
-   "n": 28
+   "n": 29
   },
   {
    "sec": "Categóricas",
    "nivel": "Médio",
-   "cmd": "Se a primeira afirmação é VERDADEIRA, a segunda é:",
+   "cmd": "Sabendo que a 1ª afirmação é verdadeira, a 2ª é:",
    "stem": [
+    "Considere as afirmações:",
     "1ª: \"Algum aluno é monitor.\"",
     "2ª: \"Nenhum aluno é monitor.\""
    ],
@@ -543,12 +589,12 @@ window.AULAS.push({
    "ans": "A",
    "comment": "\"Algum\" e \"nenhum\" são contraditórias: se existe aluno monitor, é falso que nenhum seja.",
    "trap": "",
-   "n": 29
+   "n": 30
   },
   {
    "sec": "Categóricas",
    "nivel": "Médio",
-   "cmd": "Assinale o par de afirmações que PODEM ser verdadeiras ao mesmo tempo.",
+   "cmd": "Assinale a alternativa que apresenta um par de afirmações que PODEM ser verdadeiras ao mesmo tempo:",
    "stem": [],
    "alts": [
     "\"Todo A é B\" e \"Algum A não é B\"",
@@ -560,14 +606,14 @@ window.AULAS.push({
    "ans": "D",
    "comment": "I e O são subcontrárias: podem ser as duas verdadeiras (parte de A está em B, parte não). Os outros pares se contradizem.",
    "trap": "",
-   "n": 30
+   "n": 31
   },
   {
    "sec": "Categóricas",
    "nivel": "Médio",
-   "cmd": "A afirmação equivale a:",
+   "cmd": "Assinale a alternativa que apresenta uma afirmação logicamente equivalente a essa:",
    "stem": [
-    "\"Todo A não é B.\""
+    "Considere a afirmação: \"Todo A não é B.\""
    ],
    "alts": [
     "Algum A não é B.",
@@ -579,14 +625,14 @@ window.AULAS.push({
    "ans": "B",
    "comment": "\"Todo A não é B\" = \"Nenhum A é B\", e \"nenhum\" aceita trocar a ordem: \"Nenhum B é A\".",
    "trap": "",
-   "n": 31
+   "n": 32
   },
   {
    "sec": "Categóricas",
    "nivel": "Difícil",
-   "cmd": "Assinale a afirmação que NÃO é equivalente.",
+   "cmd": "Assinale a alternativa que apresenta uma afirmação que NÃO é equivalente a essa:",
    "stem": [
-    "\"Todo leitor é sócio.\""
+    "Considere a afirmação: \"Todo leitor é sócio.\""
    ],
    "alts": [
     "Se alguém é leitor, então é sócio.",
@@ -598,14 +644,15 @@ window.AULAS.push({
    "ans": "E",
    "comment": "\"Todo sócio é leitor\" é a recíproca: inverte a ordem. As outras dizem que todo leitor está dentro do grupo dos sócios.",
    "trap": "\"Não existe leitor que não seja sócio\" e \"nenhum leitor deixa de ser sócio\" parecem estranhas, mas são outras formas de dizer \"todo leitor é sócio\".",
-   "n": 32
+   "n": 33
   },
   {
    "sec": "Categóricas",
    "nivel": "Difícil",
-   "cmd": "Se a afirmação abaixo é verdadeira (e existem A e B), qual é necessariamente FALSA?",
+   "cmd": "Com base nessas informações, a afirmação necessariamente FALSA é:",
    "stem": [
-    "\"Nenhum A é B.\""
+    "Considere a afirmação: \"Nenhum A é B.\"",
+    "Sabe-se que essa afirmação é verdadeira e que existem elementos em A e em B."
    ],
    "alts": [
     "Algum A não é B.",
@@ -617,14 +664,15 @@ window.AULAS.push({
    "ans": "C",
    "comment": "\"Algum B é A\" diria que há um elemento nos dois grupos, o que \"nenhum\" proíbe. As outras continuam verdadeiras.",
    "trap": "",
-   "n": 33
+   "n": 34
   },
   {
    "sec": "Categóricas",
    "nivel": "Difícil",
-   "cmd": "Se a afirmação abaixo é verdadeira, qual das seguintes fica INDETERMINADA (pode ser V ou F)?",
+   "cmd": "Com base nessa informação, a afirmação cujo valor lógico fica INDETERMINADO (pode ser V ou F) é:",
    "stem": [
-    "\"Algum A não é B.\""
+    "Considere a afirmação: \"Algum A não é B.\"",
+    "Sabe-se que essa afirmação é verdadeira."
    ],
    "alts": [
     "Algum A é B.",
@@ -636,14 +684,14 @@ window.AULAS.push({
    "ans": "A",
    "comment": "Saber que há A fora de B não diz nada sobre haver A dentro de B. As demais ficam determinadas: \"todo A é B\" fica falsa e as outras três ficam verdadeiras.",
    "trap": "",
-   "n": 34
+   "n": 35
   },
   {
    "sec": "Categóricas",
    "nivel": "Difícil",
-   "cmd": "A afirmação equivale a:",
+   "cmd": "Assinale a alternativa que apresenta uma afirmação logicamente equivalente a essa:",
    "stem": [
-    "\"Não existe leitor que não seja sócio.\""
+    "Considere a afirmação: \"Não existe leitor que não seja sócio.\""
    ],
    "alts": [
     "Nenhum leitor é sócio.",
@@ -655,13 +703,14 @@ window.AULAS.push({
    "ans": "D",
    "comment": "\"Não existe leitor que não seja sócio\" é a negação de \"algum leitor não é sócio\", que é \"todo leitor é sócio\".",
    "trap": "",
-   "n": 35
+   "n": 36
   },
   {
    "sec": "Categóricas",
    "nivel": "Difícil",
-   "cmd": "Se a primeira afirmação é verdadeira (e existem arquivistas), a segunda é:",
+   "cmd": "Sabendo que a 1ª afirmação é verdadeira e que existem arquivistas, a 2ª é:",
    "stem": [
+    "Considere as afirmações:",
     "1ª: \"Todo arquivista é concursado.\"",
     "2ª: \"Algum arquivista é concursado.\""
    ],
@@ -675,14 +724,36 @@ window.AULAS.push({
    "ans": "B",
    "comment": "Subalternas: se todo arquivista é concursado e existe arquivista, então pelo menos um arquivista é concursado.",
    "trap": "",
-   "n": 36
+   "n": 37
+  },
+  {
+   "sec": "Categóricas",
+   "nivel": "Difícil",
+   "stem": [
+    "Analise os itens a seguir:",
+    "I. \"Todo leitor é sócio\" e \"Algum leitor não é sócio\" são contraditórias.",
+    "II. \"Nenhum servidor é estagiário\" equivale a \"Nenhum estagiário é servidor\".",
+    "III. \"Algum livro é raro\" e \"Algum livro não é raro\" não podem ser verdadeiras ao mesmo tempo."
+   ],
+   "cmd": "Está correto o que se afirma:",
+   "alts": [
+    "Apenas em I.",
+    "Apenas em III.",
+    "Apenas em I e II.",
+    "Apenas em II e III.",
+    "I, II e III."
+   ],
+   "ans": "C",
+   "comment": "O item I está certo: uma é a negação da outra. O item II está certo: no \"nenhum\", a ordem dos termos pode ser trocada. O item III está errado: as particulares (I e O) podem ser verdadeiras juntas; só não podem ser falsas juntas.",
+   "trap": "Subcontrárias podem ser verdadeiras ao mesmo tempo.",
+   "n": 38
   },
   {
    "sec": "Negação",
    "nivel": "Fácil",
-   "cmd": "Assinale a negação da proposição.",
+   "cmd": "Assinale a alternativa que apresenta a negação lógica dessa proposição:",
    "stem": [
-    "\"Todo aluno passou.\""
+    "Considere a proposição: \"Todo aluno passou.\""
    ],
    "alts": [
     "Nenhum aluno passou.",
@@ -694,14 +765,14 @@ window.AULAS.push({
    "ans": "C",
    "comment": "Troca \"todo\" por \"algum\" e nega \"passou\".",
    "trap": "\"Nenhum aluno passou\" é o erro clássico.",
-   "n": 37
+   "n": 39
   },
   {
    "sec": "Negação",
    "nivel": "Fácil",
-   "cmd": "Assinale a negação da proposição.",
+   "cmd": "Assinale a alternativa que apresenta a negação lógica dessa proposição:",
    "stem": [
-    "\"Nenhuma sala está fechada.\""
+    "Considere a proposição: \"Nenhuma sala está fechada.\""
    ],
    "alts": [
     "Alguma sala está fechada.",
@@ -713,14 +784,14 @@ window.AULAS.push({
    "ans": "A",
    "comment": "\"Nenhuma\" vira \"alguma\", e o predicado fica sem o \"não\" que estava embutido.",
    "trap": "",
-   "n": 38
+   "n": 40
   },
   {
    "sec": "Negação",
    "nivel": "Fácil",
-   "cmd": "Assinale a negação da proposição.",
+   "cmd": "Assinale a alternativa que apresenta a negação lógica dessa proposição:",
    "stem": [
-    "\"Existe um livro rasgado.\""
+    "Considere a proposição: \"Existe um livro rasgado.\""
    ],
    "alts": [
     "Existe um livro que não está rasgado.",
@@ -732,14 +803,14 @@ window.AULAS.push({
    "ans": "E",
    "comment": "Negar \"existe um rasgado\" é dizer que não existe nenhum.",
    "trap": "",
-   "n": 39
+   "n": 41
   },
   {
    "sec": "Negação",
    "nivel": "Fácil",
-   "cmd": "Assinale a negação da proposição.",
+   "cmd": "Assinale a alternativa que apresenta a negação lógica dessa proposição:",
    "stem": [
-    "\"Algum leitor não pagou a multa.\""
+    "Considere a proposição: \"Algum leitor não pagou a multa.\""
    ],
    "alts": [
     "Nenhum leitor pagou a multa.",
@@ -751,13 +822,15 @@ window.AULAS.push({
    "ans": "D",
    "comment": "Troca \"algum\" por \"todo\" e nega \"não pagou\": vira \"pagou\".",
    "trap": "",
-   "n": 40
+   "n": 42
   },
   {
    "sec": "Negação",
    "nivel": "Fácil",
-   "cmd": "Para negar \"Todo A é B\", troca-se \"todo\" por:",
-   "stem": [],
+   "cmd": "Para negar essa afirmação, troca-se \"todo\" por:",
+   "stem": [
+    "Considere a afirmação \"Todo A é B\"."
+   ],
    "alts": [
     "\"nenhum\", mantendo o resto.",
     "\"algum\", negando o predicado.",
@@ -768,14 +841,14 @@ window.AULAS.push({
    "ans": "B",
    "comment": "A negação de \"Todo A é B\" é \"Algum A não é B\".",
    "trap": "\"Nenhum\" e \"todo… não\" dão a contrária, não a negação.",
-   "n": 41
+   "n": 43
   },
   {
    "sec": "Negação",
    "nivel": "Fácil",
-   "cmd": "Assinale a negação da proposição.",
+   "cmd": "Assinale a alternativa que apresenta a negação lógica dessa proposição:",
    "stem": [
-    "\"Toda sala tem extintor.\""
+    "Considere a proposição: \"Toda sala tem extintor.\""
    ],
    "alts": [
     "Nenhuma sala tem extintor.",
@@ -787,14 +860,14 @@ window.AULAS.push({
    "ans": "D",
    "comment": "Basta uma sala sem extintor para a frase ser falsa.",
    "trap": "\"Nenhuma sala deixa de ter extintor\" diz o mesmo que a frase original.",
-   "n": 42
+   "n": 44
   },
   {
    "sec": "Negação",
    "nivel": "Médio",
-   "cmd": "Assinale a negação da proposição.",
+   "cmd": "Assinale a alternativa que apresenta a negação lógica dessa proposição:",
    "stem": [
-    "\"Pelo menos um servidor chegou atrasado.\""
+    "Considere a proposição: \"Pelo menos um servidor chegou atrasado.\""
    ],
    "alts": [
     "Nenhum servidor chegou atrasado.",
@@ -806,14 +879,15 @@ window.AULAS.push({
    "ans": "A",
    "comment": "Negar \"pelo menos um\" é dizer \"nenhum\".",
    "trap": "\"Pelo menos um servidor chegou cedo\" troca por antônimo e mantém \"pelo menos um\".",
-   "n": 43
+   "n": 45
   },
   {
    "sec": "Negação",
    "nivel": "Médio",
-   "cmd": "Se a afirmação é FALSA, então é verdade que:",
+   "cmd": "Com base nessa informação, é correto afirmar que:",
    "stem": [
-    "\"Todo livro raro está no cofre.\""
+    "Considere a afirmação: \"Todo livro raro está no cofre.\"",
+    "Sabe-se que essa afirmação é falsa."
    ],
    "alts": [
     "nenhum livro raro está no cofre.",
@@ -825,14 +899,14 @@ window.AULAS.push({
    "ans": "C",
    "comment": "Se a frase é falsa, a negação é verdadeira: \"algum livro raro não está no cofre\".",
    "trap": "",
-   "n": 44
+   "n": 46
   },
   {
    "sec": "Negação",
    "nivel": "Médio",
-   "cmd": "Assinale a negação da proposição.",
+   "cmd": "Assinale a alternativa que apresenta a negação lógica dessa proposição:",
    "stem": [
-    "\"À noite, nenhum ônibus para na biblioteca.\""
+    "Considere a proposição: \"À noite, nenhum ônibus para na biblioteca.\""
    ],
    "alts": [
     "De dia, algum ônibus para na biblioteca.",
@@ -844,14 +918,14 @@ window.AULAS.push({
    "ans": "E",
    "comment": "Mantém \"à noite\" e troca \"nenhum\" por \"algum\".",
    "trap": "As alternativas com \"de dia\" trocam a noite: o resto da frase não muda.",
-   "n": 45
+   "n": 47
   },
   {
    "sec": "Negação",
    "nivel": "Médio",
-   "cmd": "Assinale a negação da proposição.",
+   "cmd": "Assinale a alternativa que apresenta a negação lógica dessa proposição:",
    "stem": [
-    "\"Nem todo leitor é sócio.\""
+    "Considere a proposição: \"Nem todo leitor é sócio.\""
    ],
    "alts": [
     "Nenhum leitor é sócio.",
@@ -863,14 +937,14 @@ window.AULAS.push({
    "ans": "B",
    "comment": "\"Nem todo leitor é sócio\" já é a negação de \"todo leitor é sócio\". Negando de novo, volta ao \"todo\".",
    "trap": "",
-   "n": 46
+   "n": 48
   },
   {
    "sec": "Negação",
    "nivel": "Médio",
-   "cmd": "A afirmação equivale a:",
+   "cmd": "Assinale a alternativa que apresenta uma afirmação logicamente equivalente a essa:",
    "stem": [
-    "\"Não é verdade que todo servidor é concursado.\""
+    "Considere a afirmação: \"Não é verdade que todo servidor é concursado.\""
    ],
    "alts": [
     "Algum servidor não é concursado.",
@@ -882,14 +956,14 @@ window.AULAS.push({
    "ans": "A",
    "comment": "\"Não é verdade que todo…\" é a negação de \"todo\": \"algum… não\".",
    "trap": "",
-   "n": 47
+   "n": 49
   },
   {
    "sec": "Negação",
    "nivel": "Médio",
-   "cmd": "Assinale a negação da proposição.",
+   "cmd": "Assinale a alternativa que apresenta a negação lógica dessa proposição:",
    "stem": [
-    "\"Todo aluno estudou e fez a prova.\""
+    "Considere a proposição: \"Todo aluno estudou e fez a prova.\""
    ],
    "alts": [
     "Nenhum aluno estudou e fez a prova.",
@@ -901,14 +975,15 @@ window.AULAS.push({
    "ans": "D",
    "comment": "Troca \"todo\" por \"algum\" e nega o predicado. O predicado é um \"e\": pela regra de De Morgan, vira \"não estudou ou não fez a prova\".",
    "trap": "\"Não estudou e não fez a prova\" usa o conectivo errado: basta falhar uma das duas coisas.",
-   "n": 48
+   "n": 50
   },
   {
    "sec": "Negação",
    "nivel": "Médio",
-   "cmd": "Se a afirmação é FALSA, então é verdade que:",
+   "cmd": "Com base nessa informação, é correto afirmar que:",
    "stem": [
-    "\"Existe sala sem ar-condicionado.\""
+    "Considere a afirmação: \"Existe sala sem ar-condicionado.\"",
+    "Sabe-se que essa afirmação é falsa."
    ],
    "alts": [
     "nenhuma sala tem ar-condicionado.",
@@ -920,14 +995,36 @@ window.AULAS.push({
    "ans": "B",
    "comment": "A negação de \"existe sala sem ar\" é \"toda sala tem ar\".",
    "trap": "\"Alguma sala não tem ar\" e \"nem toda sala tem ar\" repetem a frase original.",
-   "n": 49
+   "n": 51
+  },
+  {
+   "sec": "Negação",
+   "nivel": "Médio",
+   "stem": [
+    "Analise os itens a seguir:",
+    "I. A negação de \"Todo servidor votou\" é \"Nenhum servidor votou\".",
+    "II. A negação de \"Nenhum computador está ligado\" é \"Algum computador está ligado\".",
+    "III. A negação de \"Algum leitor reclamou\" é \"Nenhum leitor reclamou\"."
+   ],
+   "cmd": "Está correto o que se afirma:",
+   "alts": [
+    "Apenas em I.",
+    "Apenas em II.",
+    "Apenas em I e II.",
+    "Apenas em II e III.",
+    "I, II e III."
+   ],
+   "ans": "D",
+   "comment": "O item I está errado: a negação de \"todo\" é \"algum… não\": \"Algum servidor não votou\". O item II está certo: \"nenhum\" vira \"algum\". O item III está certo: \"algum\" vira \"nenhum\".",
+   "trap": "\"Nenhum\" é o contrário de \"todo\", não a negação.",
+   "n": 52
   },
   {
    "sec": "Negação",
    "nivel": "Difícil",
-   "cmd": "Assinale a negação da proposição.",
+   "cmd": "Assinale a alternativa que apresenta a negação lógica dessa proposição:",
    "stem": [
-    "\"Se todo aluno estudou, então a turma foi aprovada.\""
+    "Considere a proposição: \"Se todo aluno estudou, então a turma foi aprovada.\""
    ],
    "alts": [
     "Se algum aluno não estudou, então a turma não foi aprovada.",
@@ -939,14 +1036,14 @@ window.AULAS.push({
    "ans": "E",
    "comment": "Negação do \"se… então\" (Aula 2): mantém a primeira parte, nega a segunda e usa \"e\". A primeira parte (\"todo aluno estudou\") fica como está.",
    "trap": "O quantificador só muda se for negado; aqui a primeira parte é mantida.",
-   "n": 50
+   "n": 53
   },
   {
    "sec": "Negação",
    "nivel": "Difícil",
-   "cmd": "Assinale a negação da proposição.",
+   "cmd": "Assinale a alternativa que apresenta a negação lógica dessa proposição:",
    "stem": [
-    "\"Algum livro é raro e antigo.\""
+    "Considere a proposição: \"Algum livro é raro e antigo.\""
    ],
    "alts": [
     "Algum livro não é raro e não é antigo.",
@@ -958,14 +1055,14 @@ window.AULAS.push({
    "ans": "C",
    "comment": "Negar \"existe livro raro e antigo\" é dizer que não existe nenhum livro com as duas características.",
    "trap": "\"Nenhum livro é raro ou antigo\" é mais forte: proíbe livros só raros ou só antigos, o que a negação não exige.",
-   "n": 51
+   "n": 54
   },
   {
    "sec": "Negação",
    "nivel": "Difícil",
-   "cmd": "Assinale a proposição equivalente.",
+   "cmd": "Assinale a alternativa que apresenta uma proposição logicamente equivalente a essa:",
    "stem": [
-    "\"Se todos os leitores devolveram os livros, então nenhum livro está atrasado.\""
+    "Considere a proposição: \"Se todos os leitores devolveram os livros, então nenhum livro está atrasado.\""
    ],
    "alts": [
     "Se algum livro está atrasado, então algum leitor não devolveu o livro.",
@@ -977,14 +1074,14 @@ window.AULAS.push({
    "ans": "A",
    "comment": "Contrapositiva: inverte e nega as duas partes. Negar \"nenhum livro está atrasado\" dá \"algum livro está atrasado\"; negar \"todos devolveram\" dá \"algum não devolveu\".",
    "trap": "Negar \"todos\" com \"nenhum\" é o erro clássico.",
-   "n": 52
+   "n": 55
   },
   {
    "sec": "Negação",
    "nivel": "Difícil",
-   "cmd": "Assinale a negação da proposição.",
+   "cmd": "Assinale a alternativa que apresenta a negação lógica dessa proposição:",
    "stem": [
-    "\"Toda sala tem algum aluno estudando.\""
+    "Considere a proposição: \"Toda sala tem algum aluno estudando.\""
    ],
    "alts": [
     "Nenhuma sala tem aluno estudando.",
@@ -996,14 +1093,14 @@ window.AULAS.push({
    "ans": "D",
    "comment": "Negar \"toda sala tem algum aluno estudando\" é achar uma sala onde não há nenhum aluno estudando: troca \"toda\" por \"alguma\" e \"algum\" por \"nenhum\".",
    "trap": "Com dois quantificadores, os dois mudam.",
-   "n": 53
+   "n": 56
   },
   {
    "sec": "Negação",
    "nivel": "Difícil",
-   "cmd": "Assinale a negação da proposição.",
+   "cmd": "Assinale a alternativa que apresenta a negação lógica dessa proposição:",
    "stem": [
-    "\"Nenhum candidato faltou ou se atrasou.\""
+    "Considere a proposição: \"Nenhum candidato faltou ou se atrasou.\""
    ],
    "alts": [
     "Algum candidato faltou e se atrasou.",
@@ -1015,14 +1112,14 @@ window.AULAS.push({
    "ans": "B",
    "comment": "\"Nenhum… faltou ou se atrasou\" diz que ninguém fez nenhuma das duas coisas. Para negar, basta um candidato que tenha feito pelo menos uma.",
    "trap": "\"Faltou e se atrasou\" exige as duas coisas juntas.",
-   "n": 54
+   "n": 57
   },
   {
    "sec": "Diagramas",
    "nivel": "Fácil",
-   "cmd": "A afirmação é representada por:",
+   "cmd": "Em um diagrama lógico, essa afirmação é representada por:",
    "stem": [
-    "\"Nenhum peixe é mamífero.\""
+    "Considere a afirmação: \"Nenhum peixe é mamífero.\""
    ],
    "alts": [
     "um conjunto dentro do outro.",
@@ -1034,13 +1131,15 @@ window.AULAS.push({
    "ans": "C",
    "comment": "\"Nenhum\" não deixa elemento comum: os conjuntos ficam separados.",
    "trap": "",
-   "n": 55
+   "n": 58
   },
   {
    "sec": "Diagramas",
    "nivel": "Fácil",
-   "cmd": "A afirmação \"Algum A é B\" é representada por:",
-   "stem": [],
+   "cmd": "Em um diagrama lógico, essa afirmação é representada por:",
+   "stem": [
+    "Considere a afirmação \"Algum A é B\"."
+   ],
    "alts": [
     "A e B cruzados, com x na parte comum.",
     "A dentro de B.",
@@ -1051,13 +1150,15 @@ window.AULAS.push({
    "ans": "A",
    "comment": "O x na parte comum mostra que existe pelo menos um elemento que é A e B.",
    "trap": "",
-   "n": 56
+   "n": 59
   },
   {
    "sec": "Diagramas",
    "nivel": "Fácil",
-   "cmd": "A afirmação \"Algum A não é B\" é representada por:",
-   "stem": [],
+   "cmd": "Em um diagrama lógico, essa afirmação é representada por:",
+   "stem": [
+    "Considere a afirmação \"Algum A não é B\"."
+   ],
    "alts": [
     "A dentro de B.",
     "A e B separados.",
@@ -1068,13 +1169,17 @@ window.AULAS.push({
    "ans": "E",
    "comment": "O x fica na parte de A que não pertence a B.",
    "trap": "",
-   "n": 57
+   "n": 60
   },
   {
    "sec": "Diagramas",
    "nivel": "Fácil",
-   "cmd": "Sabe-se que todo A é B e que Lia é A. Então:",
-   "stem": [],
+   "cmd": "Com base nessas afirmações, é correto concluir que:",
+   "stem": [
+    "Considere verdadeiras as afirmações a seguir:",
+    "Todo A é B.",
+    "Lia é A."
+   ],
    "alts": [
     "Lia não é B.",
     "Lia pode não ser B.",
@@ -1085,13 +1190,17 @@ window.AULAS.push({
    "ans": "D",
    "comment": "Lia está dentro de A, que está inteiro dentro de B.",
    "trap": "",
-   "n": 58
+   "n": 61
   },
   {
    "sec": "Diagramas",
    "nivel": "Fácil",
-   "cmd": "Sabe-se que todo A é B e que Rui não é B. Então:",
-   "stem": [],
+   "cmd": "Com base nessas afirmações, é correto concluir que:",
+   "stem": [
+    "Considere verdadeiras as afirmações a seguir:",
+    "Todo A é B.",
+    "Rui não é B."
+   ],
    "alts": [
     "Rui é A.",
     "Rui não é A.",
@@ -1102,13 +1211,17 @@ window.AULAS.push({
    "ans": "B",
    "comment": "Quem está fora de B está fora de A, porque A está dentro de B (é a contrapositiva).",
    "trap": "",
-   "n": 59
+   "n": 62
   },
   {
    "sec": "Diagramas",
    "nivel": "Fácil",
-   "cmd": "Sabe-se que todo A é B e que Téo é B. Então:",
-   "stem": [],
+   "cmd": "Com base nessas afirmações, é correto concluir que:",
+   "stem": [
+    "Considere verdadeiras as afirmações a seguir:",
+    "Todo A é B.",
+    "Téo é B."
+   ],
    "alts": [
     "Téo é A.",
     "Téo não é A.",
@@ -1119,13 +1232,14 @@ window.AULAS.push({
    "ans": "D",
    "comment": "Téo está em B, mas B tem uma parte fora de A. Ele pode ou não ser A.",
    "trap": "\"Téo é A\" inverte o \"todo\".",
-   "n": 60
+   "n": 63
   },
   {
    "sec": "Diagramas",
    "nivel": "Médio",
-   "cmd": "Considere verdadeiras as afirmações abaixo. Então, necessariamente:",
+   "cmd": "Com base nessas afirmações, é necessariamente verdadeiro que:",
    "stem": [
+    "Considere verdadeiras as afirmações a seguir:",
     "Todo médico é servidor.",
     "Todo servidor é concursado."
    ],
@@ -1139,13 +1253,14 @@ window.AULAS.push({
    "ans": "A",
    "comment": "Médicos dentro de servidores, servidores dentro de concursados: médicos dentro de concursados.",
    "trap": "",
-   "n": 61
+   "n": 64
   },
   {
    "sec": "Diagramas",
    "nivel": "Médio",
-   "cmd": "Considere verdadeiras as afirmações abaixo. Então, necessariamente:",
+   "cmd": "Com base nessas afirmações, é necessariamente verdadeiro que:",
    "stem": [
+    "Considere verdadeiras as afirmações a seguir:",
     "Nenhum A é B.",
     "Todo C é A."
    ],
@@ -1159,13 +1274,14 @@ window.AULAS.push({
    "ans": "C",
    "comment": "C está dentro de A, e A não toca B. Então C também não toca B.",
    "trap": "",
-   "n": 62
+   "n": 65
   },
   {
    "sec": "Diagramas",
    "nivel": "Médio",
-   "cmd": "Considere verdadeiras as afirmações abaixo. Então, necessariamente:",
+   "cmd": "Com base nessas afirmações, é necessariamente verdadeiro que:",
    "stem": [
+    "Considere verdadeiras as afirmações a seguir:",
     "Algum atleta é estudante.",
     "Nenhum estudante é fumante."
    ],
@@ -1179,13 +1295,14 @@ window.AULAS.push({
    "ans": "E",
    "comment": "O atleta que é estudante (o x) não pode ser fumante, porque nenhum estudante é fumante.",
    "trap": "\"Nenhum atleta é fumante\" generaliza: outros atletas podem ser fumantes.",
-   "n": 63
+   "n": 66
   },
   {
    "sec": "Diagramas",
    "nivel": "Médio",
-   "cmd": "Considere verdadeiras as afirmações abaixo. Então, necessariamente:",
+   "cmd": "Com base nessas afirmações, é necessariamente verdadeiro que:",
    "stem": [
+    "Considere verdadeiras as afirmações a seguir:",
     "Todo A é B.",
     "Algum A é C."
    ],
@@ -1199,13 +1316,14 @@ window.AULAS.push({
    "ans": "B",
    "comment": "O A que é C também é B (todo A é B). Então existe alguém que é B e C.",
    "trap": "",
-   "n": 64
+   "n": 67
   },
   {
    "sec": "Diagramas",
    "nivel": "Médio",
-   "cmd": "Considere verdadeiras as afirmações abaixo. Então, necessariamente:",
+   "cmd": "Com base nessas afirmações, é necessariamente verdadeiro que:",
    "stem": [
+    "Considere verdadeiras as afirmações a seguir:",
     "Todo leitor é sócio.",
     "Nenhum sócio é inadimplente."
    ],
@@ -1219,13 +1337,14 @@ window.AULAS.push({
    "ans": "A",
    "comment": "Leitores dentro de sócios; sócios separados de inadimplentes. Então leitores também ficam separados de inadimplentes.",
    "trap": "",
-   "n": 65
+   "n": 68
   },
   {
    "sec": "Diagramas",
    "nivel": "Médio",
-   "cmd": "Considere verdadeiras as afirmações abaixo. Então, necessariamente:",
+   "cmd": "Com base nessas afirmações, é necessariamente verdadeiro que:",
    "stem": [
+    "Considere verdadeiras as afirmações a seguir:",
     "Todo A é B.",
     "Nenhum C é B."
    ],
@@ -1239,13 +1358,14 @@ window.AULAS.push({
    "ans": "D",
    "comment": "A está dentro de B, e C não toca B. Então C também não toca A.",
    "trap": "",
-   "n": 66
+   "n": 69
   },
   {
    "sec": "Diagramas",
    "nivel": "Médio",
-   "cmd": "Considere verdadeiras as afirmações abaixo. Então:",
+   "cmd": "Com base nessas afirmações, é correto concluir que:",
    "stem": [
+    "Considere verdadeiras as afirmações a seguir:",
     "Todo servidor da biblioteca usa crachá.",
     "Nenhum visitante usa crachá.",
     "Ana é visitante."
@@ -1260,13 +1380,14 @@ window.AULAS.push({
    "ans": "B",
    "comment": "Ana é visitante, e nenhum visitante usa crachá: Ana não usa crachá. Todo servidor usa crachá, então quem não usa não é servidor.",
    "trap": "",
-   "n": 67
+   "n": 70
   },
   {
    "sec": "Diagramas",
    "nivel": "Difícil",
-   "cmd": "Considere verdadeiras as afirmações abaixo. Então, necessariamente:",
+   "cmd": "Com base nessas afirmações, é necessariamente verdadeiro que:",
    "stem": [
+    "Considere verdadeiras as afirmações a seguir:",
     "Algum A é B.",
     "Algum B é C."
    ],
@@ -1280,13 +1401,14 @@ window.AULAS.push({
    "ans": "E",
    "comment": "\"Algum A é B\" já garante \"algum B é A\" (o mesmo elemento). Sobre A e C, nada se conclui: os dois \"algum\" podem ser elementos diferentes.",
    "trap": "\"Algum A é C\" é o erro comum.",
-   "n": 68
+   "n": 71
   },
   {
    "sec": "Diagramas",
    "nivel": "Difícil",
-   "cmd": "Considere verdadeiras as afirmações abaixo. Então, necessariamente:",
+   "cmd": "Com base nessas afirmações, é necessariamente verdadeiro que:",
    "stem": [
+    "Considere verdadeiras as afirmações a seguir:",
     "Nenhum A é B.",
     "Algum C é A."
    ],
@@ -1300,15 +1422,17 @@ window.AULAS.push({
    "ans": "C",
    "comment": "O C que é A não pode ser B, porque nenhum A é B. Então existe C fora de B.",
    "trap": "",
-   "n": 69
+   "n": 72
   },
   {
    "sec": "Diagramas",
    "nivel": "Difícil",
-   "cmd": "Considere verdadeiras as afirmações abaixo (existem A, B e C). Então, necessariamente:",
+   "cmd": "Com base nessas afirmações, é necessariamente verdadeiro que:",
    "stem": [
+    "Considere verdadeiras as afirmações a seguir:",
     "Todo A é B.",
-    "Todo C é B."
+    "Todo C é B.",
+    "Sabe-se, ainda, que existem elementos em A, em B e em C."
    ],
    "alts": [
     "algum B é A.",
@@ -1320,13 +1444,14 @@ window.AULAS.push({
    "ans": "A",
    "comment": "A está dentro de B, então algum B é A. Sobre A e C nada se conclui: os dois podem estar em partes diferentes de B ou se cruzar.",
    "trap": "Dois conjuntos dentro do mesmo conjunto não precisam se encontrar.",
-   "n": 70
+   "n": 73
   },
   {
    "sec": "Diagramas",
    "nivel": "Difícil",
-   "cmd": "Considere verdadeiras as afirmações abaixo. Então, necessariamente:",
+   "cmd": "Com base nessas afirmações, é necessariamente verdadeiro que:",
    "stem": [
+    "Considere verdadeiras as afirmações a seguir:",
     "Algum A não é B.",
     "Todo C é B."
    ],
@@ -1340,15 +1465,17 @@ window.AULAS.push({
    "ans": "D",
    "comment": "O A que está fora de B também está fora de C, porque C está dentro de B.",
    "trap": "",
-   "n": 71
+   "n": 74
   },
   {
    "sec": "Diagramas",
    "nivel": "Difícil",
-   "cmd": "Considere verdadeiras as afirmações abaixo (existem A, B e C). Então, necessariamente:",
+   "cmd": "Com base nessas afirmações, é necessariamente verdadeiro que:",
    "stem": [
+    "Considere verdadeiras as afirmações a seguir:",
     "Nenhum A é B.",
-    "Todo B é C."
+    "Todo B é C.",
+    "Sabe-se, ainda, que existem elementos em A, em B e em C."
    ],
    "alts": [
     "nenhum A é C.",
@@ -1360,7 +1487,29 @@ window.AULAS.push({
    "ans": "B",
    "comment": "Os elementos de B estão em C e fora de A. Então existe C que não é A.",
    "trap": "\"Nenhum A é C\" exagera: A pode tocar a parte de C que fica fora de B.",
-   "n": 72
+   "n": 75
+  },
+  {
+   "sec": "Diagramas",
+   "nivel": "Difícil",
+   "stem": [
+    "Considere verdadeiras as afirmações \"Todo bibliotecário é graduado\" e \"Nenhum graduado é estagiário\", e analise os itens a seguir:",
+    "I. Nenhum bibliotecário é estagiário.",
+    "II. Todo graduado é bibliotecário.",
+    "III. Algum estagiário é bibliotecário."
+   ],
+   "cmd": "Está correto o que se afirma:",
+   "alts": [
+    "Apenas em I.",
+    "Apenas em II.",
+    "Apenas em III.",
+    "Apenas em I e II.",
+    "Apenas em I e III."
+   ],
+   "ans": "A",
+   "comment": "Bibliotecários ficam dentro de graduados, e graduados não encostam em estagiários. Então nenhum bibliotecário é estagiário (I certo). II inverte o \"todo\" e não é garantido. III contradiz I.",
+   "trap": "\"Todo bibliotecário é graduado\" não permite inverter para \"todo graduado é bibliotecário\".",
+   "n": 76
   }
  ]
 });
