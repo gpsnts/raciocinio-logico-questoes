@@ -1,4 +1,4 @@
-// Questões da Aula 2 no formato da Fundação La Salle (texto-base primeiro, comando por último), nos mesmos blocos da apresentação.
+// Questões da Aula 2 no formato da Fundação La Salle, nos mesmos blocos da apresentação.
 // Campo opcional "tabela" cria uma tabela-verdade digitável.
 window.AULAS = window.AULAS || [];
 window.AULAS.push({
@@ -6,441 +6,12 @@ window.AULAS.push({
  "titulo": "Aula 2 · Negações, equivalências e valores lógicos",
  "formato": "banca",
  "blocos": [
-  "Equivalência",
   "Negação",
   "Condicional",
-  "Propriedades",
+  "Tabela-verdade",
   "Valores lógicos"
  ],
  "questoes": [
-  {
-   "sec": "Equivalência",
-   "nivel": "Fácil",
-   "cmd": "Na lógica proposicional, duas proposições são logicamente equivalentes quando:",
-   "stem": [],
-   "alts": [
-    "têm as mesmas letras.",
-    "têm o mesmo conectivo.",
-    "têm o mesmo valor lógico em todas as linhas da tabela-verdade.",
-    "uma é a negação da outra.",
-    "são verdadeiras em pelo menos uma linha."
-   ],
-   "ans": "C",
-   "comment": "Equivalência é ter a mesma última coluna na tabela-verdade, linha por linha.",
-   "trap": "D é justamente o caso em que as colunas são opostas em todas as linhas.",
-   "n": 1
-  },
-  {
-   "sec": "Equivalência",
-   "nivel": "Fácil",
-   "cmd": "Assinale a alternativa que apresenta uma frase logicamente equivalente a essa:",
-   "stem": [
-    "Considere a frase: \"Não é verdade que o livro não foi devolvido.\""
-   ],
-   "alts": [
-    "O livro foi devolvido.",
-    "O livro não foi devolvido.",
-    "Não se sabe se o livro foi devolvido.",
-    "O livro foi devolvido e não foi devolvido.",
-    "É falso que o livro foi devolvido."
-   ],
-   "ans": "A",
-   "comment": "Duas negações se cancelam: \"não é verdade que não foi devolvido\" = \"foi devolvido\".",
-   "trap": "",
-   "n": 2
-  },
-  {
-   "sec": "Equivalência",
-   "nivel": "Fácil",
-   "cmd": "Assinale a alternativa que apresenta um par de proposições em que a troca de ordem das partes MUDA o valor lógico:",
-   "stem": [],
-   "alts": [
-    "<span class=\"m\">p ∧ q</span>  e  <span class=\"m\">q ∧ p</span>",
-    "<span class=\"m\">p ∨ q</span>  e  <span class=\"m\">q ∨ p</span>",
-    "<span class=\"m\">p ↔ q</span>  e  <span class=\"m\">q ↔ p</span>",
-    "<span class=\"m\">p ⊻ q</span>  e  <span class=\"m\">q ⊻ p</span>",
-    "<span class=\"m\">p → q</span>  e  <span class=\"m\">q → p</span>"
-   ],
-   "ans": "E",
-   "comment": "O condicional é o único conectivo em que a ordem importa.",
-   "trap": "<span class=\"m\">q → p</span> é a recíproca de <span class=\"m\">p → q</span>.",
-   "n": 3
-  },
-  {
-   "sec": "Equivalência",
-   "nivel": "Fácil",
-   "cmd": "Esse símbolo indica que as duas proposições:",
-   "stem": [
-    "Na lógica proposicional, o símbolo ≡ pode ser colocado entre duas proposições."
-   ],
-   "alts": [
-    "têm valores opostos em todas as linhas.",
-    "são tautologias.",
-    "usam as mesmas letras.",
-    "têm o mesmo valor lógico em todas as linhas.",
-    "são verdadeiras juntas em pelo menos uma linha."
-   ],
-   "ans": "D",
-   "comment": "<span class=\"m\">≡</span> se lê \"é equivalente a\": mesma última coluna na tabela-verdade, linha por linha.",
-   "trap": "A descreve a negação, não a equivalência.",
-   "n": 4
-  },
-  {
-   "sec": "Equivalência",
-   "nivel": "Fácil",
-   "cmd": "Assinale a alternativa que apresenta uma proposição logicamente equivalente a essa:",
-   "stem": [
-    "Considere a proposição: \"A biblioteca abre e o museu fecha.\""
-   ],
-   "alts": [
-    "O museu fecha ou a biblioteca abre.",
-    "O museu fecha e a biblioteca abre.",
-    "Se a biblioteca abre, então o museu fecha.",
-    "A biblioteca não abre e o museu não fecha.",
-    "O museu não fecha e a biblioteca abre."
-   ],
-   "ans": "B",
-   "comment": "No \"e\", trocar a ordem das partes não muda o valor lógico.",
-   "trap": "",
-   "n": 5
-  },
-  {
-   "sec": "Equivalência",
-   "nivel": "Fácil",
-   "cmd": "Com base nessas informações, as duas proposições são:",
-   "stem": [
-    "As últimas colunas das tabelas-verdade de duas proposições compostas são:",
-    "1ª proposição: V – F – F – V",
-    "2ª proposição: V – F – F – V"
-   ],
-   "alts": [
-    "uma a negação da outra.",
-    "tautologias.",
-    "contradições.",
-    "equivalentes.",
-    "impossíveis de comparar."
-   ],
-   "ans": "D",
-   "comment": "Mesma última coluna, linha por linha, é exatamente a definição de equivalência.",
-   "trap": "",
-   "n": 6
-  },
-  {
-   "sec": "Equivalência",
-   "nivel": "Médio",
-   "cmd": "São logicamente equivalentes a essa proposição:",
-   "stem": [
-    "Considere a proposição composta <span class=\"m\">p ∧ q</span> e analise as proposições a seguir:",
-    "I. <span class=\"m\">q ∧ p</span>",
-    "II. <span class=\"m\">p ∨ q</span>",
-    "III. <span class=\"m\">¬¬(p ∧ q)</span>"
-   ],
-   "alts": [
-    "Apenas em I.",
-    "Apenas em II.",
-    "Apenas em I e III.",
-    "Apenas em II e III.",
-    "I, II e III."
-   ],
-   "ans": "C",
-   "comment": "I só troca a ordem do \"e\", o que não muda o valor. III tem duas negações, que se cancelam. II é diferente: na linha VF, p ∨ q é V e p ∧ q é F.",
-   "trap": "Uma linha diferente já basta para não ser equivalente.",
-   "tabela": {
-    "vars": [
-     "p",
-     "q"
-    ],
-    "cols": [
-     "¬(p ∨ q)",
-     "¬p ∧ ¬q",
-     "¬p ∨ ¬q"
-    ]
-   },
-   "n": 7
-  },
-  {
-   "sec": "Equivalência",
-   "nivel": "Médio",
-   "cmd": "Comparando essas colunas, é correto concluir que:",
-   "stem": [
-    "As últimas colunas das tabelas-verdade de duas proposições compostas são:",
-    "1ª proposição: V – V – F – V",
-    "2ª proposição: F – F – V – F"
-   ],
-   "alts": [
-    "a 2ª proposição é a negação da 1ª.",
-    "as duas proposições são equivalentes.",
-    "a 1ª proposição é uma tautologia.",
-    "a 2ª proposição é uma contradição.",
-    "as duas são contingências equivalentes."
-   ],
-   "ans": "A",
-   "comment": "Em todas as linhas, a 2ª proposição tem o valor oposto ao da 1ª. Isso é a negação.",
-   "trap": "A 2ª proposição tem um V, então não é contradição.",
-   "n": 8
-  },
-  {
-   "sec": "Equivalência",
-   "nivel": "Médio",
-   "cmd": "São logicamente equivalentes a p:",
-   "stem": [
-    "Considere a proposição <span class=\"m\">p</span> e analise as proposições a seguir:",
-    "I. <span class=\"m\">¬¬p</span>",
-    "II. <span class=\"m\">¬¬¬p</span>",
-    "III. <span class=\"m\">¬(¬p)</span>"
-   ],
-   "alts": [
-    "Apenas em I.",
-    "Apenas em II.",
-    "Apenas em I e III.",
-    "Apenas em II e III.",
-    "I, II e III."
-   ],
-   "ans": "C",
-   "comment": "Número par de negações volta a p (I e III). Três negações (II) dão <span class=\"m\">¬p</span>.",
-   "trap": "Conte as negações: par volta ao original, ímpar inverte.",
-   "n": 9
-  },
-  {
-   "sec": "Equivalência",
-   "nivel": "Médio",
-   "cmd": "Assinale a alternativa que apresenta uma frase logicamente equivalente a essa:",
-   "stem": [
-    "Considere a frase: \"É falso que a sala não está reservada.\""
-   ],
-   "alts": [
-    "A sala não está reservada.",
-    "A sala está livre e reservada.",
-    "A sala está reservada.",
-    "É verdade que a sala não está reservada.",
-    "Não se sabe se a sala está reservada."
-   ],
-   "ans": "C",
-   "comment": "\"É falso que\" nega e \"não está\" nega de novo: duas negações se cancelam.",
-   "trap": "",
-   "n": 10
-  },
-  {
-   "sec": "Equivalência",
-   "nivel": "Médio",
-   "cmd": "Assinale a alternativa que apresenta uma proposição logicamente equivalente a essa:",
-   "stem": [
-    "Considere a proposição: \"O livro sai se, e somente se, está registrado.\""
-   ],
-   "alts": [
-    "Se o livro sai, então está registrado.",
-    "Se o livro está registrado, então sai.",
-    "O livro sai ou está registrado.",
-    "Ou o livro sai, ou está registrado.",
-    "O livro está registrado se, e somente se, sai."
-   ],
-   "ans": "E",
-   "comment": "No \"se e somente se\", a ordem das partes não muda o valor.",
-   "trap": "A e B têm só metade do bicondicional.",
-   "n": 11
-  },
-  {
-   "sec": "Equivalência",
-   "nivel": "Médio",
-   "cmd": "Assinale a alternativa que apresenta um par de proposições que NÃO são equivalentes:",
-   "stem": [],
-   "alts": [
-    "<span class=\"m\">p ∨ q</span>  e  <span class=\"m\">q ∨ p</span>",
-    "<span class=\"m\">p → ¬q</span>  e  <span class=\"m\">¬q → p</span>",
-    "<span class=\"m\">¬¬q</span>  e  <span class=\"m\">q</span>",
-    "<span class=\"m\">p ↔ q</span>  e  <span class=\"m\">q ↔ p</span>",
-    "<span class=\"m\">p ⊻ q</span>  e  <span class=\"m\">q ⊻ p</span>"
-   ],
-   "ans": "B",
-   "comment": "Trocar a ordem do condicional muda o valor. As outras trocas (e a dupla negação) mantêm.",
-   "trap": "O sinal de negação não muda nada: continua sendo um condicional com a ordem trocada.",
-   "n": 12
-  },
-  {
-   "sec": "Equivalência",
-   "nivel": "Médio",
-   "cmd": "Montando a tabela-verdade, conclui-se que essa proposição é logicamente equivalente a:",
-   "stem": [
-    "Considere a proposição composta <span class=\"m\">p → ¬p</span>."
-   ],
-   "alts": [
-    "<span class=\"m\">¬p</span>",
-    "<span class=\"m\">p</span>",
-    "uma tautologia.",
-    "uma contradição.",
-    "<span class=\"m\">p ∧ ¬p</span>"
-   ],
-   "ans": "A",
-   "comment": "Com p V: V → F = F. Com p F: F → V = V. A coluna é F, V, igual à de <span class=\"m\">¬p</span>.",
-   "trap": "",
-   "tabela": {
-    "vars": [
-     "p"
-    ],
-    "cols": [
-     "¬p",
-     "p → ¬p"
-    ]
-   },
-   "n": 13
-  },
-  {
-   "sec": "Equivalência",
-   "nivel": "Médio",
-   "stem": [
-    "Analise os itens a seguir:",
-    "I. Duas proposições são equivalentes quando a última coluna de suas tabelas-verdade é igual.",
-    "II. As proposições <span class=\"m\">p ∧ q</span> e <span class=\"m\">q ∧ p</span> são equivalentes.",
-    "III. A proposição <span class=\"m\">p ∧ ¬p</span> é equivalente a <span class=\"m\">p</span>."
-   ],
-   "cmd": "Está correto o que se afirma:",
-   "alts": [
-    "Apenas em I.",
-    "Apenas em II.",
-    "Apenas em I e II.",
-    "Apenas em II e III.",
-    "I, II e III."
-   ],
-   "ans": "C",
-   "comment": "O item I é a própria definição de equivalência. O item II está certo: no \"e\", trocar a ordem não muda nada. O item III está errado: p ∧ ¬p é sempre falsa (contradição), enquanto p pode ser verdadeira.",
-   "trap": "Uma contradição só é equivalente a outra contradição.",
-   "n": 14
-  },
-  {
-   "sec": "Equivalência",
-   "nivel": "Difícil",
-   "cmd": "Montando a tabela-verdade, conclui-se que essa proposição é logicamente equivalente a:",
-   "stem": [
-    "Considere a proposição composta <span class=\"m\">(p ∧ q) ∨ (p ∧ ¬q)</span>."
-   ],
-   "alts": [
-    "<span class=\"m\">q</span>",
-    "<span class=\"m\">p ∧ q</span>",
-    "<span class=\"m\">p ∨ q</span>",
-    "<span class=\"m\">p</span>",
-    "<span class=\"m\">¬q</span>"
-   ],
-   "ans": "D",
-   "comment": "Linha a linha: VV dá V (p ∧ q é V); VF dá V (p ∧ ¬q é V); FV e FF dão F (p é F nas duas partes). A coluna é V, V, F, F, igual à de p.",
-   "trap": "O valor de q não importa: quando p é V, uma das duas partes sempre é V.",
-   "tabela": {
-    "vars": [
-     "p",
-     "q"
-    ],
-    "cols": [
-     "p ∧ ¬q",
-     "¬(p ∧ ¬q)"
-    ]
-   },
-   "n": 15
-  },
-  {
-   "sec": "Equivalência",
-   "nivel": "Difícil",
-   "cmd": "Assinale a alternativa que apresenta uma equivalência INCORRETA:",
-   "stem": [],
-   "alts": [
-    "<span class=\"m\">p ∧ q ≡ q ∧ p</span>",
-    "<span class=\"m\">p → q ≡ q → p</span>",
-    "<span class=\"m\">¬¬(p ∨ q) ≡ q ∨ p</span>",
-    "<span class=\"m\">p ↔ q ≡ q ↔ p</span>",
-    "<span class=\"m\">p → ¬p ≡ ¬p</span>"
-   ],
-   "ans": "B",
-   "comment": "No condicional, trocar a ordem muda o valor (linhas VF e FV). As demais estão corretas: A e D só trocam a ordem; em C, duas negações se cancelam e o \"ou\" aceita a troca; em E, a tabela de p → ¬p dá F, V, igual à de ¬p.",
-   "trap": "Para conferir E, monte a tabela: com p V, V → F = F; com p F, F → V = V.",
-   "n": 16
-  },
-  {
-   "sec": "Equivalência",
-   "nivel": "Difícil",
-   "cmd": "Com base na tabela-verdade, essa proposição é:",
-   "stem": [
-    "Considere a proposição composta <span class=\"m\">(p ∧ q) ↔ (q ∧ p)</span>."
-   ],
-   "alts": [
-    "uma contradição.",
-    "uma contingência, falsa só na linha VF.",
-    "uma contingência, verdadeira só na linha VV.",
-    "uma contingência, falsa só na linha FF.",
-    "uma tautologia."
-   ],
-   "ans": "E",
-   "comment": "p ∧ q e q ∧ p são equivalentes (trocar a ordem do \"e\" não muda nada), então têm sempre o mesmo valor. O bicondicional entre elas é V em todas as linhas.",
-   "trap": "Bicondicional entre equivalentes é tautologia; entre uma proposição e sua negação, contradição.",
-   "tabela": {
-    "vars": [
-     "p",
-     "q"
-    ],
-    "cols": [
-     "p → q",
-     "¬q → ¬p",
-     "(p → q) ↔ (¬q → ¬p)"
-    ]
-   },
-   "n": 17
-  },
-  {
-   "sec": "Equivalência",
-   "nivel": "Difícil",
-   "cmd": "Montando a tabela-verdade, conclui-se que essa proposição é logicamente equivalente a:",
-   "stem": [
-    "Considere a proposição composta <span class=\"m\">(p ∨ q) ∧ ¬(p ∧ q)</span>."
-   ],
-   "alts": [
-    "<span class=\"m\">p ∨ q</span>",
-    "<span class=\"m\">p ∧ q</span>",
-    "<span class=\"m\">p ⊻ q</span>",
-    "<span class=\"m\">p ↔ q</span>",
-    "<span class=\"m\">¬p ∨ ¬q</span>"
-   ],
-   "ans": "C",
-   "comment": "É V quando pelo menos uma é V, mas não as duas: exatamente uma verdadeira, que é o \"ou… ou\".",
-   "trap": "",
-   "tabela": {
-    "vars": [
-     "p",
-     "q"
-    ],
-    "cols": [
-     "p ∨ q",
-     "p ∧ q",
-     "¬(p ∧ q)",
-     "(p ∨ q) ∧ ¬(p ∧ q)"
-    ]
-   },
-   "n": 18
-  },
-  {
-   "sec": "Equivalência",
-   "nivel": "Difícil",
-   "cmd": "Com base na tabela-verdade, essa proposição é:",
-   "stem": [
-    "Considere a proposição composta <span class=\"m\">p ↔ ¬p</span>."
-   ],
-   "alts": [
-    "uma contradição.",
-    "uma tautologia.",
-    "uma contingência, verdadeira só quando p é V.",
-    "uma contingência, verdadeira só quando p é F.",
-    "equivalente a <span class=\"m\">p</span>."
-   ],
-   "ans": "A",
-   "comment": "p e ¬p nunca têm o mesmo valor, então o bicondicional é F nas duas linhas.",
-   "trap": "Bicondicional entre uma proposição e sua negação é sempre contradição.",
-   "tabela": {
-    "vars": [
-     "p"
-    ],
-    "cols": [
-     "¬p",
-     "p ↔ ¬p"
-    ]
-   },
-   "n": 19
-  },
   {
    "sec": "Negação",
    "nivel": "Fácil",
@@ -458,7 +29,7 @@ window.AULAS.push({
    "ans": "C",
    "comment": "Negação do \"e\" (De Morgan): nega as duas partes e troca \"e\" por \"ou\".",
    "trap": "A nega as duas partes, mas mantém o \"e\".",
-   "n": 20
+   "n": 1
   },
   {
    "sec": "Negação",
@@ -477,7 +48,7 @@ window.AULAS.push({
    "ans": "A",
    "comment": "Negação do \"ou\": nega as duas partes e troca \"ou\" por \"e\".",
    "trap": "B troca os sinais, mas esquece de trocar o conectivo.",
-   "n": 21
+   "n": 2
   },
   {
    "sec": "Negação",
@@ -496,7 +67,7 @@ window.AULAS.push({
    "ans": "E",
    "comment": "Negação do \"se… então\": mantém a primeira parte, nega a segunda e liga com \"e\".",
    "trap": "A e C continuam sendo condicionais. A negação de um condicional é sempre um \"e\".",
-   "n": 22
+   "n": 3
   },
   {
    "sec": "Negação",
@@ -525,7 +96,7 @@ window.AULAS.push({
      "¬(p → q)"
     ]
    },
-   "n": 23
+   "n": 4
   },
   {
    "sec": "Negação",
@@ -544,7 +115,7 @@ window.AULAS.push({
    "ans": "B",
    "comment": "Nega as duas partes e troca \"e\" por \"ou\".",
    "trap": "A mantém o \"e\".",
-   "n": 24
+   "n": 5
   },
   {
    "sec": "Negação",
@@ -563,7 +134,7 @@ window.AULAS.push({
    "ans": "D",
    "comment": "Negação do \"ou\": nega as duas partes e troca por \"e\".",
    "trap": "",
-   "n": 25
+   "n": 6
   },
   {
    "sec": "Negação",
@@ -582,7 +153,7 @@ window.AULAS.push({
    "ans": "A",
    "comment": "\"Não é verdade que (p ou q)\" é a negação do \"ou\": não p e não q.",
    "trap": "\"Não é verdade que…\" nega a frase composta inteira, não só a primeira parte.",
-   "n": 26
+   "n": 7
   },
   {
    "sec": "Negação",
@@ -601,7 +172,7 @@ window.AULAS.push({
    "ans": "C",
    "comment": "\"Ou… ou\" é V quando as partes são diferentes. A negação é V quando as partes são iguais: o \"se e somente se\".",
    "trap": "B cobre só um dos casos (as duas V). Falta o caso em que as duas são F.",
-   "n": 27
+   "n": 8
   },
   {
    "sec": "Negação",
@@ -620,7 +191,7 @@ window.AULAS.push({
    "ans": "E",
    "comment": "A frase é <span class=\"m\">¬p ∧ q</span>. Negação: <span class=\"m\">¬¬p ∨ ¬q</span>, ou seja, <span class=\"m\">p ∨ ¬q</span>: \"chegou ou a sala não está fechada\".",
    "trap": "Negar \"não chegou\" é \"chegou\": as duas negações se cancelam.",
-   "n": 28
+   "n": 9
   },
   {
    "sec": "Negação",
@@ -639,7 +210,7 @@ window.AULAS.push({
    "ans": "B",
    "comment": "Mantém a primeira parte como está (\"não tem ar-condicionado\"), nega a segunda (\"não é transferida\") e liga com \"e\".",
    "trap": "A primeira parte é mantida exatamente como está, com o \"não\".",
-   "n": 29
+   "n": 10
   },
   {
    "sec": "Negação",
@@ -658,7 +229,7 @@ window.AULAS.push({
    "ans": "A",
    "comment": "Mantém \"a obra é rara\", nega \"não sai\" (vira \"sai\") e liga com \"e\".",
    "trap": "D repete a segunda parte sem negar.",
-   "n": 30
+   "n": 11
   },
   {
    "sec": "Negação",
@@ -677,7 +248,7 @@ window.AULAS.push({
    "ans": "D",
    "comment": "Para negar o bicondicional, basta negar um dos lados: <span class=\"m\">¬(p ↔ q) ≡ p ↔ ¬q</span>.",
    "trap": "A nega os dois lados e volta a ter o mesmo valor da frase.",
-   "n": 31
+   "n": 12
   },
   {
    "sec": "Negação",
@@ -696,7 +267,7 @@ window.AULAS.push({
    "ans": "B",
    "comment": "\"Não é verdade que (se p, então q)\" é a negação do condicional: p e não q.",
    "trap": "E é equivalente à frase sem o \"não é verdade que\".",
-   "n": 32
+   "n": 13
   },
   {
    "sec": "Negação",
@@ -715,7 +286,7 @@ window.AULAS.push({
    "ans": "E",
    "comment": "A frase é <span class=\"m\">p ∨ (q → r)</span>. Negação do \"ou\": <span class=\"m\">¬p ∧ ¬(q → r)</span>. Negação do condicional: <span class=\"m\">¬(q → r) ≡ q ∧ ¬r</span>. Resultado: <span class=\"m\">¬p ∧ q ∧ ¬r</span>.",
    "trap": "A deixa o condicional de dentro sem negar direito.",
-   "n": 33
+   "n": 14
   },
   {
    "sec": "Negação",
@@ -734,7 +305,7 @@ window.AULAS.push({
    "ans": "C",
    "comment": "<span class=\"m\">¬[p → (q ∨ r)] ≡ p ∧ ¬(q ∨ r) ≡ p ∧ ¬q ∧ ¬r</span>. Mantém \"o acervo cresce\" e nega o \"ou\" de dentro com De Morgan.",
    "trap": "A nega as partes de dentro, mas esquece de trocar o \"ou\" por \"e\".",
-   "n": 34
+   "n": 15
   },
   {
    "sec": "Negação",
@@ -765,7 +336,7 @@ window.AULAS.push({
      "¬((p ∧ ¬q) → r)"
     ]
    },
-   "n": 35
+   "n": 16
   },
   {
    "sec": "Negação",
@@ -784,7 +355,7 @@ window.AULAS.push({
    "ans": "D",
    "comment": "A frase é p ∧ ¬q. Pela regra do \"e\", nega as duas partes e troca por \"ou\": ¬p ∨ q. Negar \"não está restaurado\" é tirar o \"não\": \"está restaurado\".",
    "trap": "B esquece de negar a segunda parte: o \"não\" que já estava lá precisa sair.",
-   "n": 36
+   "n": 17
   },
   {
    "sec": "Negação",
@@ -803,7 +374,7 @@ window.AULAS.push({
    "ans": "B",
    "comment": "O conectivo principal é o \"e\": nega as partes e troca por \"ou\". <span class=\"m\">¬(p ∨ q)</span> vira <span class=\"m\">¬p ∧ ¬q</span> e <span class=\"m\">¬¬r</span> vira r.",
    "trap": "A esquece de trocar o \"ou\" de dentro.",
-   "n": 37
+   "n": 18
   },
   {
    "sec": "Negação",
@@ -825,7 +396,7 @@ window.AULAS.push({
    "ans": "A",
    "comment": "O item I aplica De Morgan: nega as partes e troca \"e\" por \"ou\". O item II está errado: a negação do condicional é \"chove e a sala não fecha\". O item III está errado: a negação do \"ou… ou\" é o bicondicional, \"a aula é presencial se, e somente se, é on-line\".",
    "trap": "Negar o condicional nunca dá outro condicional.",
-   "n": 38
+   "n": 19
   },
   {
    "sec": "Condicional",
@@ -844,7 +415,7 @@ window.AULAS.push({
    "ans": "C",
    "comment": "Contrapositiva: inverte a ordem e nega as duas partes.",
    "trap": "A é a recíproca e B é a inversa: nenhuma das duas é equivalente.",
-   "n": 39
+   "n": 20
   },
   {
    "sec": "Condicional",
@@ -874,7 +445,7 @@ window.AULAS.push({
      "¬q"
     ]
    },
-   "n": 40
+   "n": 21
   },
   {
    "sec": "Condicional",
@@ -904,7 +475,7 @@ window.AULAS.push({
      "¬q"
     ]
    },
-   "n": 41
+   "n": 22
   },
   {
    "sec": "Condicional",
@@ -923,7 +494,7 @@ window.AULAS.push({
    "ans": "D",
    "comment": "O \"se e somente se\" é a ida e a volta ao mesmo tempo, ligadas por \"e\".",
    "trap": "B usa \"ou\": basta uma das setas, e isso é sempre verdadeiro.",
-   "n": 42
+   "n": 23
   },
   {
    "sec": "Condicional",
@@ -942,7 +513,7 @@ window.AULAS.push({
    "ans": "B",
    "comment": "Contrapositiva: inverte a ordem e nega as duas partes.",
    "trap": "A é a recíproca e C é a inversa.",
-   "n": 43
+   "n": 24
   },
   {
    "sec": "Condicional",
@@ -961,7 +532,7 @@ window.AULAS.push({
    "ans": "D",
    "comment": "Recíproca: só troca a ordem, sem negar. Ela não é equivalente ao original.",
    "trap": "A é a contrapositiva e B é a inversa.",
-   "n": 44
+   "n": 25
   },
   {
    "sec": "Condicional",
@@ -980,7 +551,7 @@ window.AULAS.push({
    "ans": "A",
    "comment": "A frase é <span class=\"m\">¬p → q</span>. Negando a primeira parte e trocando por \"ou\": <span class=\"m\">¬¬p ∨ q ≡ p ∨ q</span>.",
    "trap": "B esquece de negar a primeira parte: \"não está\" negado vira \"está\".",
-   "n": 45
+   "n": 26
   },
   {
    "sec": "Condicional",
@@ -999,7 +570,7 @@ window.AULAS.push({
    "ans": "C",
    "comment": "<span class=\"m\">p ∨ q</span> também pode virar condicional começando pela segunda parte: <span class=\"m\">¬q → p</span>. Se uma das coisas não acontece, a outra acontece.",
    "trap": "A e D pressupõem que as duas não podem acontecer juntas, o que o \"ou\" não diz.",
-   "n": 46
+   "n": 27
   },
   {
    "sec": "Condicional",
@@ -1018,7 +589,7 @@ window.AULAS.push({
    "ans": "E",
    "comment": "\"Ou… ou\" é o contrário do \"se e somente se\". Negar um dos lados do ↔ dá o mesmo efeito: <span class=\"m\">p ⊻ q ≡ p ↔ ¬q</span>.",
    "trap": "D nega os dois lados: <span class=\"m\">¬p ↔ ¬q</span> tem o mesmo valor de <span class=\"m\">p ↔ q</span>, o oposto do pedido.",
-   "n": 47
+   "n": 28
   },
   {
    "sec": "Condicional",
@@ -1037,7 +608,7 @@ window.AULAS.push({
    "ans": "B",
    "comment": "<span class=\"m\">p → ¬q ≡ ¬p ∨ ¬q</span>: nega a primeira parte, mantém a segunda (que já tem \"não\") e troca por \"ou\".",
    "trap": "C nega a segunda parte, que deveria ficar como está.",
-   "n": 48
+   "n": 29
   },
   {
    "sec": "Condicional",
@@ -1056,7 +627,7 @@ window.AULAS.push({
    "ans": "A",
    "comment": "Contrapositiva: inverte e nega as duas partes. \"Não chove\" negado vira \"chove\".",
    "trap": "D nega só a segunda parte.",
-   "n": 49
+   "n": 30
   },
   {
    "sec": "Condicional",
@@ -1075,7 +646,7 @@ window.AULAS.push({
    "ans": "D",
    "comment": "<span class=\"m\">p ∨ q ≡ ¬p → q</span>: se não for uma, é a outra.",
    "trap": "",
-   "n": 50
+   "n": 31
   },
   {
    "sec": "Condicional",
@@ -1095,7 +666,7 @@ window.AULAS.push({
    "ans": "B",
    "comment": "Nega a primeira parte, mantém a segunda e usa \"ou\".",
    "trap": "E é a negação.",
-   "n": 51
+   "n": 32
   },
   {
    "sec": "Condicional",
@@ -1117,7 +688,7 @@ window.AULAS.push({
    "ans": "D",
    "comment": "O item I é a contrapositiva (volta negando). O item II é a troca do \"se… então\" por \"não… ou\". O item III está errado: negar as duas partes sem inverter a ordem não preserva o valor (é a inversa).",
    "trap": "Na contrapositiva, além de negar, é preciso inverter a ordem.",
-   "n": 52
+   "n": 33
   },
   {
    "sec": "Condicional",
@@ -1136,7 +707,7 @@ window.AULAS.push({
    "ans": "E",
    "comment": "Contrapositiva: <span class=\"m\">(p ∧ q) → r ≡ ¬r → ¬(p ∧ q)</span>. Pela regra do \"e\", <span class=\"m\">¬(p ∧ q) ≡ ¬p ∨ ¬q</span>.",
    "trap": "A nega a primeira parte mas mantém o \"e\". B é a recíproca e C é a inversa.",
-   "n": 53
+   "n": 34
   },
   {
    "sec": "Condicional",
@@ -1166,7 +737,7 @@ window.AULAS.push({
      "¬q"
     ]
    },
-   "n": 54
+   "n": 35
   },
   {
    "sec": "Condicional",
@@ -1185,7 +756,7 @@ window.AULAS.push({
    "ans": "A",
    "comment": "Contrapositiva: <span class=\"m\">¬p → (¬q ∧ ¬r) ≡ ¬(¬q ∧ ¬r) → p</span>. Pela regra do \"e\", <span class=\"m\">¬(¬q ∧ ¬r) ≡ q ∨ r</span>.",
    "trap": "B esquece de trocar o \"e\" por \"ou\" ao negar.",
-   "n": 55
+   "n": 36
   },
   {
    "sec": "Condicional",
@@ -1204,7 +775,7 @@ window.AULAS.push({
    "ans": "D",
    "comment": "\"Ou… ou\" equivale a um bicondicional com um lado negado: <span class=\"m\">p ⊻ q ≡ ¬p ↔ q</span>.",
    "trap": "B é só metade: não impede que a feira seja nos dois dias.",
-   "n": 56
+   "n": 37
   },
   {
    "sec": "Condicional",
@@ -1223,319 +794,287 @@ window.AULAS.push({
    "ans": "B",
    "comment": "B é a inversa (nega sem inverter a ordem). As outras são a contrapositiva, a forma com \"ou\" (em duas ordens) e a negação da negação.",
    "trap": "D parece estranha, mas negar \"p e não q\" volta ao condicional original.",
-   "n": 57
+   "n": 38
   },
   {
-   "sec": "Propriedades",
+   "sec": "Tabela-verdade",
    "nivel": "Fácil",
-   "cmd": "Essa proposição é logicamente equivalente a:",
+   "cmd": "Na lógica proposicional, duas proposições são logicamente equivalentes quando:",
+   "stem": [],
+   "alts": [
+    "têm as mesmas letras.",
+    "têm o mesmo conectivo.",
+    "têm o mesmo valor lógico em todas as linhas da tabela-verdade.",
+    "uma é a negação da outra.",
+    "são verdadeiras em pelo menos uma linha."
+   ],
+   "ans": "C",
+   "comment": "Equivalência é ter a mesma última coluna na tabela-verdade, linha por linha.",
+   "trap": "D é justamente o caso em que as colunas são opostas em todas as linhas.",
+   "n": 39
+  },
+  {
+   "sec": "Tabela-verdade",
+   "nivel": "Fácil",
+   "cmd": "Assinale a alternativa que apresenta uma frase logicamente equivalente a essa:",
    "stem": [
-    "Considere a proposição composta <span class=\"m\">p ∨ p</span>."
+    "Considere a frase: \"Não é verdade que o livro não foi devolvido.\""
+   ],
+   "alts": [
+    "O livro foi devolvido.",
+    "O livro não foi devolvido.",
+    "Não se sabe se o livro foi devolvido.",
+    "O livro foi devolvido e não foi devolvido.",
+    "É falso que o livro foi devolvido."
+   ],
+   "ans": "A",
+   "comment": "Duas negações se cancelam: \"não é verdade que não foi devolvido\" = \"foi devolvido\".",
+   "trap": "",
+   "n": 40
+  },
+  {
+   "sec": "Tabela-verdade",
+   "nivel": "Fácil",
+   "cmd": "Assinale a alternativa que apresenta um par de proposições em que a troca de ordem das partes MUDA o valor lógico:",
+   "stem": [],
+   "alts": [
+    "<span class=\"m\">p ∧ q</span>  e  <span class=\"m\">q ∧ p</span>",
+    "<span class=\"m\">p ∨ q</span>  e  <span class=\"m\">q ∨ p</span>",
+    "<span class=\"m\">p ↔ q</span>  e  <span class=\"m\">q ↔ p</span>",
+    "<span class=\"m\">p ⊻ q</span>  e  <span class=\"m\">q ⊻ p</span>",
+    "<span class=\"m\">p → q</span>  e  <span class=\"m\">q → p</span>"
+   ],
+   "ans": "E",
+   "comment": "O condicional é o único conectivo em que a ordem importa.",
+   "trap": "<span class=\"m\">q → p</span> é a recíproca de <span class=\"m\">p → q</span>.",
+   "n": 41
+  },
+  {
+   "sec": "Tabela-verdade",
+   "nivel": "Fácil",
+   "cmd": "Esse símbolo indica que as duas proposições:",
+   "stem": [
+    "Na lógica proposicional, o símbolo ≡ pode ser colocado entre duas proposições."
+   ],
+   "alts": [
+    "têm valores opostos em todas as linhas.",
+    "são tautologias.",
+    "usam as mesmas letras.",
+    "têm o mesmo valor lógico em todas as linhas.",
+    "são verdadeiras juntas em pelo menos uma linha."
+   ],
+   "ans": "D",
+   "comment": "<span class=\"m\">≡</span> se lê \"é equivalente a\": mesma última coluna na tabela-verdade, linha por linha.",
+   "trap": "A descreve a negação, não a equivalência.",
+   "n": 42
+  },
+  {
+   "sec": "Tabela-verdade",
+   "nivel": "Fácil",
+   "cmd": "Assinale a alternativa que apresenta uma proposição logicamente equivalente a essa:",
+   "stem": [
+    "Considere a proposição: \"A biblioteca abre e o museu fecha.\""
+   ],
+   "alts": [
+    "O museu fecha ou a biblioteca abre.",
+    "O museu fecha e a biblioteca abre.",
+    "Se a biblioteca abre, então o museu fecha.",
+    "A biblioteca não abre e o museu não fecha.",
+    "O museu não fecha e a biblioteca abre."
+   ],
+   "ans": "B",
+   "comment": "No \"e\", trocar a ordem das partes não muda o valor lógico.",
+   "trap": "",
+   "n": 43
+  },
+  {
+   "sec": "Tabela-verdade",
+   "nivel": "Fácil",
+   "cmd": "Com base nessas informações, as duas proposições são:",
+   "stem": [
+    "As últimas colunas das tabelas-verdade de duas proposições compostas são:",
+    "1ª proposição: V – F – F – V",
+    "2ª proposição: V – F – F – V"
+   ],
+   "alts": [
+    "uma a negação da outra.",
+    "tautologias.",
+    "contradições.",
+    "equivalentes.",
+    "impossíveis de comparar."
+   ],
+   "ans": "D",
+   "comment": "Mesma última coluna, linha por linha, é exatamente a definição de equivalência.",
+   "trap": "",
+   "n": 44
+  },
+  {
+   "sec": "Tabela-verdade",
+   "nivel": "Médio",
+   "cmd": "São logicamente equivalentes a essa proposição:",
+   "stem": [
+    "Considere a proposição composta <span class=\"m\">p ∧ q</span> e analise as proposições a seguir:",
+    "I. <span class=\"m\">q ∧ p</span>",
+    "II. <span class=\"m\">p ∨ q</span>",
+    "III. <span class=\"m\">¬¬(p ∧ q)</span>"
+   ],
+   "alts": [
+    "Apenas em I.",
+    "Apenas em II.",
+    "Apenas em I e III.",
+    "Apenas em II e III.",
+    "I, II e III."
+   ],
+   "ans": "C",
+   "comment": "I só troca a ordem do \"e\", o que não muda o valor. III tem duas negações, que se cancelam. II é diferente: na linha VF, p ∨ q é V e p ∧ q é F.",
+   "trap": "Uma linha diferente já basta para não ser equivalente.",
+   "tabela": {
+    "vars": [
+     "p",
+     "q"
+    ],
+    "cols": [
+     "¬(p ∨ q)",
+     "¬p ∧ ¬q",
+     "¬p ∨ ¬q"
+    ]
+   },
+   "n": 45
+  },
+  {
+   "sec": "Tabela-verdade",
+   "nivel": "Médio",
+   "cmd": "Comparando essas colunas, é correto concluir que:",
+   "stem": [
+    "As últimas colunas das tabelas-verdade de duas proposições compostas são:",
+    "1ª proposição: V – V – F – V",
+    "2ª proposição: F – F – V – F"
+   ],
+   "alts": [
+    "a 2ª proposição é a negação da 1ª.",
+    "as duas proposições são equivalentes.",
+    "a 1ª proposição é uma tautologia.",
+    "a 2ª proposição é uma contradição.",
+    "as duas são contingências equivalentes."
+   ],
+   "ans": "A",
+   "comment": "Em todas as linhas, a 2ª proposição tem o valor oposto ao da 1ª. Isso é a negação.",
+   "trap": "A 2ª proposição tem um V, então não é contradição.",
+   "n": 46
+  },
+  {
+   "sec": "Tabela-verdade",
+   "nivel": "Médio",
+   "cmd": "São logicamente equivalentes a p:",
+   "stem": [
+    "Considere a proposição <span class=\"m\">p</span> e analise as proposições a seguir:",
+    "I. <span class=\"m\">¬¬p</span>",
+    "II. <span class=\"m\">¬¬¬p</span>",
+    "III. <span class=\"m\">¬(¬p)</span>"
+   ],
+   "alts": [
+    "Apenas em I.",
+    "Apenas em II.",
+    "Apenas em I e III.",
+    "Apenas em II e III.",
+    "I, II e III."
+   ],
+   "ans": "C",
+   "comment": "Número par de negações volta a p (I e III). Três negações (II) dão <span class=\"m\">¬p</span>.",
+   "trap": "Conte as negações: par volta ao original, ímpar inverte.",
+   "n": 47
+  },
+  {
+   "sec": "Tabela-verdade",
+   "nivel": "Médio",
+   "cmd": "Assinale a alternativa que apresenta uma frase logicamente equivalente a essa:",
+   "stem": [
+    "Considere a frase: \"É falso que a sala não está reservada.\""
+   ],
+   "alts": [
+    "A sala não está reservada.",
+    "A sala está livre e reservada.",
+    "A sala está reservada.",
+    "É verdade que a sala não está reservada.",
+    "Não se sabe se a sala está reservada."
+   ],
+   "ans": "C",
+   "comment": "\"É falso que\" nega e \"não está\" nega de novo: duas negações se cancelam.",
+   "trap": "",
+   "n": 48
+  },
+  {
+   "sec": "Tabela-verdade",
+   "nivel": "Médio",
+   "cmd": "Assinale a alternativa que apresenta uma proposição logicamente equivalente a essa:",
+   "stem": [
+    "Considere a proposição: \"O livro sai se, e somente se, está registrado.\""
+   ],
+   "alts": [
+    "Se o livro sai, então está registrado.",
+    "Se o livro está registrado, então sai.",
+    "O livro sai ou está registrado.",
+    "Ou o livro sai, ou está registrado.",
+    "O livro está registrado se, e somente se, sai."
+   ],
+   "ans": "E",
+   "comment": "No \"se e somente se\", a ordem das partes não muda o valor.",
+   "trap": "A e B têm só metade do bicondicional.",
+   "n": 49
+  },
+  {
+   "sec": "Tabela-verdade",
+   "nivel": "Médio",
+   "cmd": "Assinale a alternativa que apresenta um par de proposições que NÃO são equivalentes:",
+   "stem": [],
+   "alts": [
+    "<span class=\"m\">p ∨ q</span>  e  <span class=\"m\">q ∨ p</span>",
+    "<span class=\"m\">p → ¬q</span>  e  <span class=\"m\">¬q → p</span>",
+    "<span class=\"m\">¬¬q</span>  e  <span class=\"m\">q</span>",
+    "<span class=\"m\">p ↔ q</span>  e  <span class=\"m\">q ↔ p</span>",
+    "<span class=\"m\">p ⊻ q</span>  e  <span class=\"m\">q ⊻ p</span>"
+   ],
+   "ans": "B",
+   "comment": "Trocar a ordem do condicional muda o valor. As outras trocas (e a dupla negação) mantêm.",
+   "trap": "O sinal de negação não muda nada: continua sendo um condicional com a ordem trocada.",
+   "n": 50
+  },
+  {
+   "sec": "Tabela-verdade",
+   "nivel": "Médio",
+   "cmd": "Montando a tabela-verdade, conclui-se que essa proposição é logicamente equivalente a:",
+   "stem": [
+    "Considere a proposição composta <span class=\"m\">p → ¬p</span>."
    ],
    "alts": [
     "<span class=\"m\">¬p</span>",
-    "uma tautologia.",
     "<span class=\"m\">p</span>",
+    "uma tautologia.",
     "uma contradição.",
     "<span class=\"m\">p ∧ ¬p</span>"
    ],
-   "ans": "C",
-   "comment": "Repetir a mesma proposição com \"ou\" (ou com \"e\") não muda o valor: é a idempotência.",
+   "ans": "A",
+   "comment": "Com p V: V → F = F. Com p F: F → V = V. A coluna é F, V, igual à de <span class=\"m\">¬p</span>.",
    "trap": "",
    "tabela": {
     "vars": [
      "p"
     ],
     "cols": [
-     "p ∨ p"
+     "¬p",
+     "p → ¬p"
     ]
    },
-   "n": 58
+   "n": 51
   },
   {
-   "sec": "Propriedades",
-   "nivel": "Fácil",
-   "cmd": "Essa proposição é logicamente equivalente a:",
-   "stem": [
-    "Considere a proposição composta <span class=\"m\">p ∧ p</span>."
-   ],
-   "alts": [
-    "<span class=\"m\">p</span>",
-    "<span class=\"m\">¬p</span>",
-    "uma tautologia.",
-    "uma contradição.",
-    "<span class=\"m\">q</span>"
-   ],
-   "ans": "A",
-   "comment": "Idempotência: repetir a mesma proposição com \"e\" não muda o valor.",
-   "trap": "",
-   "tabela": {
-    "vars": [
-     "p"
-    ],
-    "cols": [
-     "p ∧ p"
-    ]
-   },
-   "n": 59
-  },
-  {
-   "sec": "Propriedades",
-   "nivel": "Fácil",
-   "cmd": "Assinale a alternativa que apresenta uma proposição logicamente equivalente a essa:",
-   "stem": [
-    "Considere a proposição: \"O leitor estuda ou lê jornal.\""
-   ],
-   "alts": [
-    "O leitor lê jornal e estuda.",
-    "Se o leitor lê jornal, então estuda.",
-    "Ou o leitor lê jornal, ou estuda.",
-    "O leitor não lê jornal ou estuda.",
-    "O leitor lê jornal ou estuda."
-   ],
-   "ans": "E",
-   "comment": "Comutativa: no \"ou\", a ordem das partes não importa.",
-   "trap": "C é o \"ou… ou\", que exclui as duas juntas.",
-   "n": 60
-  },
-  {
-   "sec": "Propriedades",
-   "nivel": "Fácil",
-   "cmd": "Essa propriedade NÃO vale para o conectivo:",
-   "stem": [
-    "A propriedade comutativa permite trocar a ordem das partes de uma proposição composta sem alterar seu valor lógico."
-   ],
-   "alts": [
-    "<span class=\"m\">∧</span> (e)",
-    "<span class=\"m\">∨</span> (ou)",
-    "<span class=\"m\">⊻</span> (ou… ou)",
-    "<span class=\"m\">→</span> (se… então)",
-    "<span class=\"m\">↔</span> (se e somente se)"
-   ],
-   "ans": "D",
-   "comment": "<span class=\"m\">p → q</span> e <span class=\"m\">q → p</span> têm valores diferentes nas linhas VF e FV.",
-   "trap": "",
-   "n": 61
-  },
-  {
-   "sec": "Propriedades",
-   "nivel": "Fácil",
-   "cmd": "Essa proposição é logicamente equivalente a:",
-   "stem": [
-    "Considere a proposição composta <span class=\"m\">(p ∧ q) ∧ r</span>."
-   ],
-   "alts": [
-    "<span class=\"m\">p ∨ (q ∧ r)</span>",
-    "<span class=\"m\">p ∧ (q ∧ r)</span>",
-    "<span class=\"m\">(p ∨ q) ∧ r</span>",
-    "<span class=\"m\">p ∧ (q ∨ r)</span>",
-    "<span class=\"m\">(p → q) ∧ r</span>"
-   ],
-   "ans": "B",
-   "comment": "Associativa: com o mesmo conectivo (\"e\" com \"e\"), os parênteses podem mudar de lugar.",
-   "trap": "",
-   "n": 62
-  },
-  {
-   "sec": "Propriedades",
-   "nivel": "Fácil",
-   "cmd": "Assinale a alternativa que apresenta uma frase logicamente equivalente a essa:",
-   "stem": [
-    "Considere a frase: \"A sala é ampla e é ampla.\""
-   ],
-   "alts": [
-    "A sala não é ampla.",
-    "A sala é ampla ou não é ampla.",
-    "Nada se pode concluir.",
-    "A sala é ampla.",
-    "A sala é ampla e não é ampla."
-   ],
-   "ans": "D",
-   "comment": "Idempotência: \"p e p\" tem o mesmo valor de p.",
-   "trap": "",
-   "n": 63
-  },
-  {
-   "sec": "Propriedades",
-   "nivel": "Médio",
-   "cmd": "Essa proposição é logicamente equivalente a:",
-   "stem": [
-    "Considere a proposição composta <span class=\"m\">p ∧ (p ∨ q)</span>."
-   ],
-   "alts": [
-    "<span class=\"m\">p</span>",
-    "<span class=\"m\">q</span>",
-    "<span class=\"m\">p ∨ q</span>",
-    "<span class=\"m\">p ∧ q</span>",
-    "<span class=\"m\">¬p</span>"
-   ],
-   "ans": "A",
-   "comment": "Absorção: se p é V, p ∨ q também é V e o \"e\" dá V; se p é F, o \"e\" dá F. O resultado acompanha p.",
-   "trap": "",
-   "tabela": {
-    "vars": [
-     "p",
-     "q"
-    ],
-    "cols": [
-     "p ∨ q",
-     "p ∧ (p ∨ q)"
-    ]
-   },
-   "n": 64
-  },
-  {
-   "sec": "Propriedades",
-   "nivel": "Médio",
-   "cmd": "Essa proposição é logicamente equivalente a:",
-   "stem": [
-    "Considere a proposição composta <span class=\"m\">p ∨ (q ∧ r)</span>."
-   ],
-   "alts": [
-    "<span class=\"m\">(p ∨ q) ∧ r</span>",
-    "<span class=\"m\">(p ∧ q) ∨ (p ∧ r)</span>",
-    "<span class=\"m\">(p ∨ q) ∧ (p ∨ r)</span>",
-    "<span class=\"m\">p ∧ (q ∨ r)</span>",
-    "<span class=\"m\">(p ∨ q) ∨ r</span>"
-   ],
-   "ans": "C",
-   "comment": "Distributiva: o \"ou p\" se distribui pelas duas partes do \"e\".",
-   "trap": "B é a distributiva com os conectivos trocados.",
-   "n": 65
-  },
-  {
-   "sec": "Propriedades",
-   "nivel": "Médio",
-   "cmd": "Assinale a alternativa que apresenta uma frase logicamente equivalente a essa:",
-   "stem": [
-    "Considere a frase: \"O curso é gratuito, ou é gratuito e tem certificado.\""
-   ],
-   "alts": [
-    "O curso tem certificado.",
-    "O curso é gratuito e tem certificado.",
-    "O curso é gratuito ou tem certificado.",
-    "O curso não tem certificado.",
-    "O curso é gratuito."
-   ],
-   "ans": "E",
-   "comment": "É <span class=\"m\">p ∨ (p ∧ q)</span>. Se o curso é gratuito, a frase é V; se não é, as duas partes são F. O valor acompanha p (absorção).",
-   "trap": "O certificado não muda o valor da frase.",
-   "n": 66
-  },
-  {
-   "sec": "Propriedades",
-   "nivel": "Médio",
-   "cmd": "Com base na tabela-verdade, essa proposição é:",
-   "stem": [
-    "Considere a proposição composta <span class=\"m\">p ∨ (q ∨ ¬q)</span>."
-   ],
-   "alts": [
-    "<span class=\"m\">p</span>",
-    "uma tautologia.",
-    "<span class=\"m\">q</span>",
-    "uma contradição.",
-    "<span class=\"m\">p ∨ q</span>"
-   ],
-   "ans": "B",
-   "comment": "<span class=\"m\">q ∨ ¬q</span> é sempre V, e \"p ou V\" é sempre V (identidade).",
-   "trap": "",
-   "tabela": {
-    "vars": [
-     "p",
-     "q"
-    ],
-    "cols": [
-     "q ∨ ¬q",
-     "p ∨ (q ∨ ¬q)"
-    ]
-   },
-   "n": 67
-  },
-  {
-   "sec": "Propriedades",
-   "nivel": "Médio",
-   "cmd": "Com base na tabela-verdade, essa proposição é:",
-   "stem": [
-    "Considere a proposição composta <span class=\"m\">p ∧ (q ∧ ¬q)</span>."
-   ],
-   "alts": [
-    "uma contradição.",
-    "<span class=\"m\">p</span>",
-    "<span class=\"m\">q</span>",
-    "uma tautologia.",
-    "<span class=\"m\">p ∧ q</span>"
-   ],
-   "ans": "A",
-   "comment": "<span class=\"m\">q ∧ ¬q</span> é sempre F, e \"p e F\" é sempre F (identidade).",
-   "trap": "",
-   "tabela": {
-    "vars": [
-     "p",
-     "q"
-    ],
-    "cols": [
-     "q ∧ ¬q",
-     "p ∧ (q ∧ ¬q)"
-    ]
-   },
-   "n": 68
-  },
-  {
-   "sec": "Propriedades",
-   "nivel": "Médio",
-   "cmd": "Assinale a alternativa que apresenta uma proposição logicamente equivalente a essa:",
-   "stem": [
-    "Considere a proposição: \"O leitor estuda, ou lê e faz resumo.\""
-   ],
-   "alts": [
-    "O leitor estuda ou lê, e faz resumo.",
-    "O leitor estuda e lê, ou estuda e faz resumo.",
-    "O leitor estuda, e lê ou faz resumo.",
-    "O leitor estuda ou lê, e estuda ou faz resumo.",
-    "O leitor estuda, lê ou faz resumo."
-   ],
-   "ans": "D",
-   "comment": "Distributiva: <span class=\"m\">p ∨ (q ∧ r) ≡ (p ∨ q) ∧ (p ∨ r)</span>. O \"estuda ou\" vale para as duas partes.",
-   "trap": "B é a distributiva com os conectivos trocados.",
-   "n": 69
-  },
-  {
-   "sec": "Propriedades",
-   "nivel": "Médio",
-   "cmd": "Essa proposição é logicamente equivalente a:",
-   "stem": [
-    "Considere a proposição composta <span class=\"m\">p ∧ (q ∨ p)</span>."
-   ],
-   "alts": [
-    "<span class=\"m\">q</span>",
-    "<span class=\"m\">p</span>",
-    "<span class=\"m\">p ∨ q</span>",
-    "<span class=\"m\">p ∧ q</span>",
-    "<span class=\"m\">q ∨ p</span>"
-   ],
-   "ans": "B",
-   "comment": "Absorção: <span class=\"m\">q ∨ p</span> é o mesmo que <span class=\"m\">p ∨ q</span>, e <span class=\"m\">p ∧ (p ∨ q) ≡ p</span>.",
-   "trap": "",
-   "tabela": {
-    "vars": [
-     "p",
-     "q"
-    ],
-    "cols": [
-     "q ∨ p",
-     "p ∧ (q ∨ p)"
-    ]
-   },
-   "n": 70
-  },
-  {
-   "sec": "Propriedades",
+   "sec": "Tabela-verdade",
    "nivel": "Médio",
    "stem": [
     "Analise os itens a seguir:",
-    "I. <span class=\"m\">p ∨ p</span> é equivalente a <span class=\"m\">p</span>.",
-    "II. <span class=\"m\">p ∧ (p ∨ q)</span> é equivalente a <span class=\"m\">p</span>.",
-    "III. <span class=\"m\">p ∨ (q ∧ r)</span> é equivalente a <span class=\"m\">(p ∨ q) ∧ (p ∨ r)</span>."
+    "I. Duas proposições são equivalentes quando a última coluna de suas tabelas-verdade é igual.",
+    "II. As proposições <span class=\"m\">p ∧ q</span> e <span class=\"m\">q ∧ p</span> são equivalentes.",
+    "III. A proposição <span class=\"m\">p ∧ ¬p</span> é equivalente a <span class=\"m\">p</span>."
    ],
    "cmd": "Está correto o que se afirma:",
    "alts": [
@@ -1545,111 +1084,142 @@ window.AULAS.push({
     "Apenas em II e III.",
     "I, II e III."
    ],
-   "ans": "E",
-   "comment": "O item I é a idempotência. O item II é a absorção: p ∧ (p ∨ q) tem sempre o valor de p. O item III é a distributiva do \"ou\" sobre o \"e\". Os três estão certos.",
-   "trap": "Na distributiva, o p vai para as duas partes.",
-   "n": 71
-  },
-  {
-   "sec": "Propriedades",
-   "nivel": "Difícil",
-   "cmd": "Assinale a alternativa que apresenta uma proposição logicamente equivalente a essa:",
-   "stem": [
-    "Considere a proposição: \"Se a sala está cheia, então a palestra é transmitida e gravada.\""
-   ],
-   "alts": [
-    "Se a sala está cheia, a palestra é transmitida, ou, se a sala está cheia, a palestra é gravada.",
-    "Se a palestra é transmitida e gravada, então a sala está cheia.",
-    "Se a sala não está cheia, então a palestra não é transmitida nem gravada.",
-    "A sala está cheia e a palestra é transmitida e gravada.",
-    "Se a sala está cheia, a palestra é transmitida, e, se a sala está cheia, a palestra é gravada."
-   ],
-   "ans": "E",
-   "comment": "Mesma condição para duas consequências: <span class=\"m\">p → (q ∧ r) ≡ (p → q) ∧ (p → r)</span>.",
-   "trap": "A usa \"ou\" entre os condicionais: bastaria uma das consequências.",
-   "n": 72
-  },
-  {
-   "sec": "Propriedades",
-   "nivel": "Difícil",
-   "cmd": "Assinale a alternativa que apresenta uma proposição logicamente equivalente a essa:",
-   "stem": [
-    "Considere a proposição: \"Se o livro está rasgado, vai ao restauro, e, se está molhado, vai ao restauro.\""
-   ],
-   "alts": [
-    "Se o livro está rasgado e molhado, então vai ao restauro.",
-    "Se o livro vai ao restauro, então está rasgado ou molhado.",
-    "Se o livro está rasgado ou molhado, então vai ao restauro.",
-    "O livro está rasgado ou molhado, e vai ao restauro.",
-    "Se o livro não está rasgado e não está molhado, então não vai ao restauro."
-   ],
    "ans": "C",
-   "comment": "Mesma consequência para duas condições: <span class=\"m\">(p → r) ∧ (q → r) ≡ (p ∨ q) → r</span>. Qualquer uma das condições já leva ao restauro.",
-   "trap": "A exige as duas condições juntas, o que a frase não pede.",
-   "n": 73
+   "comment": "O item I é a própria definição de equivalência. O item II está certo: no \"e\", trocar a ordem não muda nada. O item III está errado: p ∧ ¬p é sempre falsa (contradição), enquanto p pode ser verdadeira.",
+   "trap": "Uma contradição só é equivalente a outra contradição.",
+   "n": 52
   },
   {
-   "sec": "Propriedades",
-   "nivel": "Difícil",
-   "cmd": "Essa proposição é logicamente equivalente a:",
+   "sec": "Tabela-verdade",
+   "nivel": "Médio",
    "stem": [
-    "Considere a proposição composta <span class=\"m\">(p ∨ ¬p) ∧ q</span>."
+    "Considere a proposição composta <span class=\"m\">(p ∧ q) ↔ ¬(¬p ∨ ¬q)</span>, cuja tabela-verdade é montada com as linhas na ordem VV, VF, FV, FF."
+   ],
+   "cmd": "A sequência de valores lógicos da última coluna, de cima para baixo, é:",
+   "alts": [
+    "V – F – F – F",
+    "V – V – V – V",
+    "F – V – V – V",
+    "V – F – F – V",
+    "F – F – F – F"
+   ],
+   "ans": "B",
+   "comment": "Por De Morgan, ¬(¬p ∨ ¬q) é equivalente a p ∧ q. Os dois lados do bicondicional têm sempre o mesmo valor, então a última coluna é V em todas as linhas.",
+   "trap": "A é a coluna de p ∧ q sozinha, não a do bicondicional.",
+   "n": 53
+  },
+  {
+   "sec": "Tabela-verdade",
+   "nivel": "Médio",
+   "stem": [
+    "Considere uma tabela-verdade montada na ordem VV, VF, FV, FF, com as colunas p, q, ¬p, ¬p ∨ q e (¬p ∨ q) ∨ p.",
+    "As colunas p e q já estão preenchidas; as outras três estão em branco."
+   ],
+   "cmd": "Preenchendo corretamente as três colunas em branco, o número de valores lógicos F obtidos é:",
+   "alts": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "ans": "B",
+   "comment": "¬p: F, F, V, V (2 F). ¬p ∨ q: V, F, V, V (1 F). (¬p ∨ q) ∨ p: V, V, V, V (nenhum F). Total: 3.",
+   "trap": "Na última coluna, quando ¬p ∨ q é F (linha VF), p é V e salva o \"ou\".",
+   "n": 54
+  },
+  {
+   "sec": "Tabela-verdade",
+   "nivel": "Difícil",
+   "cmd": "Montando a tabela-verdade, conclui-se que essa proposição é logicamente equivalente a:",
+   "stem": [
+    "Considere a proposição composta <span class=\"m\">(p ∧ q) ∨ (p ∧ ¬q)</span>."
    ],
    "alts": [
     "<span class=\"m\">q</span>",
-    "<span class=\"m\">p</span>",
     "<span class=\"m\">p ∧ q</span>",
-    "uma tautologia.",
-    "uma contradição."
+    "<span class=\"m\">p ∨ q</span>",
+    "<span class=\"m\">p</span>",
+    "<span class=\"m\">¬q</span>"
    ],
-   "ans": "A",
-   "comment": "<span class=\"m\">p ∨ ¬p</span> é sempre V. \"Sempre V e q\" tem o valor de q (identidade).",
-   "trap": "D esquece que o \"e\" ainda depende de q.",
+   "ans": "D",
+   "comment": "Linha a linha: VV dá V (p ∧ q é V); VF dá V (p ∧ ¬q é V); FV e FF dão F (p é F nas duas partes). A coluna é V, V, F, F, igual à de p.",
+   "trap": "O valor de q não importa: quando p é V, uma das duas partes sempre é V.",
    "tabela": {
     "vars": [
      "p",
      "q"
     ],
     "cols": [
-     "p ∨ ¬p",
-     "(p ∨ ¬p) ∧ q"
+     "p ∧ ¬q",
+     "¬(p ∧ ¬q)"
     ]
    },
-   "n": 74
+   "n": 55
   },
   {
-   "sec": "Propriedades",
+   "sec": "Tabela-verdade",
    "nivel": "Difícil",
-   "cmd": "Assinale a alternativa que apresenta uma equivalência CORRETA:",
+   "cmd": "Assinale a alternativa que apresenta uma equivalência INCORRETA:",
    "stem": [],
    "alts": [
+    "<span class=\"m\">p ∧ q ≡ q ∧ p</span>",
     "<span class=\"m\">p → q ≡ q → p</span>",
-    "<span class=\"m\">p ∨ (q ∧ r) ≡ (p ∨ q) ∧ r</span>",
-    "<span class=\"m\">(p → q) → r ≡ p → (q → r)</span>",
-    "<span class=\"m\">p ∧ (q ∨ r) ≡ (p ∧ q) ∨ (p ∧ r)</span>",
-    "<span class=\"m\">p ∨ (p ∧ q) ≡ q</span>"
-   ],
-   "ans": "D",
-   "comment": "Só a distributiva está correta. As demais erram: trocam a ordem do condicional, distribuem só pela metade, mudam os parênteses do condicional (o que não é permitido) ou erram a absorção (o resultado seria p).",
-   "trap": "A associativa só vale com \"e\" ou com \"ou\", não com \"se… então\".",
-   "n": 75
-  },
-  {
-   "sec": "Propriedades",
-   "nivel": "Difícil",
-   "cmd": "Simplificando essa proposição, obtém-se:",
-   "stem": [
-    "Considere a proposição composta <span class=\"m\">¬(¬p ∨ ¬q) ∨ p</span>."
-   ],
-   "alts": [
-    "<span class=\"m\">q</span>",
-    "<span class=\"m\">p</span>",
-    "<span class=\"m\">p ∧ q</span>",
-    "<span class=\"m\">p ∨ q</span>",
-    "<span class=\"m\">¬p</span>"
+    "<span class=\"m\">¬¬(p ∨ q) ≡ q ∨ p</span>",
+    "<span class=\"m\">p ↔ q ≡ q ↔ p</span>",
+    "<span class=\"m\">p → ¬p ≡ ¬p</span>"
    ],
    "ans": "B",
-   "comment": "De Morgan: <span class=\"m\">¬(¬p ∨ ¬q) ≡ p ∧ q</span>. Depois, absorção: <span class=\"m\">(p ∧ q) ∨ p ≡ p</span>.",
+   "comment": "No condicional, trocar a ordem muda o valor (linhas VF e FV). As demais estão corretas: A e D só trocam a ordem; em C, duas negações se cancelam e o \"ou\" aceita a troca; em E, a tabela de p → ¬p dá F, V, igual à de ¬p.",
+   "trap": "Para conferir E, monte a tabela: com p V, V → F = F; com p F, F → V = V.",
+   "n": 56
+  },
+  {
+   "sec": "Tabela-verdade",
+   "nivel": "Difícil",
+   "cmd": "Com base na tabela-verdade, essa proposição é:",
+   "stem": [
+    "Considere a proposição composta <span class=\"m\">(p ∧ q) ↔ (q ∧ p)</span>."
+   ],
+   "alts": [
+    "uma contradição.",
+    "uma contingência, falsa só na linha VF.",
+    "uma contingência, verdadeira só na linha VV.",
+    "uma contingência, falsa só na linha FF.",
+    "uma tautologia."
+   ],
+   "ans": "E",
+   "comment": "p ∧ q e q ∧ p são equivalentes (trocar a ordem do \"e\" não muda nada), então têm sempre o mesmo valor. O bicondicional entre elas é V em todas as linhas.",
+   "trap": "Bicondicional entre equivalentes é tautologia; entre uma proposição e sua negação, contradição.",
+   "tabela": {
+    "vars": [
+     "p",
+     "q"
+    ],
+    "cols": [
+     "p → q",
+     "¬q → ¬p",
+     "(p → q) ↔ (¬q → ¬p)"
+    ]
+   },
+   "n": 57
+  },
+  {
+   "sec": "Tabela-verdade",
+   "nivel": "Difícil",
+   "cmd": "Montando a tabela-verdade, conclui-se que essa proposição é logicamente equivalente a:",
+   "stem": [
+    "Considere a proposição composta <span class=\"m\">(p ∨ q) ∧ ¬(p ∧ q)</span>."
+   ],
+   "alts": [
+    "<span class=\"m\">p ∨ q</span>",
+    "<span class=\"m\">p ∧ q</span>",
+    "<span class=\"m\">p ⊻ q</span>",
+    "<span class=\"m\">p ↔ q</span>",
+    "<span class=\"m\">¬p ∨ ¬q</span>"
+   ],
+   "ans": "C",
+   "comment": "É V quando pelo menos uma é V, mas não as duas: exatamente uma verdadeira, que é o \"ou… ou\".",
    "trap": "",
    "tabela": {
     "vars": [
@@ -1657,12 +1227,83 @@ window.AULAS.push({
      "q"
     ],
     "cols": [
-     "¬p ∨ ¬q",
-     "¬(¬p ∨ ¬q)",
-     "¬(¬p ∨ ¬q) ∨ p"
+     "p ∨ q",
+     "p ∧ q",
+     "¬(p ∧ q)",
+     "(p ∨ q) ∧ ¬(p ∧ q)"
     ]
    },
-   "n": 76
+   "n": 58
+  },
+  {
+   "sec": "Tabela-verdade",
+   "nivel": "Difícil",
+   "cmd": "Com base na tabela-verdade, essa proposição é:",
+   "stem": [
+    "Considere a proposição composta <span class=\"m\">p ↔ ¬p</span>."
+   ],
+   "alts": [
+    "uma contradição.",
+    "uma tautologia.",
+    "uma contingência, verdadeira só quando p é V.",
+    "uma contingência, verdadeira só quando p é F.",
+    "equivalente a <span class=\"m\">p</span>."
+   ],
+   "ans": "A",
+   "comment": "p e ¬p nunca têm o mesmo valor, então o bicondicional é F nas duas linhas.",
+   "trap": "Bicondicional entre uma proposição e sua negação é sempre contradição.",
+   "tabela": {
+    "vars": [
+     "p"
+    ],
+    "cols": [
+     "¬p",
+     "p ↔ ¬p"
+    ]
+   },
+   "n": 59
+  },
+  {
+   "sec": "Tabela-verdade",
+   "nivel": "Difícil",
+   "stem": [
+    "Considere uma tabela-verdade montada na ordem VV, VF, FV, FF, com as colunas p, q, p ∧ q, ¬(p ∧ q) e p → ¬q.",
+    "As colunas p e q já estão preenchidas; as outras três têm 12 lacunas."
+   ],
+   "cmd": "Das 12 lacunas, a porcentagem que será preenchida com o valor lógico F é de, aproximadamente:",
+   "alts": [
+    "25,0%",
+    "33,3%",
+    "41,7%",
+    "50,0%",
+    "58,3%"
+   ],
+   "ans": "C",
+   "comment": "p ∧ q: V, F, F, F (3 F). ¬(p ∧ q): F, V, V, V (1 F). p → ¬q: F, V, V, V (1 F). São 5 F em 12 lacunas: 5 ÷ 12 ≈ 41,7%.",
+   "trap": "p → ¬q é equivalente a ¬(p ∧ q): as duas últimas colunas são iguais.",
+   "n": 60
+  },
+  {
+   "sec": "Tabela-verdade",
+   "nivel": "Difícil",
+   "stem": [
+    "Analise os itens a seguir:",
+    "I. A proposição <span class=\"m\">(p → q) ↔ (¬q → ¬p)</span> é uma tautologia.",
+    "II. A proposição <span class=\"m\">p ∧ ¬p</span> é uma contingência.",
+    "III. Se duas proposições são equivalentes, o bicondicional entre elas é uma tautologia."
+   ],
+   "cmd": "Está correto o que se afirma:",
+   "alts": [
+    "Apenas em I.",
+    "Apenas em II.",
+    "Apenas em I e III.",
+    "Apenas em II e III.",
+    "I, II e III."
+   ],
+   "ans": "C",
+   "comment": "I está certo: os dois lados são equivalentes (contrapositiva), então o bicondicional é sempre V. II está errado: p ∧ ¬p é F em todas as linhas (contradição). III está certo: lados com o mesmo valor em todas as linhas dão V no ↔.",
+   "trap": "Contingência é a que tem V e F; p ∧ ¬p só tem F.",
+   "n": 61
   },
   {
    "sec": "Valores lógicos",
@@ -1690,7 +1331,7 @@ window.AULAS.push({
      "p ∨ q"
     ]
    },
-   "n": 77
+   "n": 62
   },
   {
    "sec": "Valores lógicos",
@@ -1710,7 +1351,7 @@ window.AULAS.push({
    "ans": "A",
    "comment": "O \"e\" verdadeiro garante as duas partes verdadeiras. Então \"a sala não está aberta\" é F; as outras são V.",
    "trap": "",
-   "n": 78
+   "n": 63
   },
   {
    "sec": "Valores lógicos",
@@ -1729,7 +1370,7 @@ window.AULAS.push({
    "ans": "C",
    "comment": "<span class=\"m\">p ∨ q</span> = V ∨ F = V, então a negação é F. <span class=\"m\">p → q</span> = V → F = F, então a negação é V.",
    "trap": "",
-   "n": 79
+   "n": 64
   },
   {
    "sec": "Valores lógicos",
@@ -1749,7 +1390,7 @@ window.AULAS.push({
    "ans": "E",
    "comment": "Condicional verdadeiro com a primeira parte V obriga a segunda parte a ser V.",
    "trap": "",
-   "n": 80
+   "n": 65
   },
   {
    "sec": "Valores lógicos",
@@ -1777,7 +1418,7 @@ window.AULAS.push({
      "p ∧ q"
     ]
    },
-   "n": 81
+   "n": 66
   },
   {
    "sec": "Valores lógicos",
@@ -1797,7 +1438,7 @@ window.AULAS.push({
    "ans": "B",
    "comment": "Condicional falso só tem um caso: primeira parte V e segunda F.",
    "trap": "",
-   "n": 82
+   "n": 67
   },
   {
    "sec": "Valores lógicos",
@@ -1817,7 +1458,7 @@ window.AULAS.push({
    "ans": "D",
    "comment": "O \"ou\" verdadeiro precisa de pelo menos uma parte V. Como \"está emprestado\" é F, \"está no restauro\" tem que ser V.",
    "trap": "",
-   "n": 83
+   "n": 68
   },
   {
    "sec": "Valores lógicos",
@@ -1836,7 +1477,7 @@ window.AULAS.push({
    "ans": "A",
    "comment": "<span class=\"m\">¬r</span> é F e q é F, então <span class=\"m\">q ∨ ¬r</span> é F e a negação é V. As outras dão F.",
    "trap": "",
-   "n": 84
+   "n": 69
   },
   {
    "sec": "Valores lógicos",
@@ -1856,7 +1497,7 @@ window.AULAS.push({
    "ans": "C",
    "comment": "Se a negação é V, a proposição original é F. Condicional falso: primeira parte V e segunda F.",
    "trap": "Leia com atenção: o dado é sobre a negação, não sobre a frase.",
-   "n": 85
+   "n": 70
   },
   {
    "sec": "Valores lógicos",
@@ -1878,7 +1519,7 @@ window.AULAS.push({
    "ans": "A",
    "comment": "Porta de entrada: II (Carla não viaja). Em I, a segunda parte é F, então Bruno não estuda. Em III, como Bruno não estuda, Dani trabalha.",
    "trap": "",
-   "n": 86
+   "n": 71
   },
   {
    "sec": "Valores lógicos",
@@ -1897,7 +1538,7 @@ window.AULAS.push({
    "ans": "B",
    "comment": "<span class=\"m\">q → r</span> é V → F, ou seja, F. As outras são verdadeiras: V ∧ V; V ∨ F; F → F; ¬(F ∨ F).",
    "trap": "Em <span class=\"m\">p → r</span> a primeira parte é F, então o condicional é V.",
-   "n": 87
+   "n": 72
   },
   {
    "sec": "Valores lógicos",
@@ -1919,7 +1560,7 @@ window.AULAS.push({
    "ans": "A",
    "comment": "Porta de entrada: II (a turma não é pequena). Em I, então o curso é on-line. Em III, com a primeira parte V, há gravação.",
    "trap": "",
-   "n": 88
+   "n": 73
   },
   {
    "sec": "Valores lógicos",
@@ -1939,7 +1580,28 @@ window.AULAS.push({
    "ans": "D",
    "comment": "Bicondicional verdadeiro: as duas partes têm o mesmo valor. \"Há monitor\" é F, então \"a sala de estudos abre\" também é F.",
    "trap": "Com \"se… então\" não daria para concluir; com \"se e somente se\", dá.",
-   "n": 89
+   "n": 74
+  },
+  {
+   "sec": "Valores lógicos",
+   "nivel": "Médio",
+   "stem": [
+    "Considere verdadeiras as proposições a seguir:",
+    "I. Se a sala de leitura abre, então há monitor.",
+    "II. Se há monitor, então o café funciona."
+   ],
+   "cmd": "Com base nessas proposições, é obrigatoriamente verdadeira a proposição:",
+   "alts": [
+    "Se o café não funciona, então a sala de leitura não abre.",
+    "Se há monitor, então a sala de leitura abre.",
+    "Se a sala de leitura não abre, então o café não funciona.",
+    "Se o café funciona, então há monitor.",
+    "Se não há monitor, então o café não funciona."
+   ],
+   "ans": "A",
+   "comment": "Encadeando I e II: se a sala abre, o café funciona. A contrapositiva disso é a alternativa A: se o café não funciona, a sala não abre. B e D são recíprocas; C e E são inversas.",
+   "trap": "Recíproca e inversa nunca são garantidas.",
+   "n": 75
   },
   {
    "sec": "Valores lógicos",
@@ -1962,7 +1624,7 @@ window.AULAS.push({
    "ans": "B",
    "comment": "Comece por III: a sala não funciona. Em II, então não há monitor. Em I, então a biblioteca não abre. Em IV, então o evento é on-line.",
    "trap": "O caminho volta de trás para a frente pelos condicionais: segunda parte F, primeira parte F.",
-   "n": 90
+   "n": 76
   },
   {
    "sec": "Valores lógicos",
@@ -1984,7 +1646,7 @@ window.AULAS.push({
    "ans": "A",
    "comment": "Não há porta de entrada: teste uma hipótese. Se Ana vai, por I Beto vai e por II Ana não vai: contradição. Então Ana não vai, e por III Beto vai. Conferindo: I (F → V) e II (V → V) ficam verdadeiras.",
    "trap": "Hipótese que leva a contradição é descartada; fica o outro valor.",
-   "n": 91
+   "n": 77
   },
   {
    "sec": "Valores lógicos",
@@ -2003,7 +1665,7 @@ window.AULAS.push({
    "ans": "C",
    "comment": "Condicional falso: p é V e q é F. Com q F, o \"ou\" verdadeiro obriga r a ser V. Então <span class=\"m\">p ∧ r</span> é V.",
    "trap": "",
-   "n": 92
+   "n": 78
   },
   {
    "sec": "Valores lógicos",
@@ -2023,7 +1685,7 @@ window.AULAS.push({
    "ans": "A",
    "comment": "Condicional falso: a primeira parte é V (o acervo foi digitalizado) e a segunda é F. Um \"ou\" falso tem as duas partes F: o site não está no ar e o catálogo não foi atualizado.",
    "trap": "",
-   "n": 93
+   "n": 79
   },
   {
    "sec": "Valores lógicos",
@@ -2042,7 +1704,7 @@ window.AULAS.push({
    "ans": "D",
    "comment": "r F e <span class=\"m\">q → r</span> V obrigam q a ser F. Com q F, <span class=\"m\">p → q</span> V obriga p a ser F. Então <span class=\"m\">¬p ∧ ¬q</span> é V.",
    "trap": "E tem a primeira parte V (<span class=\"m\">¬r</span>) e a segunda F (p): é falsa.",
-   "n": 94
+   "n": 80
   },
   {
    "sec": "Valores lógicos",
@@ -2064,7 +1726,7 @@ window.AULAS.push({
    "ans": "B",
    "comment": "I: V ∧ V = V, certo. II: F → F = V, então o item está errado. III: p ∨ q é V e ¬r é V; V ↔ V = V, certo.",
    "trap": "Condicional com a primeira parte falsa é sempre verdadeiro.",
-   "n": 95
+   "n": 81
   }
  ]
 });
