@@ -71,6 +71,12 @@
   .card.green { border-left-color: var(--green); } .card.green b { color: var(--green); }
   .card.purple { border-left-color: var(--purple); } .card.purple b { color: var(--purple); }
   .help { color: var(--gray); font-size: 14px; }
+  .card.red { border-left-color: var(--red); } .card.red b { color: var(--red); }
+  .passos { margin: 4px 0 0; padding-left: 1.3em; }
+  .passos li { margin: 3px 0; }
+  .passos .m { font-size: 1.15em; }
+  .passos small { color: var(--gray); }
+  .card.largo { grid-column: 1 / -1; }
   footer { background: var(--navy); color: #fff; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; padding: 12px 20px; text-align: center; margin-top: 30px; }
 
   /* Tela cheia / projetor: esconde o que não é a tabela */
@@ -96,6 +102,7 @@
       <span class="lbl">Fórmula</span>
       <input id="formula" class="formula" type="text" autocomplete="off" spellcheck="false" aria-label="Fórmula" placeholder="Ex.: (p ∨ q) → ¬p">
       <button id="montar" class="pri" type="button">Montar</button>
+      <button id="negar" type="button" title="Acrescenta a negação simplificada como coluna e mostra as regras usadas">Gerar negação</button>
     </div>
     <div class="row kbd" style="margin-top:8px" id="teclado"></div>
     <div class="erro" id="erro" role="alert"></div>
@@ -150,7 +157,7 @@
 </main>
 <footer>Raciocínio Lógico | Foco em concursos</footer>
 
-<script src="logica.js?v=5"></script>
-<script src="tabela.js?v=1"></script>
+<script src="logica.js?v=6"></script>
+<script src="tabela.js?v=2"></script>
 </body>
 </html>

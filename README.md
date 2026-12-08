@@ -19,6 +19,7 @@ A página `tabela.html` serve para demonstrar tabelas-verdade em sala:
 - Você digita a fórmula (ou usa o teclado na tela), e as colunas aparecem de dentro para fora.
 - Os valores podem ser revelados por célula ou por coluna, com o botão ou com as teclas espaço e setas. Passadores de slide (PageDown/PageUp) também funcionam.
 - As colunas podem ser escondidas e reordenadas, e dá para acrescentar outras fórmulas para comparar (equivalência e negação aparecem sozinhas).
+- "Gerar negação" monta a negação simplificada (De Morgan, negação do condicional, do bicondicional e do "ou… ou", dupla negação), mostra cada regra aplicada e acrescenta a negação como coluna.
 - O modo quadro deixa a turma preencher V e F à mão e depois conferir.
 - O modo projetor mostra só a tabela, em tela cheia, e a letra pode ser aumentada.
 - "Copiar link" gera um endereço que já abre a fórmula, para preparar cada exemplo antes da aula.

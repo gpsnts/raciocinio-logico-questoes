@@ -39,6 +39,7 @@ const est = {
   marcadas: new Set(),           // linhas destacadas
   modo: 'aula', grao: 'celula', ocultarVars: false,
   fs: TAM.inicial,
+  neg: null,                     // negação gerada: {texto, passos}
 };
 
 // ---------- MONTAGEM ----------
@@ -57,6 +58,7 @@ function montar(formula, extras = est.extras) {
   });
   const unicas = []; const ids = new Set();
   cols.forEach(c => { if (!ids.has(c.id)) { ids.add(c.id); c.visivel = antes.has(c.id) ? antes.get(c.id) : true; unicas.push(c); } });
+  if (est.neg && L.normalizar(formula) !== L.normalizar(est.formula)) est.neg = null;
   est.formula = formula; est.extras = extras; est.colunas = unicas; est.vars = vars; est.linhas = L.linhas(vars);
   est.final = 'p:' + L.texto(arv);
   zerar();
@@ -165,6 +167,10 @@ function desenharInfo() {
     else if (op === vb) rel.push(`<span class="m">${comp[b].rotulo}</span> é a negação de <span class="m">${comp[a].rotulo}</span>`);
   }
   if (est.extras.length || rel.length) cards.push(`<div class="card purple"><b>Comparação</b>${rel.length ? rel.join('<br>') : 'Revele as colunas para comparar.'}</div>`);
+  if (est.neg) {
+    const lis = est.neg.passos.map((s, i) => `<li><span class="m">${L.texto(s.no)}</span><br><small>${s.regra}</small></li>`).join('');
+    cards.push(`<div class="card red largo"><b>Negação passo a passo</b><ol class="passos">${lis}</ol><button type="button" id="usarNeg" style="margin-top:6px">Usar a negação como fórmula principal</button></div>`);
+  }
   if (est.modo === 'quadro') {
     const alvo = visiveis().filter(escondivel), total = alvo.length * est.linhas.length;
     const feitas = Object.keys(est.quadro).filter(k => alvo.some(c => k.startsWith(c.id + '|'))).length;
@@ -176,16 +182,17 @@ function desenharInfo() {
     cards.push(`<div class="card green"><b>Quadro</b>${txt}</div>`);
   }
   $('info').innerHTML = cards.join('');
+  if ($('usarNeg')) $('usarNeg').onclick = () => { const f = est.neg.texto; est.neg = null; $('formula').value = f; est.colunas = []; tentar(() => montar(f, [])); };
 }
 
 // ---------- LINK ----------
 function salvarLink() {
-  const h = '#f=' + encodeURIComponent(est.formula) + (est.extras.length ? '&x=' + est.extras.map(encodeURIComponent).join(';') : '');
+  const h = '#f=' + encodeURIComponent(est.formula) + (est.extras.length ? '&x=' + est.extras.map(encodeURIComponent).join(';') : '') + (est.neg ? '&n=1' : '');
   try { history.replaceState(null, '', h); } catch (e) {}
 }
 function lerLink() {
   const p = new URLSearchParams(location.hash.slice(1));
-  return { f: p.get('f'), x: p.get('x') ? p.get('x').split(';').map(decodeURIComponent).filter(Boolean) : [] };
+  return { f: p.get('f'), x: p.get('x') ? p.get('x').split(';').map(decodeURIComponent).filter(Boolean) : [], n: p.get('n') === '1' };
 }
 
 // ---------- EVENTOS ----------
@@ -193,6 +200,15 @@ function tentar(fn) { try { fn(); } catch (e) { $('erro').textContent = e.messag
 // Fórmula nova começa sem as colunas de comparação da anterior.
 $('montar').onclick = () => tentar(() => { const f = $('formula').value; montar(f, L.normalizar(f) === L.normalizar(est.formula) ? est.extras : []); });
 $('formula').addEventListener('keydown', e => { if (e.key === 'Enter') $('montar').click(); });
+function gerarNegacao() {
+  const f = $('formula').value;
+  if (L.normalizar(f) !== L.normalizar(est.formula)) montar(f, []);
+  const n = L.negacao(L.arvore(est.formula)), t = L.texto(n.no);
+  est.neg = { texto: t, passos: n.passos };
+  const ja = est.extras.some(x => L.texto(L.arvore(x)) === t) || L.texto(L.arvore(est.formula)) === t;
+  montar(est.formula, ja ? est.extras : [...est.extras, t]);
+}
+$('negar').onclick = () => tentar(gerarNegacao);
 $('addExtra').onclick = () => tentar(() => {
   const x = $('extra').value.trim(); if (!x) return;
   L.arvore(x); montar(est.formula, [...est.extras, x]); $('extra').value = '';
@@ -269,8 +285,8 @@ document.addEventListener('keydown', e => {
 
 // Link colado com a página já aberta também atualiza a tabela.
 window.addEventListener('hashchange', () => {
-  const l = lerLink(); if (!l.f || (l.f === est.formula && l.x.join(';') === est.extras.join(';'))) return;
-  $('formula').value = l.f; est.colunas = []; tentar(() => montar(l.f, l.x));
+  const l = lerLink(); if (!l.f || (l.f === est.formula && l.x.join(';') === est.extras.join(';') && l.n === !!est.neg)) return;
+  $('formula').value = l.f; est.colunas = []; est.neg = null; tentar(() => { montar(l.f, l.x); if (l.n) gerarNegacao(); });
 });
 
 // ---------- INÍCIO ----------
@@ -278,5 +294,5 @@ try { const f = +localStorage.getItem('tv-fs'); if (f >= TAM.min && f <= TAM.max
 (() => {
   const l = lerLink(), f = l.f || FORMULA_INICIAL;
   $('formula').value = f;
-  tentar(() => montar(f, l.x));
+  tentar(() => { montar(f, l.x); if (l.n) gerarNegacao(); });
 })();

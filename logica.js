@@ -79,6 +79,40 @@
     return out;
   }
 
+  // Negação simplificada, passo a passo, com as regras da Aula 2.
+  // Cada passo empurra uma negação para dentro (a mais externa e mais à esquerda).
+  const REGRAS = {
+    '¬': 'Dupla negação: ¬¬a = a',
+    '∧': 'De Morgan: ¬(a ∧ b) = ¬a ∨ ¬b',
+    '∨': 'De Morgan: ¬(a ∨ b) = ¬a ∧ ¬b',
+    '→': 'Negação do "se… então": ¬(a → b) = a ∧ ¬b',
+    '↔': 'Negação do "se e somente se": ¬(a ↔ b) = a ⊻ b',
+    '⊻': 'Negação do "ou… ou": ¬(a ⊻ b) = a ↔ b',
+  };
+  const nao = a => ({ tipo: '¬', a });
+  function umPasso(no) {
+    // Devolve {no, regra} com uma negação empurrada para dentro, ou null se não houver o que fazer.
+    if (no.tipo === 'var') return null;
+    if (no.tipo === '¬' && no.a.tipo !== 'var') {
+      const x = no.a, r = REGRAS[x.tipo];
+      if (x.tipo === '¬') return { no: x.a, regra: r };
+      if (x.tipo === '∧') return { no: { tipo: '∨', a: nao(x.a), b: nao(x.b) }, regra: r };
+      if (x.tipo === '∨') return { no: { tipo: '∧', a: nao(x.a), b: nao(x.b) }, regra: r };
+      if (x.tipo === '→') return { no: { tipo: '∧', a: x.a, b: nao(x.b) }, regra: r };
+      if (x.tipo === '↔') return { no: { tipo: '⊻', a: x.a, b: x.b }, regra: r };
+      if (x.tipo === '⊻') return { no: { tipo: '↔', a: x.a, b: x.b }, regra: r };
+    }
+    if (no.tipo === '¬') return null;
+    const ea = umPasso(no.a); if (ea) return { no: Object.assign({}, no, { a: ea.no }), regra: ea.regra };
+    const eb = no.b && umPasso(no.b); if (eb) return { no: Object.assign({}, no, { b: eb.no }), regra: eb.regra };
+    return null;
+  }
+  function negacao(no) {
+    let atual = nao(no); const passos = [{ no: atual, regra: 'Negar a fórmula inteira' }];
+    for (let k = 0; k < 50; k++) { const s = umPasso(atual); if (!s) break; atual = s.no; passos.push(s); }
+    return { no: atual, passos };
+  }
+
   // Compatível com a versão anterior: parse(src) devolve uma função de valoração.
   function parse(src) { const a = arvore(src); return v => avaliar(a, v); }
 
@@ -91,6 +125,6 @@
     return rows;
   }
 
-  const api = { parse, linhas, arvore, avaliar, texto, variaveis, partes, normalizar, OPS, NIVEL };
+  const api = { parse, linhas, arvore, avaliar, texto, variaveis, partes, normalizar, negacao, OPS, NIVEL };
   if (typeof module !== 'undefined') module.exports = api; else root.Logica = api;
 })(this);
