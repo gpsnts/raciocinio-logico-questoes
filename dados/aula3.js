@@ -84,20 +84,20 @@ window.AULAS.push({
   {
    "sec": "Quantificadores",
    "nivel": "Fácil",
-   "cmd": "Esse símbolo significa:",
+   "cmd": "Assinale a alternativa que expressa essa mesma afirmação com outro quantificador:",
    "stem": [
-    "Na linguagem simbólica da lógica, usa-se o símbolo <span class=\"m\">∃</span>."
+    "Considere a afirmação: \"Pelo menos um leitor reservou a sala.\""
    ],
    "alts": [
-    "para todo.",
-    "existe.",
-    "não existe.",
-    "se e somente se.",
-    "implica."
+    "Todo leitor reservou a sala.",
+    "Algum leitor reservou a sala.",
+    "Nenhum leitor reservou a sala.",
+    "Exatamente um leitor reservou a sala.",
+    "Cada leitor reservou a sala."
    ],
    "ans": "B",
-   "comment": "<span class=\"m\">∃</span> é o existencial (\"existe\", \"algum\"). <span class=\"m\">∀</span> é \"para todo\" e <span class=\"m\">∄</span> é \"não existe\".",
-   "trap": "",
+   "comment": "\"Pelo menos um\" e \"algum\" são o mesmo quantificador existencial. \"Exatamente um\" diz mais: exclui o caso de dois ou mais leitores.",
+   "trap": "Na lógica, \"algum\" não quer dizer \"só um\".",
    "n": 5
   },
   {
@@ -156,7 +156,7 @@ window.AULAS.push({
     "5"
    ],
    "ans": "C",
-   "comment": "I, III e V são proposições: as duas primeiras têm quantificador e a última é universal. II depende de x e IV depende de quem é \"ele\".",
+   "comment": "I, III e V são proposições: as três têm quantificador (\"existe\", \"algum\" e \"todo\"). II depende de x e IV depende de quem é \"ele\".",
    "trap": "",
    "n": 8
   },
@@ -219,39 +219,39 @@ window.AULAS.push({
   {
    "sec": "Quantificadores",
    "nivel": "Médio",
-   "cmd": "Essa expressão pode ser lida corretamente como:",
+   "cmd": "Sobre essa afirmação, é correto dizer que ela é:",
    "stem": [
-    "Considere a expressão <span class=\"m\">∀x, x² ≥ 0</span>, em que x é um número real."
+    "Considere o conjunto dos números naturais (0, 1, 2, 3, …) e a afirmação: \"Existe um número natural x tal que x + 5 = 2.\""
    ],
    "alts": [
-    "Para todo x, x² ≥ 0.",
-    "Existe x tal que x² ≥ 0.",
-    "Não existe x tal que x² ≥ 0.",
-    "Existe um único x tal que x² ≥ 0.",
-    "Se x ≥ 0, então x² ≥ 0."
+    "falsa, pois nenhum número natural somado a 5 resulta em 2.",
+    "verdadeira, pois x = −3 resolve a equação.",
+    "uma sentença aberta, pois tem a variável x.",
+    "verdadeira, pois basta existir um número qualquer.",
+    "falsa, pois a equação tem mais de uma solução."
    ],
    "ans": "A",
-   "comment": "<span class=\"m\">∀</span> é \"para todo\" (qualquer que seja).",
-   "trap": "",
+   "comment": "O \"existe\" é V quando pelo menos um valor serve. O único número que resolve x + 5 = 2 é −3, que não é natural. Então nenhum natural serve, e a afirmação é falsa. Não é sentença aberta: o \"existe\" fecha a frase.",
+   "trap": "Confira sempre o conjunto: −3 não é número natural.",
    "n": 12
   },
   {
    "sec": "Quantificadores",
    "nivel": "Médio",
-   "cmd": "Nessa afirmação, o quantificador e a qualidade são, respectivamente:",
+   "cmd": "Assinale a alternativa que apresenta uma situação que, sozinha, já torna essa afirmação falsa:",
    "stem": [
-    "Considere a afirmação: \"Existe pelo menos uma sala de leitura aberta à noite.\""
+    "Considere a afirmação: \"Toda sala de leitura fica aberta à noite.\""
    ],
    "alts": [
-    "universal e afirmativa.",
-    "existencial e negativa.",
-    "universal e negativa.",
-    "existencial e afirmativa.",
-    "não há quantificador."
+    "Uma sala de leitura fica aberta à noite.",
+    "Duas salas de leitura ficam abertas à noite.",
+    "A biblioteca tem três salas de leitura.",
+    "Uma sala de leitura fica fechada à noite.",
+    "Todas as salas de leitura ficam abertas à noite."
    ],
    "ans": "D",
-   "comment": "\"Existe pelo menos uma\" é existencial, e a frase afirma (não tem \"não\").",
-   "trap": "",
+   "comment": "Para derrubar um \"todo\", basta um contraexemplo: uma única sala fechada à noite já torna a afirmação falsa.",
+   "trap": "Exemplos que concordam com o \"todo\" (A, B e E) não o derrubam.",
    "n": 13
   },
   {
@@ -284,11 +284,11 @@ window.AULAS.push({
     "Considere o conjunto dos números inteiros."
    ],
    "alts": [
-    "<span class=\"m\">∀x</span>, x² > 0",
-    "<span class=\"m\">∀x</span>, x + 0 = x",
-    "<span class=\"m\">∃x</span>: x² = 2",
-    "<span class=\"m\">∃x</span>: x + 1 = x",
-    "<span class=\"m\">∀x</span>, 2x > x"
+    "Para todo x, x² > 0.",
+    "Para todo x, x + 0 = x.",
+    "Existe x tal que x² = 2.",
+    "Existe x tal que x + 1 = x.",
+    "Para todo x, 2x > x."
    ],
    "ans": "B",
    "comment": "Somar zero não muda nenhum número. As outras falham: x² > 0 em x = 0; x² = 2 e x + 1 = x não têm solução inteira; 2x > x falha para negativos (2 · (−1) < −1).",
@@ -319,7 +319,7 @@ window.AULAS.push({
    "nivel": "Difícil",
    "cmd": "Sobre essa proposição, é correto afirmar que ela é:",
    "stem": [
-    "Considere a proposição \"<span class=\"m\">∃!x</span> natural tal que x + 3 = 5\"."
+    "Considere a proposição: \"Existe um único número natural x tal que x + 3 = 5.\""
    ],
    "alts": [
     "falsa, pois existem vários valores.",
@@ -329,7 +329,7 @@ window.AULAS.push({
     "verdadeira, pois todo x serve."
    ],
    "ans": "C",
-   "comment": "<span class=\"m\">∃!</span> é \"existe um único\". A equação tem exatamente uma solução natural: x = 2.",
+   "comment": "\"Existe um único\" exige exatamente uma solução natural, e há: x = 2.",
    "trap": "",
    "n": 17
   },
@@ -339,10 +339,10 @@ window.AULAS.push({
    "cmd": "O número de proposições verdadeiras é:",
    "stem": [
     "Considere o conjunto dos números naturais e analise as proposições a seguir:",
-    "I. <span class=\"m\">∃x</span>: x + 2 = 2",
-    "II. <span class=\"m\">∀x</span>, x + 2 > x",
-    "III. <span class=\"m\">∃x</span>: 2x = 7",
-    "IV. <span class=\"m\">∀x</span>, x² ≥ x"
+    "I. Existe x tal que x + 2 = 2.",
+    "II. Para todo x, x + 2 > x.",
+    "III. Existe x tal que 2x = 7.",
+    "IV. Para todo x, x² ≥ x."
    ],
    "alts": [
     "1",
@@ -362,14 +362,14 @@ window.AULAS.push({
    "cmd": "Sobre essa proposição, é correto afirmar que ela é:",
    "stem": [
     "Considere a proposição a seguir, em que x é um número real:",
-    "<span class=\"m\">∀x</span>, se x > 2, então x² > 4."
+    "Para todo x, se x > 2, então x² > 4."
    ],
    "alts": [
     "verdadeira.",
     "falsa, pois x = −3 tem x² > 4.",
     "falsa, pois x = 2 não satisfaz x > 2.",
     "uma sentença aberta.",
-    "falsa, pois existe x < 2 com x² > 4."
+    "falsa, pois existe x &lt; 2 com x² > 4."
    ],
    "ans": "A",
    "comment": "Todo número maior que 2 tem quadrado maior que 4. Os casos com x ≤ 2 tornam a primeira parte falsa, e condicional com primeira parte falsa é verdadeiro.",

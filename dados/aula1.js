@@ -442,10 +442,10 @@ window.AULAS.push({
    ],
    "alts": [
     "p é verdadeira e q é falsa.",
-    "somente quando as duas são verdadeiras.",
+    "p e q são verdadeiras, apenas.",
     "p e q têm o mesmo valor lógico.",
     "p é falsa e q é verdadeira.",
-    "sempre."
+    "em todos os casos."
    ],
    "ans": "C",
    "comment": "O bicondicional é V quando as partes \"combinam\": as duas V ou as duas F.",
@@ -1177,7 +1177,7 @@ window.AULAS.push({
    ],
    "ans": "B",
    "comment": "A vírgula separa os blocos: de um lado \"o leitor estuda\"; do outro, \"se a biblioteca fecha, ele volta para casa\". O \"ou\" liga os dois blocos.",
-   "trap": "Sem as vírgulas, a precedência faria o \"ou\" ser resolvido antes da seta, o que daria A.",
+   "trap": "A vírgula antes do \"se\" separa o segundo bloco. A e D agrupam as partes de outro jeito e mudam o sentido da frase.",
    "n": 56
   },
   {

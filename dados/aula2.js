@@ -107,11 +107,11 @@ window.AULAS.push({
   {
    "sec": "Equivalência",
    "nivel": "Fácil",
-   "cmd": "Com base nessas informações, A e B são:",
+   "cmd": "Com base nessas informações, as duas proposições são:",
    "stem": [
-    "As últimas colunas das tabelas-verdade de duas proposições, A e B, são:",
-    "A: V – F – F – V",
-    "B: V – F – F – V"
+    "As últimas colunas das tabelas-verdade de duas proposições compostas são:",
+    "1ª proposição: V – F – F – V",
+    "2ª proposição: V – F – F – V"
    ],
    "alts": [
     "uma a negação da outra.",
@@ -130,10 +130,10 @@ window.AULAS.push({
    "nivel": "Médio",
    "cmd": "São logicamente equivalentes a essa proposição:",
    "stem": [
-    "Considere a proposição composta <span class=\"m\">¬(p ∨ q)</span> e analise as proposições a seguir:",
-    "I. <span class=\"m\">¬p ∧ ¬q</span>",
-    "II. <span class=\"m\">¬p ∨ ¬q</span>",
-    "III. <span class=\"m\">¬(q ∨ p)</span>"
+    "Considere a proposição composta <span class=\"m\">p ∧ q</span> e analise as proposições a seguir:",
+    "I. <span class=\"m\">q ∧ p</span>",
+    "II. <span class=\"m\">p ∨ q</span>",
+    "III. <span class=\"m\">¬¬(p ∧ q)</span>"
    ],
    "alts": [
     "Apenas em I.",
@@ -143,8 +143,8 @@ window.AULAS.push({
     "I, II e III."
    ],
    "ans": "C",
-   "comment": "I é a regra de De Morgan. III só troca a ordem dentro do \"ou\". II é a negação de <span class=\"m\">p ∧ q</span>, outra proposição.",
-   "trap": "",
+   "comment": "I só troca a ordem do \"e\", o que não muda o valor. III tem duas negações, que se cancelam. II é diferente: na linha VF, p ∨ q é V e p ∧ q é F.",
+   "trap": "Uma linha diferente já basta para não ser equivalente.",
    "tabela": {
     "vars": [
      "p",
@@ -163,20 +163,20 @@ window.AULAS.push({
    "nivel": "Médio",
    "cmd": "Comparando essas colunas, é correto concluir que:",
    "stem": [
-    "As últimas colunas das tabelas-verdade das proposições A e B são:",
-    "A: V – V – F – V",
-    "B: F – F – V – F"
+    "As últimas colunas das tabelas-verdade de duas proposições compostas são:",
+    "1ª proposição: V – V – F – V",
+    "2ª proposição: F – F – V – F"
    ],
    "alts": [
-    "B é a negação de A.",
-    "A e B são equivalentes.",
-    "A é uma tautologia.",
-    "B é uma contradição.",
-    "A e B são contingências equivalentes."
+    "a 2ª proposição é a negação da 1ª.",
+    "as duas proposições são equivalentes.",
+    "a 1ª proposição é uma tautologia.",
+    "a 2ª proposição é uma contradição.",
+    "as duas são contingências equivalentes."
    ],
    "ans": "A",
-   "comment": "Em todas as linhas, B tem o valor oposto ao de A. Isso é a negação.",
-   "trap": "B tem um V, então não é contradição.",
+   "comment": "Em todas as linhas, a 2ª proposição tem o valor oposto ao da 1ª. Isso é a negação.",
+   "trap": "A 2ª proposição tem um V, então não é contradição.",
    "n": 8
   },
   {
@@ -309,20 +309,20 @@ window.AULAS.push({
   {
    "sec": "Equivalência",
    "nivel": "Difícil",
-   "cmd": "Essa proposição é logicamente equivalente a:",
+   "cmd": "Montando a tabela-verdade, conclui-se que essa proposição é logicamente equivalente a:",
    "stem": [
-    "Considere a proposição composta <span class=\"m\">¬(p ∧ ¬q)</span>."
+    "Considere a proposição composta <span class=\"m\">(p ∧ q) ∨ (p ∧ ¬q)</span>."
    ],
    "alts": [
-    "<span class=\"m\">q → p</span>",
-    "<span class=\"m\">¬p ∧ q</span>",
-    "<span class=\"m\">p ∧ ¬q</span>",
-    "<span class=\"m\">p → q</span>",
-    "<span class=\"m\">¬p → ¬q</span>"
+    "<span class=\"m\">q</span>",
+    "<span class=\"m\">p ∧ q</span>",
+    "<span class=\"m\">p ∨ q</span>",
+    "<span class=\"m\">p</span>",
+    "<span class=\"m\">¬q</span>"
    ],
    "ans": "D",
-   "comment": "De Morgan: <span class=\"m\">¬(p ∧ ¬q) ≡ ¬p ∨ q</span>, que é a forma \"ou\" de <span class=\"m\">p → q</span>.",
-   "trap": "C é a própria proposição sem a negação de fora.",
+   "comment": "Linha a linha: VV dá V (p ∧ q é V); VF dá V (p ∧ ¬q é V); FV e FF dão F (p é F nas duas partes). A coluna é V, V, F, F, igual à de p.",
+   "trap": "O valor de q não importa: quando p é V, uma das duas partes sempre é V.",
    "tabela": {
     "vars": [
      "p",
@@ -341,15 +341,15 @@ window.AULAS.push({
    "cmd": "Assinale a alternativa que apresenta uma equivalência INCORRETA:",
    "stem": [],
    "alts": [
-    "<span class=\"m\">p ∨ q ≡ q ∨ p</span>",
-    "<span class=\"m\">¬(p ∧ q) ≡ ¬p ∧ ¬q</span>",
-    "<span class=\"m\">¬(p → q) ≡ p ∧ ¬q</span>",
-    "<span class=\"m\">p → q ≡ ¬p ∨ q</span>",
-    "<span class=\"m\">p ↔ q ≡ ¬p ↔ ¬q</span>"
+    "<span class=\"m\">p ∧ q ≡ q ∧ p</span>",
+    "<span class=\"m\">p → q ≡ q → p</span>",
+    "<span class=\"m\">¬¬(p ∨ q) ≡ q ∨ p</span>",
+    "<span class=\"m\">p ↔ q ≡ q ↔ p</span>",
+    "<span class=\"m\">p → ¬p ≡ ¬p</span>"
    ],
    "ans": "B",
-   "comment": "A negação do \"e\" troca o conectivo: <span class=\"m\">¬(p ∧ q) ≡ ¬p ∨ ¬q</span>. As demais estão corretas.",
-   "trap": "E parece errada, mas negar os dois lados do ↔ não muda o valor.",
+   "comment": "No condicional, trocar a ordem muda o valor (linhas VF e FV). As demais estão corretas: A e D só trocam a ordem; em C, duas negações se cancelam e o \"ou\" aceita a troca; em E, a tabela de p → ¬p dá F, V, igual à de ¬p.",
+   "trap": "Para conferir E, monte a tabela: com p V, V → F = F; com p F, F → V = V.",
    "n": 16
   },
   {
@@ -357,7 +357,7 @@ window.AULAS.push({
    "nivel": "Difícil",
    "cmd": "Com base na tabela-verdade, essa proposição é:",
    "stem": [
-    "Considere a proposição composta <span class=\"m\">(p → q) ↔ (¬q → ¬p)</span>."
+    "Considere a proposição composta <span class=\"m\">(p ∧ q) ↔ (q ∧ p)</span>."
    ],
    "alts": [
     "uma contradição.",
@@ -367,7 +367,7 @@ window.AULAS.push({
     "uma tautologia."
    ],
    "ans": "E",
-   "comment": "As duas partes são equivalentes (contrapositiva), então têm sempre o mesmo valor. O bicondicional entre proposições equivalentes é V em todas as linhas.",
+   "comment": "p ∧ q e q ∧ p são equivalentes (trocar a ordem do \"e\" não muda nada), então têm sempre o mesmo valor. O bicondicional entre elas é V em todas as linhas.",
    "trap": "Bicondicional entre equivalentes é tautologia; entre uma proposição e sua negação, contradição.",
    "tabela": {
     "vars": [
@@ -770,20 +770,20 @@ window.AULAS.push({
   {
    "sec": "Negação",
    "nivel": "Difícil",
-   "cmd": "A negação lógica dessa proposição também pode ser escrita como:",
+   "cmd": "Assinale a alternativa que apresenta a negação lógica dessa proposição:",
    "stem": [
     "Considere a proposição: \"O livro é antigo e não está restaurado.\""
    ],
    "alts": [
-    "Se o livro é antigo, então não está restaurado.",
     "O livro não é antigo e está restaurado.",
-    "Se o livro não é antigo, então está restaurado.",
-    "Se o livro é antigo, então está restaurado.",
+    "O livro não é antigo ou não está restaurado.",
+    "O livro é antigo ou está restaurado.",
+    "O livro não é antigo ou está restaurado.",
     "O livro não é antigo e não está restaurado."
    ],
    "ans": "D",
-   "comment": "A frase é <span class=\"m\">p ∧ ¬q</span>. Negação: <span class=\"m\">¬p ∨ q</span>, que equivale a <span class=\"m\">p → q</span>: \"se é antigo, então está restaurado\".",
-   "trap": "A é a própria frase disfarçada: se é antigo, não está restaurado.",
+   "comment": "A frase é p ∧ ¬q. Pela regra do \"e\", nega as duas partes e troca por \"ou\": ¬p ∨ q. Negar \"não está restaurado\" é tirar o \"não\": \"está restaurado\".",
+   "trap": "B esquece de negar a segunda parte: o \"não\" que já estava lá precisa sair.",
    "n": 36
   },
   {
