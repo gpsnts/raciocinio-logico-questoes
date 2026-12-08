@@ -6,8 +6,8 @@ Site com questões comentadas de Raciocínio Lógico para concursos, no estilo d
 
 - **Aula 1:** proposições, conectivos e tabela-verdade. São 79 questões em 4 blocos (Proposições 19, Conectivos 19, Tradução 21, Tabela-verdade 20), escritas no formato da Fundação La Salle: texto-base primeiro, comando por último, e itens "Analise os itens… Está correto o que se afirma". Em cada bloco, a dificuldade vai de fácil a difícil.
 
-- **Aula 2:** negações, equivalências e valores lógicos. São 90 questões nos mesmos 5 blocos da apresentação (Equivalência, Negação, Condicional, Propriedades e Valores lógicos): 18 em cada, com 6 fáceis, 7 médias e 5 difíceis.
-- **Aula 3:** quantificadores e diagramas lógicos. São 72 questões nos mesmos 4 blocos da apresentação (Quantificadores, Categóricas, Negação e Diagramas): 18 em cada, com 6 fáceis, 7 médias e 5 difíceis.
+- **Aula 2:** negações, equivalências e valores lógicos. São 95 questões nos mesmos 5 blocos da apresentação (Equivalência, Negação, Condicional, Propriedades e Valores lógicos), cerca de 19 em cada, indo de fácil a difícil, no formato da Fundação La Salle (texto-base primeiro, comando por último, e itens "Analise os itens… Está correto o que se afirma").
+- **Aula 3:** quantificadores e diagramas lógicos. São 76 questões nos mesmos 4 blocos da apresentação (Quantificadores, Categóricas, Negação e Diagramas), cerca de 19 em cada, indo de fácil a difícil, no formato da Fundação La Salle (texto-base primeiro, comando por último, e itens "Analise os itens… Está correto o que se afirma").
 
 Em cada questão, o aluno escolhe uma alternativa e vê o gabarito, o comentário e a pegadinha. Dá para filtrar por bloco e por nível e embaralhar a ordem. O site guarda o progresso no próprio navegador do aluno.
 
