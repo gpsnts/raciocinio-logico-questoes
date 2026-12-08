@@ -24,12 +24,12 @@ window.AULAS.push({
    ],
    "alts": [
     "Carla pratica natação.",
-    "Natália pratica xadrez.",
-    "Karen pratica natação.",
     "Natália pratica natação.",
-    "Carla pratica ciclismo."
+    "Karen pratica natação.",
+    "Carla pratica ciclismo.",
+    "Natália pratica xadrez."
    ],
-   "ans": "D",
+   "ans": "B",
    "comment": "Montando a tabela: Karen: ciclismo; Carla: xadrez; Natália: natação. É a única distribuição que atende a todas as pistas.",
    "trap": "Marcou um ✓? Ponha ✗ no resto da linha e da coluna.",
    "n": 1
@@ -44,13 +44,13 @@ window.AULAS.push({
     "• Elisa leu o livro de romance."
    ],
    "alts": [
-    "poesia, romance e biografia.",
-    "romance, biografia e poesia.",
+    "biografia, poesia e romance.",
     "romance, poesia e biografia.",
+    "romance, biografia e poesia.",
     "poesia, biografia e romance.",
-    "biografia, poesia e romance."
+    "poesia, romance e biografia."
    ],
-   "ans": "A",
+   "ans": "E",
    "comment": "Montando a tabela: Fábio: poesia; Elisa: romance; Giovana: biografia. É a única distribuição que atende a todas as pistas.",
    "trap": "\"Respectivamente\" segue a ordem dos nomes no comando.",
    "n": 2
@@ -65,13 +65,13 @@ window.AULAS.push({
     "• Wagner não leu o livro de biografia."
    ],
    "alts": [
+    "Yara leu o livro de crônicas.",
+    "Yara leu o livro de biografia.",
     "Wagner leu o livro de crônicas.",
     "Estela leu o livro de poesia.",
-    "Yara leu o livro de biografia.",
-    "Yara leu o livro de poesia.",
-    "Yara leu o livro de crônicas."
+    "Yara leu o livro de poesia."
    ],
-   "ans": "E",
+   "ans": "A",
    "comment": "Montando a tabela: Wagner: poesia; Yara: crônicas; Estela: biografia. É a única distribuição que atende a todas as pistas.",
    "trap": "Marcou um ✓? Ponha ✗ no resto da linha e da coluna.",
    "n": 3
@@ -86,13 +86,13 @@ window.AULAS.push({
     "• Rafael faz o curso de Libras."
    ],
    "alts": [
-    "Rafael faz o curso de informática.",
-    "Olívia faz o curso de espanhol.",
     "Olívia faz o curso de Libras.",
-    "Olívia faz o curso de informática.",
-    "Lucas faz o curso de espanhol."
+    "Lucas faz o curso de espanhol.",
+    "Olívia faz o curso de espanhol.",
+    "Rafael faz o curso de informática.",
+    "Olívia faz o curso de informática."
    ],
-   "ans": "B",
+   "ans": "C",
    "comment": "Montando a tabela: Olívia: espanhol; Lucas: informática; Rafael: Libras. É a única distribuição que atende a todas as pistas.",
    "trap": "Marcou um ✓? Ponha ✗ no resto da linha e da coluna.",
    "n": 4
@@ -108,12 +108,12 @@ window.AULAS.push({
    ],
    "alts": [
     "segunda-feira, quinta-feira e quarta-feira.",
+    "quinta-feira, quarta-feira e segunda-feira.",
     "quarta-feira, segunda-feira e quinta-feira.",
     "quinta-feira, segunda-feira e quarta-feira.",
-    "quinta-feira, quarta-feira e segunda-feira.",
     "quarta-feira, quinta-feira e segunda-feira."
    ],
-   "ans": "C",
+   "ans": "D",
    "comment": "Montando a tabela: Yara: quinta-feira; Diego: segunda-feira; Irene: quarta-feira. É a única distribuição que atende a todas as pistas.",
    "trap": "\"Respectivamente\" segue a ordem dos nomes no comando.",
    "n": 5
@@ -128,13 +128,13 @@ window.AULAS.push({
     "• Zeca viajou para Canela."
    ],
    "alts": [
-    "Elisa viajou para Torres.",
-    "Elisa viajou para Canela.",
     "Zeca viajou para Caxias do Sul.",
     "Sofia viajou para Caxias do Sul.",
-    "Zeca viajou para Canela."
+    "Elisa viajou para Torres.",
+    "Zeca viajou para Canela.",
+    "Elisa viajou para Canela."
    ],
-   "ans": "E",
+   "ans": "D",
    "comment": "Montando a tabela: Zeca: Canela; Sofia: Torres; Elisa: Caxias do Sul. É a única distribuição que atende a todas as pistas.",
    "trap": "Marcou um ✓? Ponha ✗ no resto da linha e da coluna.",
    "n": 6
@@ -151,12 +151,12 @@ window.AULAS.push({
    ],
    "alts": [
     "Gabriela trabalha no setor de Biblioteca.",
-    "Alice trabalha no setor de Almoxarifado.",
-    "Alice trabalha no setor de Ouvidoria.",
+    "Marina trabalha no setor de Arquivo.",
     "Alice trabalha no setor de Biblioteca.",
-    "Marina trabalha no setor de Arquivo."
+    "Alice trabalha no setor de Almoxarifado.",
+    "Alice trabalha no setor de Ouvidoria."
    ],
-   "ans": "D",
+   "ans": "C",
    "comment": "Montando a tabela: Marina: Ouvidoria; Bruno: Almoxarifado; Alice: Biblioteca; Gabriela: Arquivo. É a única distribuição que atende a todas as pistas.",
    "trap": "Marcou um ✓? Ponha ✗ no resto da linha e da coluna.",
    "n": 7
@@ -173,9 +173,9 @@ window.AULAS.push({
    ],
    "alts": [
     "Davi",
-    "Paulo",
     "Felipe",
     "Hugo",
+    "Paulo",
     "Não é possível saber."
    ],
    "ans": "A",
@@ -196,12 +196,12 @@ window.AULAS.push({
    ],
    "alts": [
     "xadrez, corrida, natação e ciclismo.",
-    "corrida, xadrez, ciclismo e natação.",
-    "natação, corrida, xadrez e ciclismo.",
     "corrida, natação, xadrez e ciclismo.",
-    "ciclismo, natação, xadrez e corrida."
+    "ciclismo, natação, xadrez e corrida.",
+    "natação, corrida, xadrez e ciclismo.",
+    "corrida, xadrez, ciclismo e natação."
    ],
-   "ans": "B",
+   "ans": "E",
    "comment": "Montando a tabela: Otávio: corrida; Ana: xadrez; Mateus: ciclismo; Felipe: natação. É a única distribuição que atende a todas as pistas.",
    "trap": "\"Respectivamente\" segue a ordem dos nomes no comando.",
    "n": 9
@@ -217,13 +217,13 @@ window.AULAS.push({
     "• quem viajou para Canela não é Heitor nem Bruno."
    ],
    "alts": [
+    "Karen viajou para Torres.",
+    "Bruno viajou para Gramado.",
     "Bruno viajou para Pelotas.",
     "Karen viajou para Gramado.",
-    "Bruno viajou para Gramado.",
-    "Bruno viajou para Torres.",
-    "Karen viajou para Torres."
+    "Bruno viajou para Torres."
    ],
-   "ans": "C",
+   "ans": "B",
    "comment": "Montando a tabela: Sofia: Torres; Heitor: Pelotas; Bruno: Gramado; Karen: Canela. É a única distribuição que atende a todas as pistas.",
    "trap": "Marcou um ✓? Ponha ✗ no resto da linha e da coluna.",
    "n": 10
@@ -240,13 +240,13 @@ window.AULAS.push({
     "• quem pratica ciclismo não é Ana nem Tiago."
    ],
    "alts": [
-    "Ana",
     "Mateus",
     "Carla",
     "Tiago",
+    "Ana",
     "Não é possível saber."
    ],
-   "ans": "A",
+   "ans": "D",
    "comment": "Montando a tabela: Mateus: ciclismo; Ana: vôlei; Tiago: xadrez; Carla: corrida. É a única distribuição que atende a todas as pistas.",
    "trap": "Confira a resposta em todas as pistas.",
    "n": 11
@@ -262,10 +262,10 @@ window.AULAS.push({
     "• Otávio pratica natação."
    ],
    "alts": [
-    "Otávio pratica corrida.",
+    "Otávio pratica xadrez.",
     "Nícolas pratica xadrez.",
     "Gabriela pratica natação.",
-    "Otávio pratica xadrez.",
+    "Otávio pratica corrida.",
     "Ana pratica natação."
    ],
    "ans": "B",
@@ -285,13 +285,13 @@ window.AULAS.push({
     "• Gabriela faz o curso de informática."
    ],
    "alts": [
-    "espanhol, redação, informática e inglês.",
-    "informática, redação, espanhol e inglês.",
     "inglês, espanhol, redação e informática.",
-    "espanhol, informática, redação e inglês.",
-    "informática, espanhol, inglês e redação."
+    "espanhol, redação, informática e inglês.",
+    "informática, espanhol, inglês e redação.",
+    "informática, redação, espanhol e inglês.",
+    "espanhol, informática, redação e inglês."
    ],
-   "ans": "D",
+   "ans": "E",
    "comment": "Montando a tabela: Sérgio: espanhol; Gabriela: informática; Otávio: redação; Hugo: inglês. É a única distribuição que atende a todas as pistas.",
    "trap": "\"Respectivamente\" segue a ordem dos nomes no comando.",
    "n": 13
@@ -310,11 +310,11 @@ window.AULAS.push({
     "• Mateus não faz plantão na quarta-feira."
    ],
    "alts": [
-    "Rafael faz plantão na segunda-feira.",
     "Rafael faz plantão na sexta-feira.",
+    "Rafael faz plantão na segunda-feira.",
     "Júlio faz plantão na terça-feira.",
-    "Priscila faz plantão na quinta-feira.",
-    "Mateus faz plantão na quinta-feira."
+    "Mateus faz plantão na quinta-feira.",
+    "Priscila faz plantão na quinta-feira."
    ],
    "ans": "C",
    "comment": "Montando a tabela: Ana: quinta-feira; Mateus: segunda-feira; Rafael: quarta-feira; Júlio: terça-feira; Priscila: sexta-feira. É a única distribuição que atende a todas as pistas.",
@@ -336,13 +336,13 @@ window.AULAS.push({
     "• Sérgio não faz o curso de Libras."
    ],
    "alts": [
-    "Valéria",
-    "Sérgio",
+    "Isabela",
     "Júlio",
+    "Valéria",
     "Diego",
-    "Isabela"
+    "Sérgio"
    ],
-   "ans": "E",
+   "ans": "A",
    "comment": "Montando a tabela: Isabela: Libras; Sérgio: informática; Diego: espanhol; Valéria: inglês; Júlio: redação. É a única distribuição que atende a todas as pistas.",
    "trap": "Confira a resposta em todas as pistas.",
    "n": 15
@@ -362,13 +362,13 @@ window.AULAS.push({
     "• quem faz o curso de Libras não é Tânia nem Diego."
    ],
    "alts": [
-    "Valéria faz o curso de redação.",
-    "Diego faz o curso de informática.",
     "Ana faz o curso de espanhol.",
+    "Tânia faz o curso de informática.",
+    "Diego faz o curso de informática.",
     "Giovana faz o curso de informática.",
-    "Tânia faz o curso de informática."
+    "Valéria faz o curso de redação."
    ],
-   "ans": "A",
+   "ans": "E",
    "comment": "Montando a tabela: Tânia: inglês; Ana: informática; Giovana: Libras; Diego: espanhol; Valéria: redação. É a única distribuição que atende a todas as pistas.",
    "trap": "Marcou um ✓? Ponha ✗ no resto da linha e da coluna.",
    "n": 16
@@ -387,13 +387,13 @@ window.AULAS.push({
     "• quem leu o livro de poesia não é Felipe nem Elisa."
    ],
    "alts": [
-    "Tânia",
-    "Sofia",
     "Ana",
+    "Felipe",
     "Elisa",
-    "Felipe"
+    "Sofia",
+    "Tânia"
    ],
-   "ans": "C",
+   "ans": "A",
    "comment": "Montando a tabela: Felipe: crônicas; Elisa: contos; Sofia: poesia; Tânia: romance; Ana: biografia. É a única distribuição que atende a todas as pistas.",
    "trap": "Confira a resposta em todas as pistas.",
    "n": 17
@@ -413,13 +413,13 @@ window.AULAS.push({
     "• quem faz plantão na terça-feira não é Irene nem Wagner."
    ],
    "alts": [
+    "Irene faz plantão na quarta-feira.",
     "Valéria faz plantão na quarta-feira.",
-    "Wagner faz plantão na quarta-feira.",
-    "Carla faz plantão na quinta-feira.",
     "Carla faz plantão na terça-feira.",
-    "Irene faz plantão na quarta-feira."
+    "Wagner faz plantão na quarta-feira.",
+    "Carla faz plantão na quinta-feira."
    ],
-   "ans": "D",
+   "ans": "C",
    "comment": "Montando a tabela: Irene: segunda-feira; Wagner: quinta-feira; Valéria: sexta-feira; Fábio: quarta-feira; Carla: terça-feira. É a única distribuição que atende a todas as pistas.",
    "trap": "Marcou um ✓? Ponha ✗ no resto da linha e da coluna.",
    "n": 18
@@ -436,13 +436,13 @@ window.AULAS.push({
     "• quem faz o curso de informática não tem aula na quarta-feira."
    ],
    "alts": [
+    "Nícolas faz o curso de informática e tem aula na quarta-feira.",
+    "Lucas faz o curso de informática e tem aula na sexta-feira.",
     "Nícolas faz o curso de Libras e tem aula na quarta-feira.",
     "Nícolas faz o curso de inglês e tem aula na quinta-feira.",
-    "Nícolas faz o curso de informática e tem aula na quarta-feira.",
-    "Lucas faz o curso de informática e tem aula na quarta-feira.",
-    "Lucas faz o curso de informática e tem aula na sexta-feira."
+    "Lucas faz o curso de informática e tem aula na quarta-feira."
    ],
-   "ans": "E",
+   "ans": "B",
    "comment": "Montando a tabela: Lucas: informática e sexta-feira; Hugo: Libras e quinta-feira; Nícolas: inglês e quarta-feira. É a única combinação que atende a todas as pistas.",
    "trap": "Basta uma parte errada para descartar a alternativa.",
    "n": 19
@@ -459,13 +459,13 @@ window.AULAS.push({
     "• Valéria pegou o livro de capa amarela."
    ],
    "alts": [
-    "Isabela pegou o livro de contos, de capa verde.",
-    "Valéria pegou o livro de poesia, de capa amarela.",
     "Valéria pegou o livro de teatro, de capa amarela.",
+    "Isabela pegou o livro de teatro, de capa azul.",
     "Bruno pegou o livro de teatro, de capa amarela.",
-    "Isabela pegou o livro de teatro, de capa azul."
+    "Valéria pegou o livro de poesia, de capa amarela.",
+    "Isabela pegou o livro de contos, de capa verde."
    ],
-   "ans": "B",
+   "ans": "D",
    "comment": "Montando a tabela: Valéria: poesia e amarela; Bruno: teatro e verde; Isabela: contos e azul. É a única combinação que atende a todas as pistas.",
    "trap": "Basta uma parte errada para descartar a alternativa.",
    "n": 20
@@ -482,13 +482,13 @@ window.AULAS.push({
     "• quem faz o curso de informática tem aula na segunda-feira."
    ],
    "alts": [
-    "Ana faz o curso de informática e tem aula na terça-feira.",
+    "Wagner faz o curso de inglês e tem aula na segunda-feira.",
     "Felipe faz o curso de informática e tem aula na quinta-feira.",
+    "Ana faz o curso de informática e tem aula na terça-feira.",
     "Wagner faz o curso de inglês e tem aula na quinta-feira.",
-    "Felipe faz o curso de redação e tem aula na segunda-feira.",
-    "Wagner faz o curso de inglês e tem aula na segunda-feira."
+    "Felipe faz o curso de redação e tem aula na segunda-feira."
    ],
-   "ans": "C",
+   "ans": "D",
    "comment": "Montando a tabela: Ana: redação e terça-feira; Wagner: inglês e quinta-feira; Felipe: informática e segunda-feira. É a única combinação que atende a todas as pistas.",
    "trap": "Basta uma parte errada para descartar a alternativa.",
    "n": 21
@@ -505,13 +505,13 @@ window.AULAS.push({
     "• Gabriela mora no bairro Cristal."
    ],
    "alts": [
-    "Gabriela mora no bairro Partenon e trabalha na área de arquivo.",
-    "Isabela mora no bairro Sarandi e trabalha na área de catalogação.",
-    "Isabela mora no bairro Sarandi e trabalha na área de arquivo.",
+    "Isabela mora no bairro Partenon e trabalha na área de catalogação.",
     "Gabriela mora no bairro Sarandi e trabalha na área de arquivo.",
-    "Isabela mora no bairro Partenon e trabalha na área de catalogação."
+    "Gabriela mora no bairro Partenon e trabalha na área de arquivo.",
+    "Isabela mora no bairro Sarandi e trabalha na área de arquivo.",
+    "Isabela mora no bairro Sarandi e trabalha na área de catalogação."
    ],
-   "ans": "B",
+   "ans": "E",
    "comment": "Montando a tabela: Gabriela: Cristal e arquivo; Natália: Partenon e atendimento; Isabela: Sarandi e catalogação. É a única combinação que atende a todas as pistas.",
    "trap": "Basta uma parte errada para descartar a alternativa.",
    "n": 22
@@ -528,13 +528,13 @@ window.AULAS.push({
     "• quem mora no bairro Cristal não trabalha na área de catalogação."
    ],
    "alts": [
-    "Bernardo mora no bairro Menino Deus e trabalha na área de catalogação.",
     "Isabela mora no bairro Centro e trabalha na área de restauro.",
-    "Bernardo mora no bairro Centro e trabalha na área de restauro.",
+    "Bernardo mora no bairro Menino Deus e trabalha na área de catalogação.",
     "Bernardo mora no bairro Centro e trabalha na área de catalogação.",
-    "Isabela mora no bairro Menino Deus e trabalha na área de restauro."
+    "Isabela mora no bairro Menino Deus e trabalha na área de restauro.",
+    "Bernardo mora no bairro Centro e trabalha na área de restauro."
    ],
-   "ans": "D",
+   "ans": "C",
    "comment": "Montando a tabela: Bernardo: Centro e catalogação; Isabela: Cristal e restauro; Otávio: Menino Deus e eventos. É a única combinação que atende a todas as pistas.",
    "trap": "Basta uma parte errada para descartar a alternativa.",
    "n": 23
@@ -551,13 +551,13 @@ window.AULAS.push({
     "• Paulo não trabalha no setor de Arquivo."
    ],
    "alts": [
-    "Bruno trabalha no setor de Arquivo e usa a impressora.",
+    "Bruno trabalha no setor de Biblioteca e usa a impressora.",
+    "Elisa trabalha no setor de Arquivo e usa a impressora.",
     "Paulo trabalha no setor de Arquivo e usa o projetor.",
     "Bruno trabalha no setor de Protocolo e usa a impressora.",
-    "Elisa trabalha no setor de Arquivo e usa a impressora.",
-    "Bruno trabalha no setor de Biblioteca e usa a impressora."
+    "Bruno trabalha no setor de Arquivo e usa a impressora."
    ],
-   "ans": "E",
+   "ans": "A",
    "comment": "Montando a tabela: Paulo: Protocolo e projetor; Bruno: Biblioteca e impressora; Elisa: Arquivo e tablet. É a única combinação que atende a todas as pistas.",
    "trap": "Basta uma parte errada para descartar a alternativa.",
    "n": 24
@@ -579,13 +579,13 @@ window.AULAS.push({
     "• Paulo não foi de trem."
    ],
    "alts": [
-    "Felipe viajou para Santa Maria e foi de avião.",
     "Paulo viajou para Torres e foi de trem.",
+    "Felipe viajou para Santa Maria e foi de avião.",
     "Paulo viajou para Torres e foi de avião.",
-    "Paulo viajou para Canela e foi de moto.",
-    "Gabriela viajou para Santa Maria e foi de carro."
+    "Gabriela viajou para Santa Maria e foi de carro.",
+    "Paulo viajou para Canela e foi de moto."
    ],
-   "ans": "A",
+   "ans": "B",
    "comment": "Montando a tabela: Gabriela: Pelotas e carro; Paulo: Torres e moto; Lívia: Canela e trem; Felipe: Santa Maria e avião. É a única combinação que atende a todas as pistas.",
    "trap": "Basta uma parte errada para descartar a alternativa.",
    "n": 25
@@ -604,13 +604,13 @@ window.AULAS.push({
     "• Wagner foi de trem."
    ],
    "alts": [
+    "Gramado",
     "Canela",
     "Torres",
-    "Gramado",
     "Pelotas",
     "Não é possível saber."
    ],
-   "ans": "C",
+   "ans": "A",
    "comment": "Montando a tabela: Wagner: Gramado e trem; Renata: Pelotas e moto; Bernardo: Torres e ônibus; Vítor: Canela e avião. É a única combinação que atende a todas as pistas.",
    "trap": "Use as pistas que ligam atributos depois das diretas.",
    "n": 26
@@ -630,13 +630,13 @@ window.AULAS.push({
     "• quem pegou o livro de romance não pegou o livro de capa branca."
    ],
    "alts": [
-    "Lívia pegou o livro de romance, de capa vermelha.",
-    "Olívia pegou o livro de teatro, de capa azul.",
     "Carla pegou o livro de contos, de capa azul.",
-    "Lívia pegou o livro de poesia, de capa vermelha.",
-    "Carla pegou o livro de romance, de capa vermelha."
+    "Lívia pegou o livro de romance, de capa vermelha.",
+    "Carla pegou o livro de romance, de capa vermelha.",
+    "Olívia pegou o livro de teatro, de capa azul.",
+    "Lívia pegou o livro de poesia, de capa vermelha."
    ],
-   "ans": "D",
+   "ans": "E",
    "comment": "Montando a tabela: Carla: romance e azul; Lívia: poesia e vermelha; Olívia: teatro e verde; Isabela: contos e branca. É a única combinação que atende a todas as pistas.",
    "trap": "Basta uma parte errada para descartar a alternativa.",
    "n": 27
@@ -657,13 +657,13 @@ window.AULAS.push({
     "• Cecília não tem aula na sexta-feira."
    ],
    "alts": [
-    "Lucas faz o curso de Libras e tem aula na terça-feira.",
-    "Lucas faz o curso de inglês e tem aula na terça-feira.",
     "Sérgio faz o curso de informática e tem aula na sexta-feira.",
+    "Lucas faz o curso de inglês e tem aula na terça-feira.",
     "Alice faz o curso de inglês e tem aula na segunda-feira.",
-    "Cecília faz o curso de Libras e tem aula na segunda-feira."
+    "Cecília faz o curso de Libras e tem aula na segunda-feira.",
+    "Lucas faz o curso de Libras e tem aula na terça-feira."
    ],
-   "ans": "E",
+   "ans": "D",
    "comment": "Montando a tabela: Alice: inglês e sexta-feira; Cecília: Libras e segunda-feira; Sérgio: informática e quinta-feira; Lucas: redação e terça-feira. É a única combinação que atende a todas as pistas.",
    "trap": "Basta uma parte errada para descartar a alternativa.",
    "n": 28
@@ -682,13 +682,13 @@ window.AULAS.push({
     "• Rafael trabalha na área de restauro."
    ],
    "alts": [
-    "Menino Deus",
     "Cristal",
-    "Partenon",
+    "Menino Deus",
     "Sarandi",
+    "Partenon",
     "Não é possível saber."
    ],
-   "ans": "A",
+   "ans": "B",
    "comment": "Montando a tabela: Elisa: Sarandi e catalogação; Carla: Menino Deus e eventos; Olívia: Partenon e atendimento; Rafael: Cristal e restauro. É a única combinação que atende a todas as pistas.",
    "trap": "Use as pistas que ligam atributos depois das diretas.",
    "n": 29
@@ -709,12 +709,12 @@ window.AULAS.push({
    ],
    "alts": [
     "Felipe mora no bairro Cristal e trabalha na área de restauro.",
+    "Felipe mora no bairro Sarandi e trabalha na área de atendimento.",
     "Felipe mora no bairro Cristal e trabalha na área de atendimento.",
-    "Felipe mora no bairro Centro e trabalha na área de atendimento.",
     "Felipe mora no bairro Cristal e trabalha na área de catalogação.",
-    "Felipe mora no bairro Sarandi e trabalha na área de atendimento."
+    "Felipe mora no bairro Centro e trabalha na área de atendimento."
    ],
-   "ans": "B",
+   "ans": "C",
    "comment": "Montando a tabela: Bernardo: Sarandi e eventos; Paulo: Partenon e catalogação; Diego: Centro e restauro; Felipe: Cristal e atendimento. É a única combinação que atende a todas as pistas.",
    "trap": "Basta uma parte errada para descartar a alternativa.",
    "n": 30
@@ -734,13 +734,13 @@ window.AULAS.push({
     "• Júlio tem aula na segunda-feira."
    ],
    "alts": [
-    "Lívia faz o curso de informática e tem aula na quarta-feira.",
+    "Lívia faz o curso de redação e tem aula na quarta-feira.",
     "Lívia faz o curso de redação e tem aula na segunda-feira.",
-    "Renata faz o curso de redação e tem aula na terça-feira.",
     "Júlio faz o curso de informática e tem aula na quinta-feira.",
-    "Lívia faz o curso de redação e tem aula na quarta-feira."
+    "Lívia faz o curso de informática e tem aula na quarta-feira.",
+    "Renata faz o curso de redação e tem aula na terça-feira."
    ],
-   "ans": "E",
+   "ans": "A",
    "comment": "Montando a tabela: Renata: inglês e terça-feira; Júlio: informática e segunda-feira; Lívia: redação e quarta-feira; Gabriela: espanhol e quinta-feira. É a única combinação que atende a todas as pistas.",
    "trap": "Basta uma parte errada para descartar a alternativa.",
    "n": 31
@@ -763,10 +763,10 @@ window.AULAS.push({
    ],
    "alts": [
     "Renata trabalha no setor de Arquivo e usa o projetor.",
+    "Hugo trabalha no setor de TI e usa o projetor.",
     "Karen trabalha no setor de TI e usa o scanner.",
-    "Hugo trabalha no setor de Arquivo e usa o tablet.",
     "Renata trabalha no setor de Biblioteca e usa o projetor.",
-    "Hugo trabalha no setor de TI e usa o projetor."
+    "Hugo trabalha no setor de Arquivo e usa o tablet."
    ],
    "ans": "D",
    "comment": "Montando a tabela: Hugo: TI e tablet; Karen: Protocolo e scanner; Isabela: Arquivo e notebook; Renata: Biblioteca e projetor. É a única combinação que atende a todas as pistas.",
@@ -792,8 +792,8 @@ window.AULAS.push({
    "alts": [
     "inglês",
     "espanhol",
-    "redação",
     "informática",
+    "redação",
     "Não é possível saber."
    ],
    "ans": "B",
@@ -818,13 +818,13 @@ window.AULAS.push({
     "• Hugo não pegou o livro de capa branca."
    ],
    "alts": [
+    "Sérgio pegou o livro de biografia, de capa branca.",
+    "Hugo pegou o livro de contos, de capa vermelha.",
     "João pegou o livro de biografia, de capa verde.",
     "Wagner pegou o livro de contos, de capa verde.",
-    "João pegou o livro de poesia, de capa verde.",
-    "Hugo pegou o livro de contos, de capa vermelha.",
-    "Sérgio pegou o livro de biografia, de capa branca."
+    "João pegou o livro de poesia, de capa verde."
    ],
-   "ans": "C",
+   "ans": "E",
    "comment": "Montando a tabela: Wagner: contos e branca; João: poesia e verde; Sérgio: biografia e azul; Hugo: romance e vermelha. É a única combinação que atende a todas as pistas.",
    "trap": "Basta uma parte errada para descartar a alternativa.",
    "n": 34
@@ -846,13 +846,13 @@ window.AULAS.push({
     "• Valéria não viajou para Pelotas."
    ],
    "alts": [
-    "Valéria viajou para Santa Maria e foi de avião.",
-    "Sérgio viajou para Torres e foi de carro.",
-    "Sérgio viajou para Canela e foi de ônibus.",
     "Tânia viajou para Pelotas e foi de carro.",
-    "Sérgio viajou para Pelotas e foi de ônibus."
+    "Sérgio viajou para Pelotas e foi de ônibus.",
+    "Valéria viajou para Santa Maria e foi de avião.",
+    "Sérgio viajou para Canela e foi de ônibus.",
+    "Sérgio viajou para Torres e foi de carro."
    ],
-   "ans": "A",
+   "ans": "C",
    "comment": "Montando a tabela: Tânia: Canela e carro; Valéria: Santa Maria e avião; Sérgio: Torres e ônibus; Hugo: Pelotas e trem. É a única combinação que atende a todas as pistas.",
    "trap": "Basta uma parte errada para descartar a alternativa.",
    "n": 35
@@ -874,13 +874,13 @@ window.AULAS.push({
     "• Isabela não trabalha no setor de RH."
    ],
    "alts": [
-    "Protocolo",
-    "TI",
-    "RH",
     "Biblioteca",
+    "Protocolo",
+    "RH",
+    "TI",
     "Não é possível saber."
    ],
-   "ans": "A",
+   "ans": "B",
    "comment": "Montando a tabela: Isabela: Biblioteca e notebook; Estela: Protocolo e tablet; Yara: TI e scanner; Olívia: RH e projetor. É a única combinação que atende a todas as pistas.",
    "trap": "Use as pistas que ligam atributos depois das diretas.",
    "n": 36
@@ -898,12 +898,12 @@ window.AULAS.push({
    ],
    "alts": [
     "Heitor",
-    "Davi",
-    "Sofia",
     "Rafael",
+    "Sofia",
+    "Davi",
     "Não é possível saber."
    ],
-   "ans": "B",
+   "ans": "D",
    "comment": "Montando o esquema: 1ª – Rafael, 2ª – Sofia, 3ª – Heitor, 4ª – Davi. É a única ordem que atende a todas as pistas.",
    "trap": "Comece pelas pistas que fixam ou proíbem uma posição.",
    "n": 37
@@ -919,13 +919,13 @@ window.AULAS.push({
     "• Yara não apresentou na terça-feira."
    ],
    "alts": [
-    "Yara",
-    "Lucas",
-    "Bruno",
     "Hugo",
+    "Yara",
+    "Bruno",
+    "Lucas",
     "Não é possível saber."
    ],
-   "ans": "D",
+   "ans": "A",
    "comment": "Montando o esquema: segunda-feira – Yara, terça-feira – Bruno, quarta-feira – Hugo, quinta-feira – Lucas. É a única ordem que atende a todas as pistas.",
    "trap": "Comece pelas pistas que fixam ou restringem um dia.",
    "n": 38
@@ -942,8 +942,8 @@ window.AULAS.push({
    "alts": [
     "Tiago, Heitor, Irene e Mateus.",
     "Mateus, Heitor, Tiago e Irene.",
-    "Tiago, Irene, Heitor e Mateus.",
     "Mateus, Heitor, Irene e Tiago.",
+    "Tiago, Irene, Heitor e Mateus.",
     "Irene, Heitor, Tiago e Mateus."
    ],
    "ans": "E",
@@ -954,7 +954,7 @@ window.AULAS.push({
   {
    "sec": "Ordenação",
    "nivel": "Fácil",
-   "cmd": "Logo, a ordem dessas pessoas, da mais jovem para a mais velha, é:",
+   "cmd": "Logo, a ordem dessas pessoas, da mais nova para a mais velha, é:",
    "stem": [
     "Júlio, Sofia, Zeca e Karen têm idades diferentes. Sabe-se que:",
     "• Zeca é mais jovem que Sofia;",
@@ -963,14 +963,14 @@ window.AULAS.push({
    ],
    "alts": [
     "Júlio, Karen, Zeca e Sofia.",
-    "Karen, Zeca, Sofia e Júlio.",
-    "Júlio, Zeca, Sofia e Karen.",
     "Zeca, Karen, Júlio e Sofia.",
+    "Júlio, Zeca, Sofia e Karen.",
+    "Karen, Zeca, Sofia e Júlio.",
     "Karen, Júlio, Sofia e Zeca."
    ],
    "ans": "C",
-   "comment": "Da mais jovem para a mais velha: Júlio, Zeca, Sofia, Karen. É a única ordem que atende a todas as pistas.",
-   "trap": "Confira o sentido pedido: da mais jovem para a mais velha.",
+   "comment": "Da mais nova para a mais velha: Júlio, Zeca, Sofia, Karen. É a única ordem que atende a todas as pistas.",
+   "trap": "Confira o sentido pedido: da mais nova para a mais velha.",
    "n": 40
   },
   {
@@ -985,13 +985,13 @@ window.AULAS.push({
     "• Tiago está à frente de Sofia na fila."
    ],
    "alts": [
+    "Natália, Yara, Sofia e Tiago.",
+    "Tiago, Natália, Yara e Sofia.",
     "Yara, Tiago, Sofia e Natália.",
     "Sofia, Tiago, Natália e Yara.",
-    "Natália, Yara, Sofia e Tiago.",
-    "Yara, Sofia, Natália e Tiago.",
-    "Tiago, Natália, Yara e Sofia."
+    "Yara, Sofia, Natália e Tiago."
    ],
-   "ans": "E",
+   "ans": "B",
    "comment": "Montando o esquema: 1ª – Tiago, 2ª – Natália, 3ª – Yara, 4ª – Sofia. É a única ordem que atende a todas as pistas.",
    "trap": "\"Imediatamente atrás\" cola as duas pessoas.",
    "n": 41
@@ -1004,13 +1004,13 @@ window.AULAS.push({
     "Em certo ano, o dia 10 de julho caiu em uma quinta-feira."
    ],
    "alts": [
-    "um sábado.",
     "uma terça-feira.",
     "uma quarta-feira.",
+    "um sábado.",
     "um domingo.",
     "uma sexta-feira."
    ],
-   "ans": "A",
+   "ans": "C",
    "comment": "Do dia 10/7 ao dia 26/7 passam-se 16 dias. 16 dividido por 7 deixa resto 2. Quinta-feira + 2 = sábado.",
    "trap": "Conte quantos dias tem cada mês no caminho.",
    "n": 42
@@ -1027,13 +1027,13 @@ window.AULAS.push({
     "• Valéria apresentou depois de Sérgio e antes de Rafael."
    ],
    "alts": [
+    "Rafael",
     "Ana",
-    "Sérgio",
-    "Bruno",
     "Valéria",
-    "Rafael"
+    "Bruno",
+    "Sérgio"
    ],
-   "ans": "C",
+   "ans": "D",
    "comment": "Montando o esquema: segunda-feira – Sérgio, terça-feira – Bruno, quarta-feira – Valéria, quinta-feira – Ana, sexta-feira – Rafael. É a única ordem que atende a todas as pistas.",
    "trap": "Comece pelas pistas que fixam ou restringem um dia.",
    "n": 43
@@ -1050,13 +1050,13 @@ window.AULAS.push({
     "• Sofia não ocupa a 4ª posição da fila."
    ],
    "alts": [
-    "Sofia",
-    "Bruno",
-    "Wagner",
     "Lívia",
-    "João"
+    "Sofia",
+    "João",
+    "Wagner",
+    "Bruno"
    ],
-   "ans": "D",
+   "ans": "A",
    "comment": "Montando o esquema: 1ª – Wagner, 2ª – Sofia, 3ª – Bruno, 4ª – Lívia, 5ª – João. É a única ordem que atende a todas as pistas.",
    "trap": "\"Imediatamente atrás\" cola as duas pessoas.",
    "n": 44
@@ -1073,13 +1073,13 @@ window.AULAS.push({
     "• Carla não chegou em 4º lugar."
    ],
    "alts": [
-    "Sofia",
-    "Carla",
     "Wagner",
+    "Natália",
     "Hugo",
-    "Natália"
+    "Sofia",
+    "Carla"
    ],
-   "ans": "B",
+   "ans": "E",
    "comment": "Montando o esquema: 1º – Hugo, 2º – Wagner, 3º – Sofia, 4º – Natália, 5º – Carla. É a única ordem que atende a todas as pistas.",
    "trap": "\"Antes\" não quer dizer \"logo antes\".",
    "n": 45
@@ -1087,7 +1087,7 @@ window.AULAS.push({
   {
    "sec": "Ordenação",
    "nivel": "Médio",
-   "cmd": "Logo, a ordem dessas pessoas, da mais jovem para a mais velha, é:",
+   "cmd": "Logo, a ordem dessas pessoas, da mais nova para a mais velha, é:",
    "stem": [
     "Heitor, Rafael, Davi, Olívia e Lucas têm idades diferentes. Sabe-se que:",
     "• Heitor tem idade entre as de Davi e Olívia;",
@@ -1097,14 +1097,14 @@ window.AULAS.push({
    ],
    "alts": [
     "Davi, Heitor, Olívia, Rafael e Lucas.",
-    "Lucas, Heitor, Davi, Olívia e Rafael.",
     "Davi, Heitor, Lucas, Olívia e Rafael.",
     "Rafael, Lucas, Davi, Heitor e Olívia.",
-    "Rafael, Olívia, Lucas, Davi e Heitor."
+    "Rafael, Olívia, Lucas, Davi e Heitor.",
+    "Lucas, Heitor, Davi, Olívia e Rafael."
    ],
-   "ans": "C",
-   "comment": "Da mais jovem para a mais velha: Davi, Heitor, Lucas, Olívia, Rafael. É a única ordem que atende a todas as pistas.",
-   "trap": "Confira o sentido pedido: da mais jovem para a mais velha.",
+   "ans": "B",
+   "comment": "Da mais nova para a mais velha: Davi, Heitor, Lucas, Olívia, Rafael. É a única ordem que atende a todas as pistas.",
+   "trap": "Confira o sentido pedido: da mais nova para a mais velha.",
    "n": 46
   },
   {
@@ -1119,13 +1119,13 @@ window.AULAS.push({
     "• Bruno apresentou no dia imediatamente anterior ao de Sofia."
    ],
    "alts": [
-    "Tiago, Paulo, Sofia, Nícolas e Bruno.",
-    "Bruno, Tiago, Nícolas, Paulo e Sofia.",
     "Tiago, Nícolas, Sofia, Bruno e Paulo.",
+    "Tiago, Paulo, Sofia, Nícolas e Bruno.",
     "Paulo, Tiago, Bruno, Sofia e Nícolas.",
+    "Bruno, Tiago, Nícolas, Paulo e Sofia.",
     "Paulo, Nícolas, Tiago, Bruno e Sofia."
    ],
-   "ans": "D",
+   "ans": "C",
    "comment": "Montando o esquema: segunda-feira – Paulo, terça-feira – Tiago, quarta-feira – Bruno, quinta-feira – Sofia, sexta-feira – Nícolas. É a única ordem que atende a todas as pistas.",
    "trap": "Comece pelas pistas que fixam ou restringem um dia.",
    "n": 47
@@ -1138,13 +1138,13 @@ window.AULAS.push({
     "Em certo ano, o dia 18 de setembro caiu em uma quinta-feira."
    ],
    "alts": [
-    "uma sexta-feira.",
     "uma segunda-feira.",
     "um sábado.",
     "uma terça-feira.",
-    "uma quarta-feira."
+    "uma quarta-feira.",
+    "uma sexta-feira."
    ],
-   "ans": "E",
+   "ans": "D",
    "comment": "Do dia 18/9 ao dia 29/10 passam-se 41 dias. 41 dividido por 7 deixa resto 6. Quinta-feira + 6 = quarta-feira.",
    "trap": "Conte quantos dias tem cada mês no caminho.",
    "n": 48
@@ -1157,13 +1157,13 @@ window.AULAS.push({
     "Em certo ano, o dia 8 de setembro caiu em uma segunda-feira."
    ],
    "alts": [
-    "uma quarta-feira.",
     "uma segunda-feira.",
+    "uma quarta-feira.",
     "uma sexta-feira.",
     "uma terça-feira.",
     "um domingo."
    ],
-   "ans": "B",
+   "ans": "A",
    "comment": "Do dia 8/9 ao dia 13/10 passam-se 35 dias. 35 dividido por 7 deixa resto 0. Segunda-feira + 0 = segunda-feira.",
    "trap": "Conte quantos dias tem cada mês no caminho.",
    "n": 49
@@ -1179,13 +1179,13 @@ window.AULAS.push({
     "• Davi apresentou no dia imediatamente anterior ao de Paulo."
    ],
    "alts": [
-    "Paulo",
-    "Heitor",
+    "Davi",
     "Karen",
     "Otávio",
-    "Davi"
+    "Heitor",
+    "Paulo"
    ],
-   "ans": "A",
+   "ans": "E",
    "comment": "Montando o esquema: segunda-feira – Karen, terça-feira – Davi, quarta-feira – Paulo, quinta-feira – Otávio, sexta-feira – Heitor. É a única ordem que atende a todas as pistas.",
    "trap": "Comece pelas pistas que fixam ou restringem um dia.",
    "n": 50
@@ -1202,13 +1202,13 @@ window.AULAS.push({
     "• Lívia não chegou em 3º lugar."
    ],
    "alts": [
+    "Giovana",
     "Felipe",
     "Renata",
-    "Giovana",
-    "Lívia",
-    "Bruno"
+    "Bruno",
+    "Lívia"
    ],
-   "ans": "D",
+   "ans": "E",
    "comment": "Montando o esquema: 1º – Renata, 2º – Lívia, 3º – Bruno, 4º – Giovana, 5º – Felipe. É a única ordem que atende a todas as pistas.",
    "trap": "\"Antes\" não quer dizer \"logo antes\".",
    "n": 51
@@ -1226,13 +1226,13 @@ window.AULAS.push({
     "• Fábio está entre Priscila e Bernardo na fila."
    ],
    "alts": [
-    "Bernardo",
-    "Fábio",
-    "Priscila",
     "Cecília",
-    "Elisa"
+    "Fábio",
+    "Bernardo",
+    "Elisa",
+    "Priscila"
    ],
-   "ans": "E",
+   "ans": "D",
    "comment": "Montando o esquema: 1ª – Bernardo, 2ª – Elisa, 3ª – Fábio, 4ª – Priscila, 5ª – Cecília. É a única ordem que atende a todas as pistas.",
    "trap": "Comece pelas pistas que fixam ou proíbem uma posição.",
    "n": 52
@@ -1250,10 +1250,10 @@ window.AULAS.push({
    ],
    "alts": [
     "Felipe",
-    "Gabriela",
-    "Hugo",
+    "Natália",
     "Marina",
-    "Natália"
+    "Gabriela",
+    "Hugo"
    ],
    "ans": "A",
    "comment": "Montando o esquema: segunda-feira – Felipe, terça-feira – Natália, quarta-feira – Gabriela, quinta-feira – Hugo, sexta-feira – Marina, sábado – Olívia. É a única ordem que atende a todas as pistas.",
@@ -1268,13 +1268,13 @@ window.AULAS.push({
     "Em certo ano, o dia 15 de junho caiu em um domingo."
    ],
    "alts": [
-    "um sábado.",
-    "uma segunda-feira.",
+    "um domingo.",
     "uma sexta-feira.",
     "uma terça-feira.",
-    "um domingo."
+    "um sábado.",
+    "uma segunda-feira."
    ],
-   "ans": "C",
+   "ans": "B",
    "comment": "Do dia 15/6 ao dia 26/9 passam-se 103 dias. 103 dividido por 7 deixa resto 5. Domingo + 5 = sexta-feira.",
    "trap": "Conte quantos dias tem cada mês no caminho.",
    "n": 54
@@ -1290,13 +1290,13 @@ window.AULAS.push({
     "• Sérgio está na 2ª cadeira, contando da esquerda."
    ],
    "alts": [
+    "Tiago",
     "Gabriela",
     "Diego",
-    "Tiago",
     "Sérgio",
     "Não é possível saber."
    ],
-   "ans": "B",
+   "ans": "C",
    "comment": "Montando o esquema: 1ª – Gabriela, 2ª – Sérgio, 3ª – Tiago, 4ª – Diego. É a única ordem que atende a todas as pistas.",
    "trap": "A esquerda é a de quem está sentado.",
    "n": 55
@@ -1313,12 +1313,12 @@ window.AULAS.push({
    ],
    "alts": [
     "Cecília",
-    "Natália",
-    "Giovana",
     "Vítor",
+    "Giovana",
+    "Natália",
     "Não é possível saber."
    ],
-   "ans": "D",
+   "ans": "B",
    "comment": "Montando o esquema: 1º – Giovana, 2º – Cecília, 3º – Vítor, 4º – Natália. É a única ordem que atende a todas as pistas.",
    "trap": "\"Imediatamente abaixo\" quer dizer andares vizinhos.",
    "n": 56
@@ -1333,11 +1333,11 @@ window.AULAS.push({
     "• Yara está entre João e Heitor."
    ],
    "alts": [
-    "João, Diego, Heitor e Yara.",
     "Heitor, João, Diego e Yara.",
+    "Diego, Heitor, João e Yara.",
     "Heitor, Yara, João e Diego.",
-    "Diego, Yara, João e Heitor.",
-    "Diego, Heitor, João e Yara."
+    "João, Diego, Heitor e Yara.",
+    "Diego, Yara, João e Heitor."
    ],
    "ans": "C",
    "comment": "Montando o esquema: 1ª – Heitor, 2ª – Yara, 3ª – João, 4ª – Diego. É a única ordem que atende a todas as pistas.",
@@ -1355,13 +1355,13 @@ window.AULAS.push({
     "• Lívia e Karen não moram em andares vizinhos."
    ],
    "alts": [
-    "Hugo, Lívia, Giovana e Karen.",
     "Lívia, Giovana, Karen e Hugo.",
     "Giovana, Hugo, Lívia e Karen.",
+    "Hugo, Lívia, Karen e Giovana.",
     "Lívia, Giovana, Hugo e Karen.",
-    "Hugo, Lívia, Karen e Giovana."
+    "Hugo, Lívia, Giovana e Karen."
    ],
-   "ans": "B",
+   "ans": "A",
    "comment": "Montando o esquema: 1º – Lívia, 2º – Giovana, 3º – Karen, 4º – Hugo. É a única ordem que atende a todas as pistas.",
    "trap": "\"Imediatamente abaixo\" quer dizer andares vizinhos.",
    "n": 58
@@ -1374,13 +1374,13 @@ window.AULAS.push({
     "Tiago está de frente para o sul. Em seguida, gira 90° para a direita, depois gira 180°."
    ],
    "alts": [
-    "nordeste.",
-    "oeste.",
     "norte.",
-    "sul.",
-    "leste."
+    "oeste.",
+    "nordeste.",
+    "leste.",
+    "sul."
    ],
-   "ans": "E",
+   "ans": "D",
    "comment": "Sul → oeste → leste. Girar para a direita é avançar no sentido N → L → S → O.",
    "trap": "Faça um giro de cada vez. 270° para um lado = 90° para o outro.",
    "n": 59
@@ -1393,13 +1393,13 @@ window.AULAS.push({
     "Lucas está de frente para o leste. Em seguida, gira 180°, depois gira 90° para a esquerda."
    ],
    "alts": [
-    "sul.",
     "norte.",
-    "nordeste.",
     "oeste.",
-    "leste."
+    "leste.",
+    "nordeste.",
+    "sul."
    ],
-   "ans": "A",
+   "ans": "E",
    "comment": "Leste → oeste → sul. Girar para a direita é avançar no sentido N → L → S → O.",
    "trap": "Faça um giro de cada vez. 270° para um lado = 90° para o outro.",
    "n": 60
@@ -1417,13 +1417,13 @@ window.AULAS.push({
     "• Irene está à esquerda de Marina."
    ],
    "alts": [
+    "Irene",
     "Marina",
-    "Lucas",
-    "Carla",
     "Natália",
-    "Irene"
+    "Carla",
+    "Lucas"
    ],
-   "ans": "D",
+   "ans": "C",
    "comment": "Montando o esquema: 1ª – Irene, 2ª – Lucas, 3ª – Natália, 4ª – Marina, 5ª – Carla. É a única ordem que atende a todas as pistas.",
    "trap": "A esquerda é a de quem está sentado.",
    "n": 61
@@ -1440,13 +1440,13 @@ window.AULAS.push({
     "• Davi e Lívia não moram em andares vizinhos."
    ],
    "alts": [
-    "Wagner",
-    "Natália",
     "Ana",
-    "Davi",
-    "Lívia"
+    "Wagner",
+    "Lívia",
+    "Natália",
+    "Davi"
    ],
-   "ans": "C",
+   "ans": "A",
    "comment": "Montando o esquema: 1º – Ana, 2º – Lívia, 3º – Natália, 4º – Davi, 5º – Wagner. É a única ordem que atende a todas as pistas.",
    "trap": "\"Imediatamente abaixo\" quer dizer andares vizinhos.",
    "n": 62
@@ -1463,10 +1463,10 @@ window.AULAS.push({
     "• Lucas está à esquerda de Cecília."
    ],
    "alts": [
-    "Cecília",
-    "Yara",
-    "Lucas",
     "Wagner",
+    "Yara",
+    "Cecília",
+    "Lucas",
     "Ninguém, pois essa pessoa está na ponta direita."
    ],
    "ans": "B",
@@ -1485,10 +1485,10 @@ window.AULAS.push({
     "• Heitor está em frente a Isabela."
    ],
    "alts": [
-    "Olívia",
-    "Sofia",
     "Bruno",
+    "Olívia",
     "Heitor",
+    "Sofia",
     "Isabela"
    ],
    "ans": "E",
@@ -1508,13 +1508,13 @@ window.AULAS.push({
     "• Tânia está em frente a Alice."
    ],
    "alts": [
-    "Bernardo",
     "Carla",
-    "Tânia",
     "Sofia",
+    "Tânia",
+    "Bernardo",
     "Otávio"
    ],
-   "ans": "A",
+   "ans": "D",
    "comment": "Fixando Sofia em um lugar e seguindo para a direita de cada pessoa (sentido anti-horário visto de cima), a mesa fica: Sofia, Carla, Alice, Bernardo, Otávio, Tânia. É a única arrumação que atende a todas as pistas.",
    "trap": "Em mesa de seis lugares, \"em frente\" é o terceiro lugar a partir de cada pessoa.",
    "n": 65
@@ -1528,12 +1528,12 @@ window.AULAS.push({
    ],
    "alts": [
     "nordeste.",
-    "norte.",
     "sul.",
     "leste.",
+    "norte.",
     "oeste."
    ],
-   "ans": "C",
+   "ans": "B",
    "comment": "Leste → sul → leste → sul. Girar para a direita é avançar no sentido N → L → S → O.",
    "trap": "Faça um giro de cada vez. 270° para um lado = 90° para o outro.",
    "n": 66
@@ -1546,13 +1546,13 @@ window.AULAS.push({
     "Irene está de frente para o oeste. Em seguida, gira 180°, depois gira 90° para a esquerda, depois gira 90° para a esquerda, depois gira 90° para a esquerda."
    ],
    "alts": [
-    "sul.",
     "norte.",
     "leste.",
+    "sul.",
     "oeste.",
     "nordeste."
    ],
-   "ans": "A",
+   "ans": "C",
    "comment": "Oeste → leste → norte → oeste → sul. Girar para a direita é avançar no sentido N → L → S → O.",
    "trap": "Faça um giro de cada vez. 270° para um lado = 90° para o outro.",
    "n": 67
@@ -1570,13 +1570,13 @@ window.AULAS.push({
     "• Diego está entre Vítor e Elisa."
    ],
    "alts": [
-    "Renata",
-    "Hugo",
     "Elisa",
+    "Renata",
     "Vítor",
+    "Hugo",
     "Ninguém, pois essa pessoa está na ponta direita."
    ],
-   "ans": "B",
+   "ans": "D",
    "comment": "Montando o esquema: 1ª – Renata, 2ª – Vítor, 3ª – Diego, 4ª – Hugo, 5ª – Elisa. É a única ordem que atende a todas as pistas.",
    "trap": "A esquerda é a de quem está sentado.",
    "n": 68
@@ -1595,13 +1595,13 @@ window.AULAS.push({
     "• Natália não mora no 3º andar."
    ],
    "alts": [
-    "Fábio",
-    "Lucas",
-    "Diego",
     "Natália",
-    "Irene"
+    "Irene",
+    "Diego",
+    "Lucas",
+    "Fábio"
    ],
-   "ans": "D",
+   "ans": "A",
    "comment": "Montando o esquema: 1º – Fábio, 2º – Lucas, 3º – Irene, 4º – Natália, 5º – Diego. É a única ordem que atende a todas as pistas.",
    "trap": "\"Imediatamente abaixo\" quer dizer andares vizinhos.",
    "n": 69
@@ -1618,10 +1618,10 @@ window.AULAS.push({
     "• Cecília está ao lado de Sérgio."
    ],
    "alts": [
-    "Natália",
-    "Cecília",
-    "Olívia",
     "Fábio",
+    "Olívia",
+    "Cecília",
+    "Natália",
     "Paulo"
    ],
    "ans": "E",
@@ -1642,13 +1642,13 @@ window.AULAS.push({
     "• Gabriela está imediatamente à direita de Júlio."
    ],
    "alts": [
-    "Gabriela",
-    "Marina",
-    "Davi",
     "Alice",
-    "Júlio"
+    "Marina",
+    "Júlio",
+    "Davi",
+    "Gabriela"
    ],
-   "ans": "E",
+   "ans": "C",
    "comment": "Fixando Davi em um lugar e seguindo para a direita de cada pessoa (sentido anti-horário visto de cima), a mesa fica: Davi, Marina, Júlio, Gabriela, Alice, Estela. É a única arrumação que atende a todas as pistas.",
    "trap": "Em mesa de seis lugares, \"em frente\" é o terceiro lugar a partir de cada pessoa.",
    "n": 71
@@ -1662,10 +1662,10 @@ window.AULAS.push({
    ],
    "alts": [
     "nordeste.",
+    "leste.",
     "norte.",
-    "sul.",
     "oeste.",
-    "leste."
+    "sul."
    ],
    "ans": "D",
    "comment": "Oeste → sul → oeste → sul → oeste. Girar para a direita é avançar no sentido N → L → S → O.",
@@ -1675,199 +1675,169 @@ window.AULAS.push({
   {
    "sec": "Verdades e mentiras",
    "nivel": "Fácil",
-   "cmd": "Com base nessas informações, quem esqueceu o guarda-chuva?",
+   "cmd": "Logo, a ordem dessas pessoas, da mais nova para a mais velha, é:",
    "stem": [
-    "Entre Wagner, Davi, Estela e Lívia, apenas uma pessoa esqueceu o guarda-chuva na recepção. Ouvidos, eles disseram:",
-    "Wagner: \"Foi Estela.\"",
-    "Davi: \"Não fui eu.\"",
-    "Estela: \"Lívia está mentindo.\"",
-    "Lívia: \"Não fui eu.\"",
-    "Sabe-se que apenas um deles mentiu."
+    "João, Ana e Estela têm idades diferentes. Das afirmações a seguir, apenas uma é verdadeira:",
+    "I. João tem mais idade que Estela.",
+    "II. Ana tem mais idade que Estela.",
+    "III. João é a pessoa mais velha."
    ],
    "alts": [
-    "Davi",
-    "Lívia",
-    "Estela",
-    "Wagner",
-    "Não é possível saber."
+    "Ana, João e Estela.",
+    "Estela, Ana e João.",
+    "Ana, Estela e João.",
+    "João, Ana e Estela.",
+    "João, Estela e Ana."
    ],
-   "ans": "C",
-   "comment": "Supondo que foi Estela: dizem a verdade Wagner, Davi e Lívia; mente Estela. Testando cada uma das outras pessoas como responsável, o número de mentirosos nunca fica igual ao do enunciado.",
-   "trap": "Procure duas falas contraditórias: uma delas é verdadeira e a outra é falsa.",
+   "ans": "E",
+   "comment": "Testando as ordens possíveis, só em uma delas exatamente uma afirmação é verdadeira (a II): da mais nova para a mais velha, João, Estela e Ana.",
+   "trap": "Teste cada afirmação como a única verdadeira e veja qual não gera contradição.",
    "n": 73
   },
   {
    "sec": "Verdades e mentiras",
    "nivel": "Fácil",
-   "cmd": "Com base nessas informações, quem pegou a chave da sala?",
+   "cmd": "Com base nessas informações, quem esqueceu o guarda-chuva?",
    "stem": [
-    "Entre Estela, Renata, Tiago e Carla, apenas uma pessoa pegou a chave da sala. Ouvidos, eles disseram:",
-    "Estela: \"Não fui eu.\"",
-    "Renata: \"Não fui eu.\"",
-    "Tiago: \"Estela está mentindo.\"",
-    "Carla: \"Estela está mentindo.\"",
+    "Entre Sofia, Elisa, Priscila e Hugo, apenas uma pessoa esqueceu o guarda-chuva na recepção. Ouvidos, eles disseram:",
+    "Sofia: \"Foi Priscila.\"",
+    "Elisa: \"Não foi Sofia.\"",
+    "Priscila: \"Hugo está mentindo.\"",
+    "Hugo: \"Não fui eu.\"",
     "Sabe-se que apenas um deles mentiu."
    ],
    "alts": [
-    "Estela",
-    "Carla",
-    "Renata",
-    "Tiago",
+    "Elisa",
+    "Priscila",
+    "Sofia",
+    "Hugo",
     "Não é possível saber."
    ],
-   "ans": "A",
-   "comment": "Supondo que foi Estela: dizem a verdade Renata, Tiago e Carla; mente Estela. Testando cada uma das outras pessoas como responsável, o número de mentirosos nunca fica igual ao do enunciado.",
+   "ans": "B",
+   "comment": "Supondo que foi Priscila: dizem a verdade Sofia, Elisa e Hugo; mente Priscila. Testando cada uma das outras pessoas como responsável, o número de mentirosos nunca fica igual ao do enunciado.",
    "trap": "Procure duas falas contraditórias: uma delas é verdadeira e a outra é falsa.",
    "n": 74
   },
   {
    "sec": "Verdades e mentiras",
    "nivel": "Fácil",
-   "cmd": "Com base nessas informações, quem deixou o livro fora da estante?",
+   "cmd": "Logo, a ordem dessas pessoas, da mais nova para a mais velha, é:",
    "stem": [
-    "Entre Cecília, Renata, Heitor e Nícolas, apenas uma pessoa deixou o livro fora da estante. Ouvidos, eles disseram:",
-    "Cecília: \"Não foi Nícolas.\"",
-    "Renata: \"Foi Nícolas.\"",
-    "Heitor: \"Foi Cecília.\"",
-    "Nícolas: \"Não fui eu.\"",
-    "Sabe-se que apenas um deles disse a verdade."
+    "Felipe, Davi e Olívia têm idades diferentes. Das afirmações a seguir, apenas uma é verdadeira:",
+    "I. Olívia é a pessoa mais nova.",
+    "II. Felipe não é a pessoa mais velha.",
+    "III. Davi não é a pessoa mais nova."
    ],
    "alts": [
-    "Cecília",
-    "Nícolas",
-    "Heitor",
-    "Renata",
-    "Não é possível saber."
+    "Davi, Felipe e Olívia.",
+    "Felipe, Davi e Olívia.",
+    "Davi, Olívia e Felipe.",
+    "Olívia, Felipe e Davi.",
+    "Felipe, Olívia e Davi."
    ],
-   "ans": "B",
-   "comment": "Supondo que foi Nícolas: diz a verdade Renata; mentem Cecília, Heitor e Nícolas. Testando cada uma das outras pessoas como responsável, o número de mentirosos nunca fica igual ao do enunciado.",
-   "trap": "Procure duas falas contraditórias: uma delas é verdadeira e a outra é falsa.",
+   "ans": "A",
+   "comment": "Testando as ordens possíveis, só em uma delas exatamente uma afirmação é verdadeira (a II): da mais nova para a mais velha, Davi, Felipe e Olívia.",
+   "trap": "Teste cada afirmação como a única verdadeira e veja qual não gera contradição.",
    "n": 75
   },
   {
    "sec": "Verdades e mentiras",
    "nivel": "Fácil",
-   "cmd": "Logo, a ordem dessas pessoas, da mais jovem para a mais velha, é:",
+   "cmd": "Com base nessas informações, quem pegou a chave da sala?",
    "stem": [
-    "Bruno, Lucas e Alice têm idades diferentes. Das afirmações a seguir, apenas uma é verdadeira:",
-    "I. Lucas tem mais idade que Alice.",
-    "II. Bruno tem mais idade que Lucas.",
-    "III. Alice não é a pessoa mais velha."
+    "Entre Heitor, Felipe, Nícolas e Lívia, apenas uma pessoa pegou a chave da sala. Ouvidos, eles disseram:",
+    "Heitor: \"Foi Felipe.\"",
+    "Felipe: \"Foi Heitor.\"",
+    "Nícolas: \"Não fui eu.\"",
+    "Lívia: \"Foi Felipe.\"",
+    "Sabe-se que apenas um deles mentiu."
    ],
    "alts": [
-    "Alice, Bruno e Lucas.",
-    "Lucas, Alice e Bruno.",
-    "Lucas, Bruno e Alice.",
-    "Bruno, Lucas e Alice.",
-    "Alice, Lucas e Bruno."
+    "Lívia",
+    "Nícolas",
+    "Felipe",
+    "Heitor",
+    "Não é possível saber."
    ],
    "ans": "C",
-   "comment": "Testando as ordens possíveis, só em uma delas exatamente uma afirmação é verdadeira (a II): da mais jovem para a mais velha, Lucas, Bruno e Alice.",
-   "trap": "Teste cada afirmação como a única verdadeira e veja qual não gera contradição.",
+   "comment": "Supondo que foi Felipe: dizem a verdade Heitor, Nícolas e Lívia; mente Felipe. Testando cada uma das outras pessoas como responsável, o número de mentirosos nunca fica igual ao do enunciado.",
+   "trap": "Procure duas falas contraditórias: uma delas é verdadeira e a outra é falsa.",
    "n": 76
   },
   {
    "sec": "Verdades e mentiras",
    "nivel": "Fácil",
-   "cmd": "Com base nessas informações, quem deixou o livro fora da estante?",
+   "cmd": "Logo, a ordem dessas pessoas, da mais nova para a mais velha, é:",
    "stem": [
-    "Entre Zeca, Olívia, Marina e Priscila, apenas uma pessoa deixou o livro fora da estante. Ouvidos, eles disseram:",
-    "Zeca: \"Foi Olívia.\"",
-    "Olívia: \"Foi Zeca.\"",
-    "Marina: \"Zeca está mentindo.\"",
-    "Priscila: \"Não fui eu.\"",
-    "Sabe-se que apenas um deles mentiu."
+    "Nícolas, Tiago e Elisa têm idades diferentes. Das afirmações a seguir, apenas uma é verdadeira:",
+    "I. Tiago é a pessoa mais velha.",
+    "II. Tiago não é a pessoa mais nova.",
+    "III. Nícolas é a pessoa mais nova."
    ],
    "alts": [
-    "Zeca",
-    "Priscila",
-    "Marina",
-    "Olívia",
-    "Não é possível saber."
+    "Elisa, Tiago e Nícolas.",
+    "Nícolas, Tiago e Elisa.",
+    "Tiago, Nícolas e Elisa.",
+    "Nícolas, Elisa e Tiago.",
+    "Tiago, Elisa e Nícolas."
    ],
    "ans": "A",
-   "comment": "Supondo que foi Zeca: dizem a verdade Olívia, Marina e Priscila; mente Zeca. Testando cada uma das outras pessoas como responsável, o número de mentirosos nunca fica igual ao do enunciado.",
-   "trap": "Procure duas falas contraditórias: uma delas é verdadeira e a outra é falsa.",
+   "comment": "Testando as ordens possíveis, só em uma delas exatamente uma afirmação é verdadeira (a II): da mais nova para a mais velha, Elisa, Tiago e Nícolas.",
+   "trap": "Teste cada afirmação como a única verdadeira e veja qual não gera contradição.",
    "n": 77
   },
   {
    "sec": "Verdades e mentiras",
    "nivel": "Fácil",
-   "cmd": "Logo, a ordem dessas pessoas, da mais jovem para a mais velha, é:",
+   "cmd": "Com base nessas informações, quem comeu o último pedaço de bolo?",
    "stem": [
-    "Nícolas, Tiago e Elisa têm idades diferentes. Das afirmações a seguir, apenas uma é verdadeira:",
-    "I. Tiago é a pessoa mais velha.",
-    "II. Tiago não é a pessoa mais jovem.",
-    "III. Nícolas é a pessoa mais jovem."
+    "Entre Gabriela, Renata, João e Zeca, apenas uma pessoa comeu o último pedaço de bolo. Ouvidos, eles disseram:",
+    "Gabriela: \"Renata está mentindo.\"",
+    "Renata: \"Foi Gabriela.\"",
+    "João: \"Não foi Zeca.\"",
+    "Zeca: \"Não fui eu.\"",
+    "Sabe-se que apenas um deles disse a verdade."
    ],
    "alts": [
-    "Tiago, Elisa e Nícolas.",
-    "Tiago, Nícolas e Elisa.",
-    "Nícolas, Elisa e Tiago.",
-    "Elisa, Tiago e Nícolas.",
-    "Nícolas, Tiago e Elisa."
+    "Renata",
+    "Gabriela",
+    "João",
+    "Zeca",
+    "Não é possível saber."
    ],
    "ans": "D",
-   "comment": "Testando as ordens possíveis, só em uma delas exatamente uma afirmação é verdadeira (a II): da mais jovem para a mais velha, Elisa, Tiago e Nícolas.",
-   "trap": "Teste cada afirmação como a única verdadeira e veja qual não gera contradição.",
+   "comment": "Supondo que foi Zeca: diz a verdade Gabriela; mentem Renata, João e Zeca. Testando cada uma das outras pessoas como responsável, o número de mentirosos nunca fica igual ao do enunciado.",
+   "trap": "Procure duas falas contraditórias: uma delas é verdadeira e a outra é falsa.",
    "n": 78
   },
   {
    "sec": "Verdades e mentiras",
    "nivel": "Médio",
-   "cmd": "Com base nessas informações, quem comeu o último pedaço de bolo?",
+   "cmd": "Logo, a ordem dessas pessoas, da mais nova para a mais velha, é:",
    "stem": [
-    "Entre Alice, Estela, Giovana, Fábio e Davi, apenas uma pessoa comeu o último pedaço de bolo. Ouvidos, eles disseram:",
-    "Alice: \"Foi Estela.\"",
-    "Estela: \"Não fui eu.\"",
-    "Giovana: \"Não foi Alice.\"",
-    "Fábio: \"Foi Estela.\"",
-    "Davi: \"Não fui eu.\"",
-    "Sabe-se que apenas um deles mentiu."
+    "Estela, Vítor e Fábio têm idades diferentes. Das afirmações a seguir, apenas uma é verdadeira:",
+    "I. Vítor tem mais idade que Fábio.",
+    "II. Fábio não é a pessoa mais velha.",
+    "III. Fábio é a pessoa mais nova."
    ],
    "alts": [
-    "Alice",
-    "Davi",
-    "Fábio",
-    "Giovana",
-    "Estela"
+    "Estela, Vítor e Fábio.",
+    "Fábio, Estela e Vítor.",
+    "Vítor, Estela e Fábio.",
+    "Estela, Fábio e Vítor.",
+    "Vítor, Fábio e Estela."
    ],
    "ans": "E",
-   "comment": "Supondo que foi Estela: dizem a verdade Alice, Giovana, Fábio e Davi; mente Estela. Testando cada uma das outras pessoas como responsável, o número de mentirosos nunca fica igual ao do enunciado.",
-   "trap": "Procure duas falas contraditórias: uma delas é verdadeira e a outra é falsa.",
+   "comment": "Testando as ordens possíveis, só em uma delas exatamente uma afirmação é verdadeira (a II): da mais nova para a mais velha, Vítor, Fábio e Estela.",
+   "trap": "Teste cada afirmação como a única verdadeira e veja qual não gera contradição.",
    "n": 79
   },
   {
    "sec": "Verdades e mentiras",
    "nivel": "Médio",
-   "cmd": "Com base nessas informações, quem comeu o último pedaço de bolo?",
+   "cmd": "Com base nessas informações, quem esqueceu o guarda-chuva?",
    "stem": [
-    "Entre Nícolas, Tiago, Estela, Carla e Rafael, apenas uma pessoa comeu o último pedaço de bolo. Ouvidos, eles disseram:",
-    "Nícolas: \"Foi Tiago.\"",
-    "Tiago: \"Não foi Nícolas.\"",
-    "Estela: \"Foi Rafael.\"",
-    "Carla: \"Não foi Nícolas.\"",
-    "Rafael: \"Tiago está mentindo.\"",
-    "Sabe-se que apenas um deles disse a verdade."
-   ],
-   "alts": [
-    "Rafael",
-    "Nícolas",
-    "Tiago",
-    "Estela",
-    "Carla"
-   ],
-   "ans": "B",
-   "comment": "Supondo que foi Nícolas: diz a verdade Rafael; mentem Nícolas, Tiago, Estela e Carla. Testando cada uma das outras pessoas como responsável, o número de mentirosos nunca fica igual ao do enunciado.",
-   "trap": "Procure duas falas contraditórias: uma delas é verdadeira e a outra é falsa.",
-   "n": 80
-  },
-  {
-   "sec": "Verdades e mentiras",
-   "nivel": "Médio",
-   "cmd": "Com base nessas informações, quem pegou a chave da sala?",
-   "stem": [
-    "Entre Giovana, Fábio, Yara, Otávio e Carla, apenas uma pessoa pegou a chave da sala. Ouvidos, eles disseram:",
+    "Entre Giovana, Fábio, Yara, Otávio e Carla, apenas uma pessoa esqueceu o guarda-chuva na recepção. Ouvidos, eles disseram:",
     "Giovana: \"Não fui eu.\"",
     "Fábio: \"Não foi Yara.\"",
     "Yara: \"Foi Otávio.\"",
@@ -1876,229 +1846,251 @@ window.AULAS.push({
     "Sabe-se que apenas um deles mentiu."
    ],
    "alts": [
-    "Otávio",
-    "Carla",
     "Giovana",
+    "Otávio",
     "Yara",
+    "Carla",
     "Fábio"
    ],
-   "ans": "A",
+   "ans": "B",
    "comment": "Supondo que foi Otávio: dizem a verdade Giovana, Fábio, Yara e Carla; mente Otávio. Testando cada uma das outras pessoas como responsável, o número de mentirosos nunca fica igual ao do enunciado.",
    "trap": "Procure duas falas contraditórias: uma delas é verdadeira e a outra é falsa.",
-   "n": 81
+   "n": 80
   },
   {
    "sec": "Verdades e mentiras",
    "nivel": "Médio",
-   "cmd": "Com base nessas informações, quem comeu o último pedaço de bolo?",
-   "stem": [
-    "Entre Estela, João, Natália, Fábio e Vítor, apenas uma pessoa comeu o último pedaço de bolo. Ouvidos, eles disseram:",
-    "Estela: \"Não fui eu.\"",
-    "João: \"Foi Fábio.\"",
-    "Natália: \"Vítor está mentindo.\"",
-    "Fábio: \"Foi Vítor.\"",
-    "Vítor: \"Não fui eu.\"",
-    "Sabe-se que apenas um deles disse a verdade."
-   ],
-   "alts": [
-    "Natália",
-    "João",
-    "Vítor",
-    "Fábio",
-    "Estela"
-   ],
-   "ans": "E",
-   "comment": "Supondo que foi Estela: diz a verdade Vítor; mentem Estela, João, Natália e Fábio. Testando cada uma das outras pessoas como responsável, o número de mentirosos nunca fica igual ao do enunciado.",
-   "trap": "Procure duas falas contraditórias: uma delas é verdadeira e a outra é falsa.",
-   "n": 82
-  },
-  {
-   "sec": "Verdades e mentiras",
-   "nivel": "Médio",
-   "cmd": "Logo, a ordem dessas pessoas, da mais jovem para a mais velha, é:",
-   "stem": [
-    "Isabela, Sofia e Yara têm idades diferentes. Das afirmações a seguir, apenas uma é verdadeira:",
-    "I. Yara não é a pessoa mais jovem.",
-    "II. Isabela é a pessoa mais jovem.",
-    "III. Sofia não é a pessoa mais velha."
-   ],
-   "alts": [
-    "Isabela, Yara e Sofia.",
-    "Sofia, Isabela e Yara.",
-    "Yara, Sofia e Isabela.",
-    "Isabela, Sofia e Yara.",
-    "Sofia, Yara e Isabela."
-   ],
-   "ans": "C",
-   "comment": "Testando as ordens possíveis, só em uma delas exatamente uma afirmação é verdadeira (a III): da mais jovem para a mais velha, Yara, Sofia e Isabela.",
-   "trap": "Teste cada afirmação como a única verdadeira e veja qual não gera contradição.",
-   "n": 83
-  },
-  {
-   "sec": "Verdades e mentiras",
-   "nivel": "Médio",
-   "cmd": "Logo, a ordem dessas pessoas, da mais jovem para a mais velha, é:",
+   "cmd": "Logo, a ordem dessas pessoas, da mais nova para a mais velha, é:",
    "stem": [
     "Sofia, Davi, Hugo e Irene têm idades diferentes. Das afirmações a seguir, apenas uma é verdadeira:",
     "I. Hugo tem mais idade que Irene.",
     "II. Davi não é a pessoa mais velha.",
     "III. Davi tem mais idade que Sofia.",
-    "IV. Sofia não é a pessoa mais jovem."
+    "IV. Sofia não é a pessoa mais nova."
    ],
    "alts": [
-    "Sofia, Irene, Hugo e Davi.",
-    "Davi, Irene, Sofia e Hugo.",
     "Davi, Sofia, Irene e Hugo.",
-    "Sofia, Hugo, Irene e Davi.",
-    "Davi, Hugo, Sofia e Irene."
+    "Davi, Irene, Sofia e Hugo.",
+    "Sofia, Irene, Hugo e Davi.",
+    "Davi, Hugo, Sofia e Irene.",
+    "Sofia, Hugo, Irene e Davi."
    ],
-   "ans": "D",
-   "comment": "Testando as ordens possíveis, só em uma delas exatamente uma afirmação é verdadeira (a III): da mais jovem para a mais velha, Sofia, Hugo, Irene e Davi.",
+   "ans": "E",
+   "comment": "Testando as ordens possíveis, só em uma delas exatamente uma afirmação é verdadeira (a III): da mais nova para a mais velha, Sofia, Hugo, Irene e Davi.",
    "trap": "Teste cada afirmação como a única verdadeira e veja qual não gera contradição.",
-   "n": 84
+   "n": 81
   },
   {
    "sec": "Verdades e mentiras",
    "nivel": "Médio",
    "cmd": "Com base nessas informações, quem deixou o livro fora da estante?",
    "stem": [
-    "Entre Natália, Hugo, Bernardo e Júlio, apenas uma pessoa deixou o livro fora da estante. Ouvidos, eles disseram:",
-    "Natália: \"Foi Hugo.\"",
-    "Hugo: \"Não foi Natália.\"",
-    "Bernardo: \"Não fui eu.\"",
-    "Júlio: \"Foi Natália.\"",
+    "Entre Felipe, Lucas, Alice, João e Elisa, apenas uma pessoa deixou o livro fora da estante. Ouvidos, eles disseram:",
+    "Felipe: \"Foi Elisa.\"",
+    "Lucas: \"Foi Elisa.\"",
+    "Alice: \"Não foi Elisa.\"",
+    "João: \"Foi Felipe.\"",
+    "Elisa: \"Não foi Lucas.\"",
+    "Sabe-se que apenas um deles disse a verdade."
+   ],
+   "alts": [
+    "João",
+    "Elisa",
+    "Alice",
+    "Lucas",
+    "Felipe"
+   ],
+   "ans": "D",
+   "comment": "Supondo que foi Lucas: diz a verdade Alice; mentem Felipe, Lucas, João e Elisa. Testando cada uma das outras pessoas como responsável, o número de mentirosos nunca fica igual ao do enunciado.",
+   "trap": "Procure duas falas contraditórias: uma delas é verdadeira e a outra é falsa.",
+   "n": 82
+  },
+  {
+   "sec": "Verdades e mentiras",
+   "nivel": "Médio",
+   "cmd": "Logo, a ordem dessas pessoas, da mais nova para a mais velha, é:",
+   "stem": [
+    "Nícolas, Karen, Wagner e Isabela têm idades diferentes. Das afirmações a seguir, apenas uma é verdadeira:",
+    "I. Wagner tem mais idade que Isabela.",
+    "II. Karen tem mais idade que Nícolas.",
+    "III. Karen não é a pessoa mais velha.",
+    "IV. Nícolas não é a pessoa mais nova."
+   ],
+   "alts": [
+    "Nícolas, Wagner, Isabela e Karen.",
+    "Nícolas, Wagner, Karen e Isabela.",
+    "Wagner, Isabela, Nícolas e Karen.",
+    "Wagner, Nícolas, Isabela e Karen.",
+    "Nícolas, Karen, Wagner e Isabela."
+   ],
+   "ans": "A",
+   "comment": "Testando as ordens possíveis, só em uma delas exatamente uma afirmação é verdadeira (a II): da mais nova para a mais velha, Nícolas, Wagner, Isabela e Karen.",
+   "trap": "Teste cada afirmação como a única verdadeira e veja qual não gera contradição.",
+   "n": 83
+  },
+  {
+   "sec": "Verdades e mentiras",
+   "nivel": "Médio",
+   "cmd": "Com base nessas informações, quem esqueceu o guarda-chuva?",
+   "stem": [
+    "Entre Isabela, João, Diego e Yara, apenas uma pessoa esqueceu o guarda-chuva na recepção. Ouvidos, eles disseram:",
+    "Isabela: \"Foi Yara.\"",
+    "João: \"Não foi Diego.\"",
+    "Diego: \"Foi João.\"",
+    "Yara: \"Não fui eu.\"",
     "Sabe-se que apenas um deles mentiu."
    ],
    "alts": [
-    "Bernardo",
-    "Hugo",
-    "Natália",
-    "Júlio",
+    "Diego",
+    "Isabela",
+    "João",
+    "Yara",
     "Não é possível saber."
    ],
-   "ans": "B",
-   "comment": "Supondo que foi Hugo: dizem a verdade Natália, Hugo e Bernardo; mente Júlio. Testando cada uma das outras pessoas como responsável, o número de mentirosos nunca fica igual ao do enunciado.",
+   "ans": "C",
+   "comment": "Supondo que foi João: dizem a verdade João, Diego e Yara; mente Isabela. Testando cada uma das outras pessoas como responsável, o número de mentirosos nunca fica igual ao do enunciado.",
    "trap": "Procure duas falas contraditórias: uma delas é verdadeira e a outra é falsa.",
+   "n": 84
+  },
+  {
+   "sec": "Verdades e mentiras",
+   "nivel": "Médio",
+   "cmd": "Logo, a ordem dessas pessoas, da mais nova para a mais velha, é:",
+   "stem": [
+    "Sofia, Hugo, Isabela e Valéria têm idades diferentes. Das afirmações a seguir, apenas uma é verdadeira:",
+    "I. Isabela não é a pessoa mais velha.",
+    "II. Hugo tem mais idade que Sofia.",
+    "III. Valéria tem mais idade que Hugo.",
+    "IV. Hugo não é a pessoa mais velha."
+   ],
+   "alts": [
+    "Isabela, Valéria, Hugo e Sofia.",
+    "Valéria, Hugo, Sofia e Isabela.",
+    "Hugo, Valéria, Sofia e Isabela.",
+    "Isabela, Sofia, Valéria e Hugo.",
+    "Valéria, Sofia, Hugo e Isabela."
+   ],
+   "ans": "B",
+   "comment": "Testando as ordens possíveis, só em uma delas exatamente uma afirmação é verdadeira (a IV): da mais nova para a mais velha, Valéria, Hugo, Sofia e Isabela.",
+   "trap": "Teste cada afirmação como a única verdadeira e veja qual não gera contradição.",
    "n": 85
   },
   {
    "sec": "Verdades e mentiras",
    "nivel": "Difícil",
-   "cmd": "Com base nessas informações, quem esqueceu o guarda-chuva?",
+   "cmd": "Logo, a ordem dessas pessoas, da mais nova para a mais velha, é:",
    "stem": [
-    "Entre Bernardo, Estela, Yara, Davi e Vítor, apenas uma pessoa esqueceu o guarda-chuva na recepção. Ouvidos, eles disseram:",
-    "Bernardo: \"Não fui eu.\"",
-    "Estela: \"Não foi Bernardo.\"",
-    "Yara: \"Foi Davi.\"",
-    "Davi: \"Foi Estela.\"",
-    "Vítor: \"Davi está mentindo.\"",
-    "Sabe-se que apenas um deles mentiu."
+    "Tânia, Estela, João e Renata têm idades diferentes. Das afirmações a seguir, apenas uma é verdadeira:",
+    "I. João tem mais idade que Renata.",
+    "II. João é a pessoa mais nova.",
+    "III. João não é a pessoa mais velha.",
+    "IV. Estela não é a pessoa mais velha."
    ],
    "alts": [
-    "Vítor",
-    "Estela",
-    "Yara",
-    "Davi",
-    "Bernardo"
+    "Renata, Tânia, Estela e João.",
+    "Estela, João, Tânia e Renata.",
+    "João, Estela, Renata e Tânia.",
+    "Tânia, João, Renata e Estela.",
+    "Estela, Tânia, João e Renata."
    ],
    "ans": "D",
-   "comment": "Supondo que foi Davi: dizem a verdade Bernardo, Estela, Yara e Vítor; mente Davi. Testando cada uma das outras pessoas como responsável, o número de mentirosos nunca fica igual ao do enunciado.",
-   "trap": "Procure duas falas contraditórias: uma delas é verdadeira e a outra é falsa.",
+   "comment": "Testando as ordens possíveis, só em uma delas exatamente uma afirmação é verdadeira (a III): da mais nova para a mais velha, Tânia, João, Renata e Estela.",
+   "trap": "Teste cada afirmação como a única verdadeira e veja qual não gera contradição.",
    "n": 86
   },
   {
    "sec": "Verdades e mentiras",
    "nivel": "Difícil",
-   "cmd": "Com base nessas informações, quem esqueceu o guarda-chuva?",
+   "cmd": "Com base nessas informações, quem deixou o livro fora da estante?",
    "stem": [
-    "Entre Carla, Renata, Diego, Gabriela e Estela, apenas uma pessoa esqueceu o guarda-chuva na recepção. Ouvidos, eles disseram:",
-    "Carla: \"Foi Diego.\"",
-    "Renata: \"Não foi Estela.\"",
-    "Diego: \"Foi Gabriela.\"",
-    "Gabriela: \"Foi Diego.\"",
-    "Estela: \"Diego está mentindo.\"",
+    "Entre Júlio, Olívia, Rafael, Alice e Lucas, apenas uma pessoa deixou o livro fora da estante. Ouvidos, eles disseram:",
+    "Júlio: \"Foi Rafael.\"",
+    "Olívia: \"Não fui eu.\"",
+    "Rafael: \"Foi Júlio.\"",
+    "Alice: \"Foi Rafael.\"",
+    "Lucas: \"Rafael está mentindo.\"",
     "Sabe-se que apenas um deles disse a verdade."
    ],
    "alts": [
-    "Renata",
-    "Estela",
-    "Carla",
-    "Gabriela",
-    "Diego"
+    "Rafael",
+    "Júlio",
+    "Lucas",
+    "Alice",
+    "Olívia"
    ],
-   "ans": "B",
-   "comment": "Supondo que foi Estela: diz a verdade Estela; mentem Carla, Renata, Diego e Gabriela. Testando cada uma das outras pessoas como responsável, o número de mentirosos nunca fica igual ao do enunciado.",
+   "ans": "E",
+   "comment": "Supondo que foi Olívia: diz a verdade Lucas; mentem Júlio, Olívia, Rafael e Alice. Testando cada uma das outras pessoas como responsável, o número de mentirosos nunca fica igual ao do enunciado.",
    "trap": "Procure duas falas contraditórias: uma delas é verdadeira e a outra é falsa.",
    "n": 87
   },
   {
    "sec": "Verdades e mentiras",
    "nivel": "Difícil",
-   "cmd": "Com base nessas informações, quem esqueceu o guarda-chuva?",
+   "cmd": "Logo, a ordem dessas pessoas, da mais nova para a mais velha, é:",
    "stem": [
-    "Entre Tiago, Alice, Renata, Gabriela e João, apenas uma pessoa esqueceu o guarda-chuva na recepção. Ouvidos, eles disseram:",
-    "Tiago: \"Não foi Gabriela.\"",
-    "Alice: \"Foi Gabriela.\"",
-    "Renata: \"Foi João.\"",
-    "Gabriela: \"Não foi Tiago.\"",
-    "João: \"Foi Tiago.\"",
-    "Sabe-se que exatamente dois deles mentiram."
+    "Yara, Sérgio, Diego e Priscila têm idades diferentes. Das afirmações a seguir, apenas uma é verdadeira:",
+    "I. Sérgio tem mais idade que Diego.",
+    "II. Yara tem mais idade que Sérgio.",
+    "III. Priscila não é a pessoa mais velha.",
+    "IV. Sérgio não é a pessoa mais velha."
    ],
    "alts": [
-    "João",
-    "Alice",
-    "Gabriela",
-    "Renata",
-    "Tiago"
+    "Yara, Priscila, Sérgio e Diego.",
+    "Yara, Sérgio, Diego e Priscila.",
+    "Priscila, Diego, Sérgio e Yara.",
+    "Priscila, Yara, Diego e Sérgio.",
+    "Priscila, Yara, Sérgio e Diego."
    ],
-   "ans": "A",
-   "comment": "Supondo que foi João: dizem a verdade Tiago, Renata e Gabriela; mentem Alice e João. Testando cada uma das outras pessoas como responsável, o número de mentirosos nunca fica igual ao do enunciado.",
-   "trap": "Procure duas falas contraditórias: uma delas é verdadeira e a outra é falsa.",
+   "ans": "B",
+   "comment": "Testando as ordens possíveis, só em uma delas exatamente uma afirmação é verdadeira (a IV): da mais nova para a mais velha, Yara, Sérgio, Diego e Priscila.",
+   "trap": "Teste cada afirmação como a única verdadeira e veja qual não gera contradição.",
    "n": 88
   },
   {
    "sec": "Verdades e mentiras",
    "nivel": "Difícil",
-   "cmd": "Logo, a ordem dessas pessoas, da mais jovem para a mais velha, é:",
+   "cmd": "Com base nessas informações, quem esqueceu o guarda-chuva?",
    "stem": [
-    "Nícolas, Karen, Wagner e Isabela têm idades diferentes. Das afirmações a seguir, apenas uma é verdadeira:",
-    "I. Wagner tem mais idade que Isabela.",
-    "II. Karen tem mais idade que Nícolas.",
-    "III. Karen não é a pessoa mais velha.",
-    "IV. Nícolas não é a pessoa mais jovem."
+    "Entre Lívia, João, Felipe, Bernardo e Olívia, apenas uma pessoa esqueceu o guarda-chuva na recepção. Ouvidos, eles disseram:",
+    "Lívia: \"Foi Felipe.\"",
+    "João: \"Não foi Felipe.\"",
+    "Felipe: \"Não fui eu.\"",
+    "Bernardo: \"Não foi Felipe.\"",
+    "Olívia: \"Não fui eu.\"",
+    "Sabe-se que exatamente dois deles mentiram."
    ],
    "alts": [
-    "Wagner, Isabela, Nícolas e Karen.",
-    "Wagner, Nícolas, Isabela e Karen.",
-    "Nícolas, Wagner, Isabela e Karen.",
-    "Nícolas, Karen, Wagner e Isabela.",
-    "Nícolas, Wagner, Karen e Isabela."
+    "Lívia",
+    "Bernardo",
+    "Olívia",
+    "João",
+    "Felipe"
    ],
    "ans": "C",
-   "comment": "Testando as ordens possíveis, só em uma delas exatamente uma afirmação é verdadeira (a II): da mais jovem para a mais velha, Nícolas, Wagner, Isabela e Karen.",
-   "trap": "Teste cada afirmação como a única verdadeira e veja qual não gera contradição.",
+   "comment": "Supondo que foi Olívia: dizem a verdade João, Felipe e Bernardo; mentem Lívia e Olívia. Testando cada uma das outras pessoas como responsável, o número de mentirosos nunca fica igual ao do enunciado.",
+   "trap": "Procure duas falas contraditórias: uma delas é verdadeira e a outra é falsa.",
    "n": 89
   },
   {
    "sec": "Verdades e mentiras",
    "nivel": "Difícil",
-   "cmd": "Logo, a ordem dessas pessoas, da mais jovem para a mais velha, é:",
+   "cmd": "Logo, a ordem dessas pessoas, da mais nova para a mais velha, é:",
    "stem": [
-    "Valéria, Júlio, Lívia e Tânia têm idades diferentes. Das afirmações a seguir, apenas uma é verdadeira:",
-    "I. Valéria não é a pessoa mais jovem.",
-    "II. Tânia não é a pessoa mais velha.",
-    "III. Valéria não é a pessoa mais velha.",
-    "IV. Júlio tem mais idade que Lívia."
+    "Gabriela, Hugo, Júlio e Fábio têm idades diferentes. Das afirmações a seguir, apenas uma é verdadeira:",
+    "I. Fábio não é a pessoa mais nova.",
+    "II. Hugo tem mais idade que Fábio.",
+    "III. Júlio tem mais idade que Hugo.",
+    "IV. Gabriela não é a pessoa mais nova."
    ],
    "alts": [
-    "Lívia, Valéria, Tânia e Júlio.",
-    "Júlio, Valéria, Lívia e Tânia.",
-    "Lívia, Valéria, Júlio e Tânia.",
-    "Valéria, Lívia, Júlio e Tânia.",
-    "Valéria, Júlio, Lívia e Tânia."
+    "Gabriela, Júlio, Hugo e Fábio.",
+    "Fábio, Hugo, Júlio e Gabriela.",
+    "Júlio, Hugo, Fábio e Gabriela.",
+    "Júlio, Fábio, Gabriela e Hugo.",
+    "Júlio, Hugo, Gabriela e Fábio."
    ],
-   "ans": "E",
-   "comment": "Testando as ordens possíveis, só em uma delas exatamente uma afirmação é verdadeira (a III): da mais jovem para a mais velha, Valéria, Júlio, Lívia e Tânia.",
+   "ans": "A",
+   "comment": "Testando as ordens possíveis, só em uma delas exatamente uma afirmação é verdadeira (a I): da mais nova para a mais velha, Gabriela, Júlio, Hugo e Fábio.",
    "trap": "Teste cada afirmação como a única verdadeira e veja qual não gera contradição.",
    "n": 90
   }
