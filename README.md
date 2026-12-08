@@ -12,11 +12,26 @@ Em cada questão, o aluno escolhe uma alternativa e vê o gabarito, o comentári
 
 As questões que envolvem tabela-verdade têm um rascunho digitável. O aluno digita V ou F em cada célula, clica em "Conferir tabela" e vê as células certas e erradas. Também pode mostrar a tabela completa.
 
+## Ferramenta de aula: tabela-verdade
+
+A página `tabela.html` serve para demonstrar tabelas-verdade em sala:
+
+- Você digita a fórmula (ou usa o teclado na tela), e as colunas aparecem de dentro para fora.
+- Os valores podem ser revelados por célula ou por coluna, com o botão ou com as teclas espaço e setas. Passadores de slide (PageDown/PageUp) também funcionam.
+- As colunas podem ser escondidas e reordenadas, e dá para acrescentar outras fórmulas para comparar (equivalência e negação aparecem sozinhas).
+- O modo quadro deixa a turma preencher V e F à mão e depois conferir.
+- O modo projetor mostra só a tabela, em tela cheia, e a letra pode ser aumentada.
+- "Copiar link" gera um endereço que já abre a fórmula, para preparar cada exemplo antes da aula.
+
+Para mudar os exemplos, o teclado ou o tamanho da letra, edite o bloco CONFIGURAÇÃO no início de `tabela.js`.
+
 ## Estrutura
 
 ```
 index.html        página do site
-logica.js         calcula as tabelas-verdade a partir das fórmulas (¬ ~ ∧ ∨ ⊻ → ↔ e parênteses)
+logica.js         lê as fórmulas e calcula as tabelas-verdade (mesma precedência da Aula 1)
+tabela.html       ferramenta de aula: tabela-verdade passo a passo
+tabela.js         código da ferramenta (configuração no início do arquivo)
 dados/aula1.js    questões da Aula 1
 .nojekyll         faz o GitHub Pages servir os arquivos como estão
 ```
