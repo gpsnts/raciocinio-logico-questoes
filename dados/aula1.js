@@ -494,21 +494,23 @@ window.AULAS.push({
   {
    "sec": "Conectivos",
    "nivel": "Médio",
-   "cmd": "Nessa situação, a proposição é:",
+   "cmd": "Os valores lógicos de <span class=\"m\">p ⊻ q</span>, <span class=\"m\">p ∧ q</span> e <span class=\"m\">p ↔ q</span> são, respectivamente:",
    "stem": [
-    "Considere a proposição: \"Ou a palestra é presencial, ou é on-line.\"",
-    "Em determinado dia, a palestra foi presencial e não foi on-line."
+    "Considere as proposições:",
+    "p: \"A palestra é presencial.\"",
+    "q: \"A palestra é on-line.\"",
+    "Sabe-se que p é verdadeira e q é falsa."
    ],
    "alts": [
-    "falsa, pois as duas partes são verdadeiras.",
-    "verdadeira, pois exatamente uma das partes é verdadeira.",
-    "falsa, pois uma das partes é falsa.",
-    "verdadeira, pois as duas partes são verdadeiras.",
-    "impossível de avaliar."
+    "F, F e V",
+    "V, V e F",
+    "V, F e F",
+    "F, F e F",
+    "V, F e V"
    ],
-   "ans": "B",
-   "comment": "\"Ou… ou\" é disjunção exclusiva: é verdadeira quando exatamente uma parte é verdadeira. \"Presencial\" é V e \"on-line\" é F.",
-   "trap": "C seria o raciocínio do \"e\": no \"ou… ou\", uma parte falsa é justamente o que se espera.",
+   "ans": "C",
+   "comment": "<span class=\"m\">p ⊻ q</span>: as partes têm valores diferentes, então é V. <span class=\"m\">p ∧ q</span>: uma parte é F, então é F. <span class=\"m\">p ↔ q</span>: valores diferentes, então é F.",
+   "trap": "O \"ou… ou\" e o \"se, e somente se\" sempre têm valores opostos.",
    "n": 26
   },
   {
@@ -544,41 +546,45 @@ window.AULAS.push({
   {
    "sec": "Conectivos",
    "nivel": "Médio",
-   "cmd": "Nessa situação, a proposição é:",
+   "cmd": "Os valores lógicos de <span class=\"m\">p → q</span>, <span class=\"m\">q → p</span> e <span class=\"m\">p ∧ q</span> são, respectivamente:",
    "stem": [
-    "Considere a proposição: \"Se hoje é domingo, então a biblioteca está fechada.\"",
-    "Sabe-se que hoje é terça-feira e que a biblioteca está fechada."
+    "Considere as proposições:",
+    "p: \"Hoje é domingo.\"",
+    "q: \"A biblioteca está fechada.\"",
+    "Sabe-se que p é falsa e q é verdadeira."
    ],
    "alts": [
-    "falsa, pois hoje não é domingo.",
-    "verdadeira, pois a primeira parte é falsa.",
-    "falsa, pois a biblioteca deveria estar aberta.",
-    "verdadeira, pois as duas partes são verdadeiras.",
-    "impossível de avaliar."
+    "V, F e F",
+    "F, V e F",
+    "F, F e F",
+    "V, V e F",
+    "V, F e V"
    ],
-   "ans": "B",
-   "comment": "A primeira parte (\"hoje é domingo\") é F. Condicional com a primeira parte falsa é sempre verdadeiro: a promessa não foi quebrada.",
-   "trap": "A é o erro mais comum: achar que a primeira parte falsa torna o condicional falso.",
+   "ans": "A",
+   "comment": "<span class=\"m\">p → q</span> é F → V, que dá V: o condicional só é falso em V → F. <span class=\"m\">q → p</span> é V → F, então é F. <span class=\"m\">p ∧ q</span> tem uma parte falsa, então é F.",
+   "trap": "Condicional com a primeira parte falsa é sempre verdadeiro; a ordem importa.",
    "n": 28
   },
   {
    "sec": "Conectivos",
    "nivel": "Médio",
-   "cmd": "Nessa situação, a proposição é:",
+   "cmd": "Os valores lógicos de <span class=\"m\">p ↔ q</span>, <span class=\"m\">p ∨ q</span> e <span class=\"m\">¬p ↔ q</span> são, respectivamente:",
    "stem": [
-    "Considere a proposição: \"A biblioteca abre se, e somente se, há funcionário.\"",
-    "Em determinado dia, a biblioteca não abriu, mas havia funcionário."
+    "Considere as proposições:",
+    "p: \"A biblioteca abre.\"",
+    "q: \"Há funcionário.\"",
+    "Sabe-se que p é falsa e q é verdadeira."
    ],
    "alts": [
-    "verdadeira, pois uma das partes é falsa.",
-    "falsa, pois as partes têm valores diferentes.",
-    "verdadeira, pois as partes têm valores diferentes.",
-    "falsa, pois as duas partes são falsas.",
-    "verdadeira, pois o bicondicional é sempre verdadeiro."
+    "V, V e V",
+    "F, V e F",
+    "V, F e V",
+    "F, V e V",
+    "F, F e V"
    ],
-   "ans": "B",
-   "comment": "\"Abre\" é F e \"há funcionário\" é V. O bicondicional só é V quando as partes têm o mesmo valor, então aqui é F.",
-   "trap": "",
+   "ans": "D",
+   "comment": "<span class=\"m\">p ↔ q</span>: valores diferentes, então é F. <span class=\"m\">p ∨ q</span>: uma parte é V, então é V. <span class=\"m\">¬p ↔ q</span>: ¬p é V e q é V; valores iguais, então é V.",
+   "trap": "No bicondicional, compare os valores: iguais dão V, diferentes dão F.",
    "n": 29
   },
   {
