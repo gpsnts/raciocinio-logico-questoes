@@ -10,6 +10,8 @@ Site com questões comentadas de Raciocínio Lógico para concursos, no estilo d
 - **Aula 3:** quantificadores e diagramas lógicos. São 94 questões nos mesmos 5 blocos da apresentação (Quantificadores, Negação, Categóricas, Diagramas e Com números), indo de fácil a difícil, no formato da Fundação La Salle.
 - **Aula 4:** lógica de argumentação. São 90 questões nos mesmos 5 blocos da apresentação (Estrutura, Validade, Se… então, Quantificadores e Analogias), 18 por bloco, indo de fácil a difícil. As respostas de validade foram conferidas por código (tabela-verdade e diagramas).
 - **Aula 5:** associação e ordenação. São 90 questões nos mesmos 5 blocos da apresentação (Associação, Três atributos, Ordenação, Posição e Verdades e mentiras), 18 por bloco. Cada quebra-cabeça foi resolvido por força bruta a partir do próprio texto: tem solução única e só uma alternativa verdadeira.
+- **Aula 6:** sequências e regularidades. São 90 questões nos mesmos 5 blocos da apresentação (Diferenças e razões, Recorrência, Letras, Figuras e ciclos e Transformações), 18 por bloco. Um verificador testa todas as regras simples que explicam os termos dados e exige que todas levem à mesma resposta.
+- **Aula 7:** contagem e simulado. São 90 questões nos mesmos 5 blocos da apresentação (Multiplicar e somar, Ordem e restrições, Grupos sem ordem, Casa dos pombos e Simulado), 18 por bloco. As contagens foram conferidas listando todos os casos; o Simulado revisa as Aulas 1 a 7.
 
 Em cada questão, o aluno escolhe uma alternativa e vê o gabarito, o comentário e a pegadinha. Dá para filtrar por bloco e por nível e embaralhar a ordem. O site guarda o progresso no próprio navegador do aluno.
 
@@ -36,7 +38,7 @@ index.html        página do site
 logica.js         lê as fórmulas e calcula as tabelas-verdade (mesma precedência da Aula 1)
 tabela.html       ferramenta de aula: tabela-verdade passo a passo
 tabela.js         código da ferramenta (configuração no início do arquivo)
-dados/aula1.js    questões da Aula 1 (aula2.js a aula5.js: Aulas 2 a 5)
+dados/aula1.js    questões da Aula 1 (aula2.js a aula7.js: Aulas 2 a 7)
 .nojekyll         faz o GitHub Pages servir os arquivos como estão
 ```
 
